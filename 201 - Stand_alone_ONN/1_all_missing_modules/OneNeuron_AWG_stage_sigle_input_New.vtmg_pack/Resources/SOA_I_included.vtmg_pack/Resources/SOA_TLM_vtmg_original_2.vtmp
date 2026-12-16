@@ -1,0 +1,242 @@
+<?xml version="1.0"?>
+<SAVEDSTATES master="SOA_TLM.vtmg" ver="2.0">
+  <STATEVALUE __key="value" label="DeviceSectionLength" category="Device Structure" value="DeviceLength" type="float" unit="m" exprType="Standard" isFunc="false" contextExpr="" desc="Length of the device section. The length of the section should be close to a multiple of the elementary model length &quot;v_g/SampleModeBandwidth&quot;, where &quot;v_g=c/GroupIndex&quot;  is the group mode velocity in given section.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ActiveRegionType" category="Device Structure" value="MQW" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Defines whether the device has the Bulk structure, or MQW structure.">
+    <ENUMVALUE __key="enum" value="Bulk" />
+    <ENUMVALUE __key="enum" value="MQW" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ActiveRegionWidth" category="Device Structure" value="2.0e-6" type="float" unit="m" exprType="Standard" isFunc="false" contextExpr="" desc="Width of the active region.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ActiveRegionThickness" category="Device Structure" value="250e-9" type="float" unit="m" exprType="Standard" isFunc="false" contextExpr="($ActiveRegionType == &quot;Bulk&quot;)" desc="Thickness of the active region for the bulk sections.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ActiveRegionThicknessMQW" category="Device Structure" value="100e-9" type="float" unit="m" exprType="Standard" isFunc="false" contextExpr="($ActiveRegionType == &quot;MQW&quot;)" desc="Total thickness of the quantum wells for the MQW sections.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ActiveRegionThicknessSCH" category="Device Structure" value="200e-9" type="float" unit="m" exprType="Standard" isFunc="false" contextExpr="($ActiveRegionType == &quot;MQW&quot;)" desc="Half thickness (one-side thickness) of the Separate Confinement Heterostructure for the MQW sections.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="CurrentInjectionEfficiency" category="Device Structure" value="1.0" type="float" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Defines a scaling factor of the current injection. Normally the value is less than- or equal to one to describe a non-ideal injection.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="NominalFrequency" category="Optical Parameters" value="SampleModeCenterFrequency" type="float" unit="Hz" exprType="Standard" isFunc="false" contextExpr="" desc="Nominal frequency used for calculations of the photon energy and accumulated phase shift(s).">
+    <RANGEDEF __key="range" min="0.0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="EffectiveIndex" category="Optical Parameters" value="0.0" type="floatarray" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Effective index (indices) of the waveguide mode(s) at the NominalFrequency.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="GroupIndex" category="Optical Parameters" value="3.52" type="float" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Group index (indices) of the waveguide mode(s) at the NominalFrequency.">
+    <RANGEDEF __key="range" min="1.0" max="100.0" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="PolarizationModel" category="Optical Parameters" value="TE" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Defines the polarization behavior of the simulated device. If set to TE, the device is assumed to  support a single polarization mode. Only the x-polarized signal component is considered in the model,  while the y-polarized component is discarded. If set to Isotropic, the device is assumed to support  both x- and y-polarization modes. The model assumes equal physical properties for both polarizations.">
+    <ENUMVALUE __key="enum" value="Isotropic" />
+    <ENUMVALUE __key="enum" value="TE" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="InternalLoss" category="Optical Parameters" value="3000.0" type="float" unit="1/m" exprType="Standard" isFunc="false" contextExpr="" desc="The modal power loss coefficient. This parameter takes into account the carrier-density-independent part of the modal loss.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="InternalLossCarrierDependence" category="Optical Parameters" value="0.0" type="float" unit="m^2" exprType="Standard" isFunc="false" contextExpr="" desc="The coefficient for the carrier-density-dependent part of the modal loss caused by the free-carrier absorption in the active region. The carrier-density-dependent modal loss per unit length is given by the product of this parameter and the carrier density.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ConfinementFactor" category="Optical Parameters" value="0.3" type="float" unit="" exprType="Standard" isFunc="false" contextExpr="($ActiveRegionType == &quot;Bulk&quot;)" desc="Optical confinement factor for bulk sections.">
+    <RANGEDEF __key="range" min="0" max="1.0" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ConfinementFactorMQW" category="Optical Parameters" value="0.07" type="float" unit="" exprType="Standard" isFunc="false" contextExpr="($ActiveRegionType == &quot;MQW&quot;)" desc="Total optical confinement factor of all quantum wells for the MQW sections.">
+    <RANGEDEF __key="range" min="0" max="1.0" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ConfinementFactorSCH" category="Optical Parameters" value="0.56" type="float" unit="" exprType="Standard" isFunc="false" contextExpr="($ActiveRegionType == &quot;MQW&quot;)" desc="Optical confinement factor of the Separate Confinement Heterostructure for the MQW sections.">
+    <RANGEDEF __key="range" min="0" max="1.0" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="OpticalCouplingEfficiency" category="Optical Parameters" value="1.0" type="floatarray" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Optical coupling efficiencies to adjacent components on the left and right facets of the device section. For equal coupling efficiencies just a single value may be specified.">
+    <RANGEDEF __key="range" min="0" max="1.0" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="InterfaceReflectionCoefficient" category="Optical Parameters" value="1.0e-4" type="floatarray" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Power reflectivities at the left and right facets of the device section. For equal reflectivities just a single value may be specified.">
+    <RANGEDEF __key="range" min="0" max="1.0" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="InterfaceReflectionPhaseLeft" category="Optical Parameters" value="90.0" type="floatarray" unit="deg" exprType="Standard" isFunc="false" contextExpr="" desc="Phase(s) of the reflection coefficients at the left side of device section(s) interfaces.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="InterfaceTransmissionPhase" category="Optical Parameters" value="0.0" type="floatarray" unit="deg" exprType="Standard" isFunc="false" contextExpr="" desc="Phase(s) of the transmission coefficients at the device section(s) interfaces.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="DeviceSectionPhaseShift" category="Optical Parameters" value="0.0" type="floatarray" unit="deg" exprType="Standard" isFunc="false" contextExpr="" desc="Additional phase shift(s) that should be applied to the optical signal  inside the device sections.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="NonlinearIndex" category="Nonlinear Parameters" value="0.0" type="floatarray" unit="m^2/W" exprType="Standard" isFunc="false" contextExpr="" desc="Nonlinear Kerr coefficient(s).">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="TwoPhotonAbsorption" category="Nonlinear Parameters" value="0.0" type="floatarray" unit="m/W" exprType="Standard" isFunc="false" contextExpr="" desc="Nonlinear two-photon absorption (TPA) coefficient(s).">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="EffectiveModeArea" category="Nonlinear Parameters" value="1e-12" type="floatarray" unit="m^2" exprType="Standard" isFunc="false" contextExpr="" desc="Effective mode area(s).">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ConfinementFactorNonlinear" category="Nonlinear Parameters" value="1.0" type="floatarray" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Optical confinement factor(s) for contributions from Kerr and TPA nonlinearities.">
+    <RANGEDEF __key="range" min="0" max="1.0" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="GainShapeModel" category="Gain Parameters" value="Flat" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Defines spectral dependence of the optical gain in active device section.  If set to Flat, the gain is modeled as frequency independent.  If set to Parabolic, the gain spectrum is approximated by a parabolic shape.  If set to File, the gain spectrum is loaded from file and approximated by multi-Lorentzian IIR filters.">
+    <ENUMVALUE __key="enum" value="Flat" />
+    <ENUMVALUE __key="enum" value="Parabolic" />
+    <ENUMVALUE __key="enum" value="File" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="GainModel" category="Gain Parameters" value="Logarithmic" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($GainShapeModel != &quot;File&quot;) )" desc="Defines the dependence of the optical power gain (for GainShapeModel = Flat) or its  peak value (for GainShapeModel = Parabolic) on the carrier density.  For the linear model, the material gain per unit length in the active region  is proportional to the gain coefficient multiplied by the carrier density  in excess of transparency carrier density: a*(N-N_0). For the logarithmic  model this is proportional to a*ln(N/N_0).">
+    <ENUMVALUE __key="enum" value="Linear" />
+    <ENUMVALUE __key="enum" value="Logarithmic" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="GainCoefficientLinear" category="Gain Parameters" value="30e-21" type="float" unit="m^2" exprType="Standard" isFunc="false" contextExpr="( ($GainModel == &quot;Linear&quot;) &amp;&amp; ($GainShapeModel != &quot;File&quot;) )" desc="Defines the gain coefficient for the active device sections using the linear gain model.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="GainCoefficientLogarithmic" category="Gain Parameters" value="GCLog" type="float" unit="1/m" exprType="Standard" isFunc="false" contextExpr="( ($GainModel == &quot;Logarithmic&quot;) &amp;&amp; ($GainShapeModel != &quot;File&quot;) )" desc="Defines the gain coefficient for the active device sections using the logarithmic gain model.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="GainPeakFrequency" category="Gain Parameters" value="0" type="float" unit="Hz" exprType="Standard" isFunc="false" contextExpr="($GainShapeModel == &quot;Parabolic&quot;)" desc="The frequency offset of the gain peak from the center frequency of the simulaton bandwidth (SampleModeCenterFrequency).  Should be specified for the reference carrier density CarrierDensityRefGainShape. Applies for the active device sections with parabolic gain shape. Can be used to tune the laser center frequency.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="GainBandwidth" category="Gain Parameters" value="2.5e13" type="float" unit="Hz" exprType="Standard" isFunc="false" contextExpr="($GainShapeModel == &quot;Parabolic&quot;)" desc="Defines the width of the frequency range within which the optical gain per unit length is positive (no absorption). Should be specified for the reference carrier density CarrierDensityRefGainShape. Applies for the active device sections with parabolic gain shape.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="CarrierDensityRefGainShape" category="Gain Parameters" value="2.0e+24" type="float" unit="1/m^3" exprType="Standard" isFunc="false" contextExpr="($GainShapeModel == &quot;Parabolic&quot;)" desc="Defines the carrier density for which the parameters GainPeakFrequency, GainBandwidth, NoiseCenterFrequency, and NoiseBandwidth are specified. This must be greater than CarrierDensityTransparency. Applies for the active device sections with parabolic gain shape.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ParabolicGainShapeFitting" category="Gain Parameters" value="FirstOrderIIR" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($GainShapeModel == &quot;Parabolic&quot;) )" desc="Defines how the parabolic gain shape is fitted: either by 1st order  IIR filter or by multiple Lorenzian IIR filters. The FirstOrderIIR model is fast and accurately describes the defined  parabola at the vicinity of its maximum, while the MultiLorentzianIIR  model is slower but provides more realistic gain shape fitting  in the whole frequency range.">
+    <ENUMVALUE __key="enum" value="MultiLorentzianIIR" />
+    <ENUMVALUE __key="enum" value="FirstOrderIIR" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="GainDataFile" category="Gain Parameters" value="" type="inputfilearray" unit="" exprType="Standard" isFunc="false" contextExpr="( ($GainShapeModel == &quot;File&quot;) )" desc="A string of filename which refer to frequency- and carrier-dependent gain spectra, if GainShapeModel is set to 'File'." />
+  <STATEVALUE __key="value" label="NonlinearGainCoefficient" category="Gain Parameters" value="1.0e-23" type="float" unit="m^3" exprType="Standard" isFunc="false" contextExpr="($GainShapeModel == &quot;Flat&quot;) || (($GainShapeModel == &quot;Parabolic&quot;) &amp;&amp; ($ParabolicGainShapeFitting == &quot;FirstOrderIIR&quot;))" desc="Defines the nonlinear reduction of the gain at high photon densities in the form 1/(1+Epsilon.S), where Epsilon is the nonlinear gain coefficient and S is the photon density.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="NonlinearGainTimeconstant" category="Gain Parameters" value="500e-15" type="float" unit="s" exprType="Standard" isFunc="false" contextExpr="($GainShapeModel == &quot;Flat&quot;) || (($GainShapeModel == &quot;Parabolic&quot;) &amp;&amp; ($ParabolicGainShapeFitting == &quot;FirstOrderIIR&quot;))" desc="Defines the time constant for the delayed response of the gain nonlinearity to changes in photon density. Typical values vary between 100 fs and a few ps.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="CarrierDensityTransparency" category="Carrier Dynamics" value="1.0e+24" type="float" unit="1/m^3" exprType="Standard" isFunc="false" contextExpr="($GainShapeModel != &quot;File&quot;)" desc="The carrier density value at which the material gain per unit length (or its peak value in case of the wavelength-dependent gain) is zero. For the linear gain model this value may be negative, which is treated as a linearization constant of the actual dependence in the vicinity of the operating point. For the logarithmic gain model only positive values are allowed.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="LinearRecombination" category="Carrier Dynamics" value="1.e8" type="float" unit="1/s" exprType="Standard" isFunc="false" contextExpr="" desc="Mono-molecular (linear) carrier recombination coefficient (A.N).">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="BimolecularRecombination" category="Carrier Dynamics" value="1.0e-16" type="float" unit="m^3/s" exprType="Standard" isFunc="false" contextExpr="" desc="Bi-molecular (quadratic) carrier recombination coefficient (B.N^2).">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="AugerRecombination" category="Carrier Dynamics" value="2.1e-41" type="float" unit="m^6/s" exprType="Standard" isFunc="false" contextExpr="" desc="Auger (cubic) carrier recombination coefficient (C.N^3).">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="CarrierCaptureTimeconstant" category="Carrier Dynamics" value="30e-12" type="float" unit="s" exprType="Standard" isFunc="false" contextExpr="($ActiveRegionType == &quot;MQW&quot;)" desc="Timeconstant of capture and diffusion of the carriers to the quantum wells for the MQW sections.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="CarrierEscapeTimeconstant" category="Carrier Dynamics" value="100e-12" type="float" unit="s" exprType="Standard" isFunc="false" contextExpr="($ActiveRegionType == &quot;MQW&quot;)" desc="Timeconstant of escape and diffusion of the carriers from the quantum wells for the MQW sections.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="InitialCarrierDensity" category="Carrier Dynamics" value="0.8e+24" type="float" unit="1/m^3" exprType="Standard" isFunc="false" contextExpr="" desc="Initial value of the carrier density in the active region (MWQ and SCH, or bulk). Can be used to speed up convergence, though it can cause a power transient if set above the transparency carrier density." />
+  <STATEVALUE __key="value" label="ChirpModel" category="Chirp Parameters" value="LinewidthFactor" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($GainModel == &quot;Linear&quot;) )" desc="Defines the method of specifying dependence of the material refractive index in the active region on the carrier density. If set to LinewidthFactor the Henry's linewidth enhancement factor (alpha factor) is used, that relates the change of the material refractive index caused by change of the carrier density to the change of the material gain. If set to DifferentialIndex (usually negative) the change of the material refractive index is directly related to the change of the carrier density.">
+    <ENUMVALUE __key="enum" value="LinewidthFactor" />
+    <ENUMVALUE __key="enum" value="DifferentialIndex" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="LinewidthFactor" category="Chirp Parameters" value="3.0" type="float" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ActiveRegionType == &quot;Bulk&quot;) &amp;&amp; ($GainModel == &quot;Linear&quot;) &amp;&amp; ($ChirpModel == &quot;LinewidthFactor&quot;) )" desc="Defines the linewidth enhancement factor for the active bulk sections using the correponding chirp model.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="LinewidthFactorMQW" category="Chirp Parameters" value="3.0" type="float" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ActiveRegionType == &quot;MQW&quot;) &amp;&amp; ($GainModel == &quot;Linear&quot;) &amp;&amp; ($ChirpModel == &quot;LinewidthFactor&quot;) )" desc="Defines the linewidth enhancement factor of the quantum wells for the active MQW sections using the correponding chirp model.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="DifferentialIndex" category="Chirp Parameters" value="-1.0e-26" type="float" unit="m^3" exprType="Standard" isFunc="false" contextExpr="( ($ActiveRegionType == &quot;Bulk&quot;) &amp;&amp;  (($GainModel == &quot;Logarithmic&quot;) || ($ChirpModel == &quot;DifferentialIndex&quot;)) )" desc="Defines the differential refractive index for the active bulk sections using the DifferentialIndex chirp model.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="DifferentialIndexMQW" category="Chirp Parameters" value="-1.0e-26" type="float" unit="m^3" exprType="Standard" isFunc="false" contextExpr="( ($ActiveRegionType == &quot;MQW&quot;) &amp;&amp;  (($GainModel == &quot;Logarithmic&quot;) || ($ChirpModel == &quot;DifferentialIndex&quot;)) )" desc="Defines the differential refractive index of the quantum wells for the active MQW sections using the DifferentialIndex chirp model.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="DifferentialIndexSCH" category="Chirp Parameters" value="-1.50e-26" type="float" unit="m^3" exprType="Standard" isFunc="false" contextExpr="($ActiveRegionType == &quot;MQW&quot;)" desc="Defines the differential refractive index of the Separate Confinement Heterostructure (SCH) for the active MQW sections. This parameter is used to calculate the change of the refractive index in the SCH even if the chosen chirp model is LinewidthFactor because the SCH does not provide optical gain.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="CarrierDensityRefIndex" category="Chirp Parameters" value="2.0e+24" type="float" unit="1/m^3" exprType="Standard" isFunc="false" contextExpr="" desc="Defines the reference value of the carrier density for the material refractive index in the active region. The chirp-induced frequency offset is zero for this value of the carrier density. This parameter is used for bulk and MQW sections (for both the MQW and the SCH regions).">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="NoiseModel" category="Spontaneous Emission" value="InversionParameter" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Defines whether spontaneous emission is taken into account and how it is calculated. If set to PopulationInversion the population inversion parameter (nsp) is used, that describes the increase in spontaneous emission over that in a fully inverted system. This parameter is calculated automatically from the local carrier density (N) and the transparency carrier density (N0), nsp = N/(N-N0). If set to InversionParameter the parameter nsp is specified explicitly by the user. If set to NoiseCoupling the proportion of spontaneously-emitted photons coupled into the guided mode within the free-spectral range of the cavity is used. If set to Noiseless the spontaneous emission is not considered.">
+    <ENUMVALUE __key="enum" value="PopulationInversion" />
+    <ENUMVALUE __key="enum" value="InversionParameter" />
+    <ENUMVALUE __key="enum" value="NoiseCoupling" />
+    <ENUMVALUE __key="enum" value="Noiseless" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="InversionParameter" category="Spontaneous Emission" value="1.2" type="float" unit="" exprType="Standard" isFunc="false" contextExpr="($NoiseModel == &quot;InversionParameter&quot;)" desc="Defines the population inversion parameter that describes the increase in spontaneous emission over that in a fully inverted system. Applies for the active device sections using the InversionParameter model of spontaneous emission.">
+    <RANGEDEF __key="range" min="1" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="NoiseCoupling" category="Spontaneous Emission" value="1.0e-4" type="float" unit="" exprType="Standard" isFunc="false" contextExpr="($NoiseModel == &quot;NoiseCoupling&quot;)" desc="Defines the proportion of spontaneously-emitted photons coupled into the guided mode within the free-spectral range of the cavity. Applies for the active device sections using the NoiseCoupling model of spontaneous emission.">
+    <RANGEDEF __key="range" min="0" max="1" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="NoiseCenterFrequency" category="Spontaneous Emission" value="0" type="float" unit="Hz" exprType="Standard" isFunc="false" contextExpr="($GainShapeModel != &quot;Flat&quot;) &amp;&amp; ($NoiseModel != &quot;Noiseless&quot;)" desc="Defines the frequency offset of the peak of the spontaneous emission spectrum from the center frequency of the simulaton bandwidth (SampleModeCenterFrequency). Should be specified for the reference carrier density CarrierDensityRefGainShape. Applies for the active device sections that take into account spontaneous emission and use a parabolic gain model.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="NoiseFrequencyCarrierDependence" category="Spontaneous Emission" value="0.0" type="float" unit="Hz m^3" exprType="Standard" isFunc="false" contextExpr="($GainShapeModel != &quot;Flat&quot;) &amp;&amp; ($NoiseModel != &quot;Noiseless&quot;)" desc="Defines the rate of change of the peak frequency of the spontaneous emission spectrum with the carrier density. Applies for the active device sections that take into account spontaneous emission and use a parabolic gain model.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="NoiseBandwidth" category="Spontaneous Emission" value="10e12" type="float" unit="Hz" exprType="Standard" isFunc="false" contextExpr="($GainShapeModel != &quot;Flat&quot;) &amp;&amp; ($NoiseModel != &quot;Noiseless&quot;)" desc="Defines the 3dB-bandwidth of the spontaneous emission spectrum (per unit length) at the reference carrier density CarrierDensityRefGainShape. Applies for the active device sections that take into account spontaneous emission and use a parabolic gain model.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="NoiseBandwidthCarrierDependence" category="Spontaneous Emission" value="0.0" type="float" unit="Hz m^3" exprType="Standard" isFunc="false" contextExpr="($GainShapeModel != &quot;Flat&quot;) &amp;&amp; ($NoiseModel != &quot;Noiseless&quot;)" desc="Defines the rate of change of the 3dB-bandwidth of the spontaneous emission spectrum (per unit length) with the carrier density for the active device sections that take into account spontaneous emission and use a parabolic gain model.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="BuildUpTime" category="Numerical" value="6.4e-9" type="float" unit="s" exprType="Standard" isFunc="false" contextExpr="" desc="The model is run for this time before output samples are generated, allowing any initial transient to be bypassed.">
+    <RANGEDEF __key="range" min="0.0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="RandomNumberSeed" category="Numerical" value="0" type="int" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="The random seed lookup index to use for noise generation. A value of zero uses an automatic, unique seed.">
+    <RANGEDEF __key="range" min="0" max="10000" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="GainFilterOrder" category="Numerical" value="4" type="int" unit="" exprType="Standard" isFunc="false" contextExpr="( (($GainShapeModel == &quot;Parabolic&quot;) &amp;&amp; ($ParabolicGainShapeFitting == &quot;MultiLorentzianIIR&quot;)) || ($GainShapeModel == &quot;File&quot;) )" desc="Defines how many Lorentzians should be used in designed multi-Lorentzian IIR gain filter,  when gain spectra of active device section are read from file or modeled by parabolic shape fitted by Lorentzians.">
+    <RANGEDEF __key="range" min="1" max="10" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="MinimumStepScaling" category="Numerical" value="1.0" type="float" unit="" exprType="Standard" isFunc="false" contextExpr="( ( (($GainShapeModel == &quot;Parabolic&quot;) &amp;&amp; ($ParabolicGainShapeFitting == &quot;MultiLorentzianIIR&quot;)) || ($GainShapeModel == &quot;File&quot;) ) &amp;&amp; ($FilterCoefficientsCalculation == &quot;AdaptiveStepInterpolation&quot;) )" desc="A factor rescaling the automatically chosen minimum carrier density stepsize used during calculations of the multi-Lorentzian IIR filter coefficients by the adaptive stepsize method.">
+    <RANGEDEF __key="range" min="0.0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="StepAdjustmentFactor" category="Numerical" value="0.5" type="float" unit="" exprType="Standard" isFunc="false" contextExpr="( ( (($GainShapeModel == &quot;Parabolic&quot;) &amp;&amp; ($ParabolicGainShapeFitting == &quot;MultiLorentzianIIR&quot;)) || ($GainShapeModel == &quot;File&quot;) ) &amp;&amp; ($FilterCoefficientsCalculation == &quot;AdaptiveStepInterpolation&quot;) )" desc="A factor controlling how rapidly the carrier density stepsize is adjusted during calculations of the multi-Lorentzian IIR filter coefficients by the adaptive stepsize method. Larger values correspond to more sensitive stepsize adjustment.">
+    <RANGEDEF __key="range" min="0.0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="VisualizationMode" category="Visualization" value="None" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Defines whether simulation result is displayed after simulation automatically, or is stored and  can be visualized later by demand, or is not generated at all.">
+    <ENUMVALUE __key="enum" value="StartAutomatically" />
+    <ENUMVALUE __key="enum" value="StartOnDemand" />
+    <ENUMVALUE __key="enum" value="None" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="SaveToFile" category="Visualization" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Defines whether selected longitudinal distribution(s) are saved to the file.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="Rewrite" category="Visualization" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( $SaveToFile == &quot;On&quot; )" desc="If On new data overwrites old in the LogFile. If Off, new data are appended to Logfile.">
+    <ENUMVALUE __key="enum" value="Off" />
+    <ENUMVALUE __key="enum" value="On" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="LogFile" category="Visualization" value="" type="outputfile" unit="" exprType="Standard" isFunc="false" contextExpr="( $SaveToFile == &quot;On&quot; )" desc="The name of a file in which to save longitudinal distribution(s) vs. laser length and gain fitting data." />
+  <STATEVALUE __key="value" label="Title" category="Visualization" value="" type="string" unit="" exprType="Standard" isFunc="false" contextExpr="( $VisualizationMode == &quot;StartAutomatically&quot; ) || ( $VisualizationMode == &quot;StartOnDemand&quot; )" desc="Title used to identify internal visualizer plots." />
+  <STATEVALUE __key="value" label="PlotInterval" category="Visualization" value="TimeWindow / 10" type="float" unit="s" exprType="Standard" isFunc="false" contextExpr="( $VisualizationMode == &quot;StartAutomatically&quot; ) || ( $VisualizationMode == &quot;StartOnDemand&quot; ) || ( $SaveToFile == &quot;On&quot; )" desc="Real time between two longitudinal plots.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="PowerForward" category="Visualization" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( $VisualizationMode == &quot;StartAutomatically&quot; ) || ( $VisualizationMode == &quot;StartOnDemand&quot; ) || ( $SaveToFile == &quot;On&quot; )" desc="Defines whether to select longitudinal power distribution of the forward-propagating wave for visualization or saving to file.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="PowerBackward" category="Visualization" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( $VisualizationMode == &quot;StartAutomatically&quot; ) || ( $VisualizationMode == &quot;StartOnDemand&quot; ) || ( $SaveToFile == &quot;On&quot; )" desc="Defines whether to select longitudinal power distribution of the backward-propagating wave for visualization or saving to file.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="PowerTotal" category="Visualization" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( $VisualizationMode == &quot;StartAutomatically&quot; ) || ( $VisualizationMode == &quot;StartOnDemand&quot; ) || ( $SaveToFile == &quot;On&quot; )" desc="Defines whether to select longitudinal power distribution of the total optical field (forward- and backward-propagating waves) for visualization or saving to file.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="CarrierDensity" category="Visualization" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="($ActiveRegionType == &quot;Bulk&quot;) &amp;&amp; (( $VisualizationMode == &quot;StartAutomatically&quot; ) || ( $VisualizationMode == &quot;StartOnDemand&quot; ) || ( $SaveToFile == &quot;On&quot; ))" desc="Defines whether to select longitudinal carrier density distribution in active region for visualization or saving to file.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="CarrierDensityMQW" category="Visualization" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="($ActiveRegionType == &quot;MQW&quot;) &amp;&amp; (( $VisualizationMode == &quot;StartAutomatically&quot; ) || ( $VisualizationMode == &quot;StartOnDemand&quot; ) || ( $SaveToFile == &quot;On&quot; ))" desc="Defines whether to select longitudinal carrier density distribution in MQW for visualization or saving to file.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="CarrierDensitySCH" category="Visualization" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="($ActiveRegionType == &quot;MQW&quot;) &amp;&amp; (( $VisualizationMode == &quot;StartAutomatically&quot; ) || ( $VisualizationMode == &quot;StartOnDemand&quot; ) || ( $SaveToFile == &quot;On&quot; ))" desc="Defines whether to select longitudinal carrier density distribution in SCH for visualization or saving to file.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="GainFitting" category="Visualization" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( (($GainShapeModel == &quot;File&quot;) || (($GainShapeModel == &quot;Parabolic&quot;) &amp;&amp; ($ParabolicGainShapeFitting == &quot;MultiLorentzianIIR&quot;))) &amp;&amp; (( $VisualizationMode == &quot;StartAutomatically&quot; ) || ( $VisualizationMode == &quot;StartOnDemand&quot; ) || ( $SaveToFile == &quot;On&quot; )) )" desc="Defines whether to select gain fitting data for visualization or saving to file.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="GainFittingCarrierDensities" category="Visualization" value="1.5e24 : 0.1e24 : 2.0e24" type="string" unit="1/m^3" exprType="Standard" isFunc="false" contextExpr="( (($GainShapeModel == &quot;File&quot;) || (($GainShapeModel == &quot;Parabolic&quot;) &amp;&amp; ($ParabolicGainShapeFitting == &quot;MultiLorentzianIIR&quot;))) &amp;&amp; (( $VisualizationMode == &quot;StartAutomatically&quot; ) || ( $VisualizationMode == &quot;StartOnDemand&quot; ) || ( $SaveToFile == &quot;On&quot; )) &amp;&amp; ( $GainFitting == &quot;On&quot;) )" desc="Defines the list of carrier density points for which the gain fitting  should be plotted or saved to file. The list may consist of one or more  ranges separated by commas. Each range should consist of three float numbers (start carrier density, density step, and end carrier density)  separated by colons. Example of two ranges with different density  steps: '1.5e24:0.1e24:2.0e24, 2.01e24:0.01e24:2.1e24'." />
+</SAVEDSTATES>

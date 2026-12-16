@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MASTER2 author="20180309" buildNum="924" created="2019-08-20T19:53:30.4786338Z" description="" domain="Auto" editor="20210154" encryptver="" keywords="" preserveIcon="true" product="VPI_TMM_OPTICALSYSTEMS.pro,VPI_CM_FIBERAMPLIFIER.pro,VPI_CM_ACTIVEPHOTONICS.pro" prodVer="11.5" ptName="Rx_APD_ADC_vtmg" resVersion="" singleEntity="Auto" singleEntThreads="1" ver="3">
+  <ICONDEF __key="icon" bounds="-3.0, -2.0, 3.0, 2.0">
+    <body __key="body">
+      <rect_body __key="gprim" fillcolor="#FFFFFFFF" linecolor="#FF000000" lineweight="1" position="-2.0, -2.0" size="4.0, 4.0" />
+    </body>
+    <decoration __key="decoration">
+      <textline __key="gprim" fillcolor="#FF000000" linecolor="#FF000000" lineweight="1" position="-1.81, -1.48" size="1.056666667, 1.2" text="Rx" textheight="1" />
+      <textline __key="gprim" fillcolor="#FF000000" linecolor="#FF000000" lineweight="1" position="-1.74, -0.05" size="3.16, 1.2" text="Pre-Amp. APD&#xD;&#xA;ADC (10-bit)" textheight="0.5" />
+    </decoration>
+    <physical __key="physical">
+      <line __key="gprim" linecolor="optical" lineweight="1" points="-3.0, 0.0, -2.0, 0.0" />
+      <line __key="gprim" linecolor="float" lineweight="1" points="3.0, 0.0, 2.0, 0.0" />
+    </physical>
+  </ICONDEF>
+  <INTERFACE __key="interface">
+    <PORTDEF __key="ports" dir="in" label="in" objectId="input1" type="optical">
+      <TERM __key="terms" look="icon" name="in" objectId="0">
+        <GEOMETRY __key="geom" rot="180" x="-3.0" y="0.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="out" label="out" objectId="output1" type="float">
+      <TERM __key="terms" look="icon" name="out" objectId="0">
+        <GEOMETRY __key="geom" x="3.0" y="0.0" />
+      </TERM>
+    </PORTDEF>
+    <STATEDEF __key="states" category="File" label="Bandwidth_APD" objectId="Bandwidth_APD" type="float">
+      <SETTING __key="default" exprType="standard" state="Bandwidth_APD" unit="GHz" value="10e9" />
+      <RANGEDEF __key="range" action="ignore" bounds="closed" maximum="1e11" minimum="0" />
+      <UNITDEF __key="unit" type="anytype" unit="GHz" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="parameter" label="Gain_pre_Amplifer" objectId="Gain_pre_Amplifer" type="float">
+      <SETTING __key="default" exprType="standard" state="Gain_pre_Amplifer" unit="dB" value="15" />
+      <RANGEDEF __key="range" action="ignore" bounds="closed" maximum="80" minimum="0" />
+      <UNITDEF __key="unit" type="anytype" unit="dB" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="parameter" label="Resolution_ADC" objectId="Resolution_ADC" type="int">
+      <SETTING __key="default" exprType="standard" state="Resolution_ADC" unit="bit" value="8" />
+      <RANGEDEF __key="range" action="ignore" bounds="closed" maximum="20" minimum="1" />
+      <UNITDEF __key="unit" type="anytype" unit="bit" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Seeding" label="RandomNumberSeed" objectId="RandomNumberSeed" type="float">
+      <SETTING __key="default" exprType="python" showOnSchematic="True" state="RandomNumberSeed" value="RNS_Rx" />
+      <UNITDEF __key="unit" type="anytype" unit="" />
+    </STATEDEF>
+  </INTERFACE>
+  <ENCRYPTION __key="encryption" password="">
+    <CONTENTS __key="contents">
+      <TOPOLOGY __key="topology">
+        <GRAPHDEF __key="graphics" />
+        <INSTANCE __key="instances" instanceId="FilterEl_vtms1" master="URN:VPI_LIB::TC Modules\Electrical Filters &amp; DSP\FilterEl.vtms:" resVersion="7.5" showInstanceId="False">
+          <GEOMETRY __key="geom" x="50.0" y="22.0" />
+          <SETTING __key="settings" exprType="standard" state="FilterType" value="LowPass" />
+          <SETTING __key="settings" exprType="standard" state="A" value="" />
+          <SETTING __key="settings" exprType="standard" state="B" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="TransferFunction" value="Bessel" />
+          <SETTING __key="settings" exprType="standard" showOnSchematic="True" state="Bandwidth" unit="Hz" value="Bandwidth_APD" />
+          <SETTING __key="settings" exprType="standard" state="CenterFrequency" unit="Hz" value="40e9" />
+          <SETTING __key="settings" exprType="standard" state="PassBandRipple" unit="dB" value="0.5" />
+          <SETTING __key="settings" exprType="standard" state="FilterOrderDefinition" value="FilterOrder" />
+          <SETTING __key="settings" exprType="standard" state="FilterOrder" value="4" />
+          <SETTING __key="settings" exprType="standard" state="GaussianOrder" value="1" />
+          <SETTING __key="settings" exprType="standard" state="StopBandwidth" unit="Hz" value="2*BitRateDefault" />
+          <SETTING __key="settings" exprType="standard" state="StopbandAttenuation" unit="dB" value="40" />
+          <SETTING __key="settings" exprType="standard" state="DataFilename" value="data.dat" />
+          <SETTING __key="settings" exprType="standard" state="DataFormat" value="Frequency Magnitude" />
+          <SETTING __key="settings" exprType="standard" state="LogScale" value="Automatic" />
+          <SETTING __key="settings" exprType="standard" state="FrequencyShift" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="FrequencyScaling" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="PowerScaling" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="NumberOfStepAndRepeat" value="1" />
+          <SETTING __key="settings" exprType="standard" state="FreeSpectralRange" unit="Hz" value="80e9" />
+          <SETTING __key="settings" exprType="standard" state="MinimumLoss" unit="dB" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="FrequencyAxisScaling" value="Logarithmic" />
+          <SETTING __key="settings" exprType="standard" state="MinimumPhase" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="InterpolationOrder" value="Cubic" />
+          <SETTING __key="settings" exprType="standard" state="ExtrapolationType" value="LastPoint" />
+          <SETTING __key="settings" exprType="standard" state="SetTransmission" unit="dB" value="-200" />
+          <SETTING __key="settings" exprType="standard" state="SetPhase" unit="deg" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="DigitalFilterOrder" value="64" />
+          <SETTING __key="settings" exprType="standard" state="ConserveMemory" value="On" />
+          <SETTING __key="settings" exprType="standard" state="InternalVisualizersList" value="Magnitude, Phase, Delay, ImpulseResponse" />
+          <SETTING __key="settings" exprType="standard" state="MagnitudeTitle" value="Magnitude" />
+          <SETTING __key="settings" exprType="standard" state="PhaseTitle" value="Phase" />
+          <SETTING __key="settings" exprType="standard" state="DelayTitle" value="Delay" />
+          <SETTING __key="settings" exprType="standard" state="ImpulseResponseTitle" value="Impulse Response" />
+          <SETTING __key="settings" exprType="standard" state="VisualizationMode" value="None" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="SaveToFile" value="On" />
+          <SETTING __key="settings" exprType="standard" state="LogFilename" value="" />
+          <SETTING __key="settings" exprType="standard" state="Magnitude" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="Phase" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="Delay" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="ImpulseResponse" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="DC_Block_vtms1" master="URN:VPI_LIB::TC Modules\Electrical Filters &amp; DSP\DC_Block.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="61.0" y="22.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Photodiode_vtms1" master="URN:VPI_LIB::TC Modules\Receivers\Photodiode.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="42.0" y="22.0" />
+          <SETTING __key="settings" exprType="standard" state="ResponsivityDescription" value="ResponsivityParameter" />
+          <SETTING __key="settings" exprType="standard" state="Responsivity" unit="A/W" value="0.7" />
+          <SETTING __key="settings" exprType="standard" state="ResponsivityFilename" value="" />
+          <SETTING __key="settings" exprType="standard" state="PhotodiodeModel" value="APD" />
+          <SETTING __key="settings" exprType="standard" state="DarkCurrent" unit="A" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="DarkCurrentMultiplied" unit="A" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="DarkCurrentNonMultiplied" unit="A" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="AvalancheMultiplication" value="2.53" />
+          <SETTING __key="settings" exprType="standard" state="IonizationCoefficient" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="ThermalNoiseDescription" value="ThermalNoise" />
+          <SETTING __key="settings" exprType="standard" state="ThermalNoise" unit="A/Hz^(1/2)" value="10.0e-12" />
+          <SETTING __key="settings" exprType="standard" state="ShotNoise" value="On" />
+          <SETTING __key="settings" exprType="standard" state="Temperature" unit="K" value="298" />
+          <SETTING __key="settings" exprType="standard" state="Voltage" unit="V" value="10" />
+          <SETTING __key="settings" exprType="standard" state="LoadResistance" unit="Ohm" value="50" />
+          <SETTING __key="settings" exprType="standard" state="DarkCurrentDescription" value="RefPoints" />
+          <SETTING __key="settings" exprType="standard" state="MultFactorDescription" value="RefPoints" />
+          <SETTING __key="settings" exprType="standard" state="DarkCurrentFilename" value="" />
+          <SETTING __key="settings" exprType="standard" state="MultFactorFilename" value="" />
+          <SETTING __key="settings" exprType="standard" state="RefTemperature" unit="K" value="233 298 358" />
+          <SETTING __key="settings" exprType="standard" state="RefVoltage1" unit="V" value="2" />
+          <SETTING __key="settings" exprType="standard" state="RefVoltage2" unit="V" value="7" />
+          <SETTING __key="settings" exprType="standard" state="RefDarkCurrent" unit="A" value="(1.5e-10, 10e-10) (1.5e-9, 10e-9) (7e-8, 2e-7)" />
+          <SETTING __key="settings" exprType="standard" state="RefMultFactor" value="(1, 30) (1, 5.5) (1, 3.2)" />
+          <SETTING __key="settings" exprType="standard" state="Algorithm" value="Average" />
+          <SETTING __key="settings" exprType="standard" state="InputPowerLevel" unit="W" value="1e-6" />
+          <SETTING __key="settings" exprType="standard" state="NoiseDynamic" unit="dB" value="3.0" />
+          <SETTING __key="settings" exprType="standard" state="NoiseResolution" unit="Hz" value="BitRateDefault/4." />
+          <SETTING __key="settings" exprType="standard" state="NoiseThreshold" unit="dB" value="-100" />
+          <SETTING __key="settings" exprType="standard" state="JoinSignalBands" value="Yes" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="AmpSysOpt_vtms1" master="URN:VPI_LIB::TC Modules\Optical Amplifiers\AmpSysOpt.vtms:" resVersion="7.5" showInstanceId="False">
+          <GEOMETRY __key="geom" x="34.0" y="22.0" />
+          <SETTING __key="settings" exprType="standard" state="AmplifierType" value="GainControlled" />
+          <SETTING __key="settings" exprType="standard" state="GainShapeDescription" value="GainShapeParameters" />
+          <SETTING __key="settings" exprType="standard" state="Gain" unit="dB" value="Gain_pre_Amplifer" />
+          <SETTING __key="settings" exprType="standard" state="GainTilt" unit="dB/Hz" value="0" />
+          <SETTING __key="settings" exprType="standard" state="GainTiltRefFreq" unit="Hz" value="193.1e12" />
+          <SETTING __key="settings" exprType="standard" state="GainShapeFilename" value="" />
+          <SETTING __key="settings" exprType="standard" state="OutputPowerMax" unit="W" value="1e6" />
+          <SETTING __key="settings" exprType="standard" state="OutputPower" unit="W" value="1" />
+          <SETTING __key="settings" exprType="standard" state="GainMax" unit="dB" value="100.0" />
+          <SETTING __key="settings" exprType="standard" state="SaturationPower" unit="W" value="10e-3" />
+          <SETTING __key="settings" exprType="standard" state="SaturationPowerType" value="OutputPower" />
+          <SETTING __key="settings" exprType="standard" state="NoiseDescription" value="NoiseFigureParameters" />
+          <SETTING __key="settings" exprType="standard" showOnSchematic="True" state="NoiseFigure" unit="dB" value="3.0" />
+          <SETTING __key="settings" exprType="standard" state="NoisePower" unit="W" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="NoiseTilt" unit="dB/Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="NoiseTiltRefFreq" unit="Hz" value="193.1e12" />
+          <SETTING __key="settings" exprType="standard" state="NoiseFigureFilename" value="" />
+          <SETTING __key="settings" exprType="standard" state="NoisePowerFilename" value="" />
+          <SETTING __key="settings" exprType="standard" state="NoiseBandwidth" unit="Hz" value="4e12" />
+          <SETTING __key="settings" exprType="standard" state="NoiseCenterFrequency" unit="Hz" value="194e12" />
+          <SETTING __key="settings" exprType="standard" state="PolarizFilter" value="None" />
+          <SETTING __key="settings" exprType="standard" state="FrequencyResolution" unit="Hz" value="100.0e9" />
+          <SETTING __key="settings" exprType="standard" state="GridReferenceFrequency" unit="Hz" value="193.1e12" />
+          <SETTING __key="settings" exprType="standard" state="NoiseDynamic" unit="dB" value="3.0" />
+          <SETTING __key="settings" exprType="standard" state="NoiseResolution" unit="Hz" value="BitRateDefault/4" />
+          <SETTING __key="settings" exprType="standard" state="NoiseThreshold" unit="dB" value="-100" />
+          <SETTING __key="settings" exprType="standard" state="DigitalFilterOrder" value="64" />
+          <SETTING __key="settings" exprType="standard" state="SampledSignals" value="On" />
+          <SETTING __key="settings" exprType="standard" state="ParameterizedSignals" value="On" />
+          <SETTING __key="settings" exprType="standard" state="Distortions" value="On" />
+          <SETTING __key="settings" exprType="standard" state="NoiseBins" value="On" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="0" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="input_vtmy1" master="URN:VPI_LIB::TC Modules\Wiring Tools\input.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="29.0" y="22.0" />
+          <SETTING __key="settings" exprType="standard" state="port" value="input1" />
+          <SETTING __key="settings" exprType="standard" state="label" value="in" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="output_vtmy1" master="URN:VPI_LIB::TC Modules\Wiring Tools\output.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="84.0" y="22.0" />
+          <SETTING __key="settings" exprType="standard" state="port" value="output1" />
+          <SETTING __key="settings" exprType="standard" state="label" value="out" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="ADC_vtms1" master="URN:VPI_LIB::TC Modules\Timing &amp; Sampling\ADC.vtms:" resVersion="9.1" showInstanceId="False">
+          <GEOMETRY __key="geom" x="68.0" y="22.0" />
+          <SETTING __key="settings" exprType="standard" state="SamplingRate" unit="Hz" value="BitRateDefault" />
+          <SETTING __key="settings" exprType="standard" state="StartTime" unit="s" value="8e-10" />
+          <SETTING __key="settings" exprType="standard" state="TransferFunction" value="Bipolar" />
+          <SETTING __key="settings" exprType="standard" state="TransferFunctionFilename" value="" />
+          <SETTING __key="settings" exprType="standard" state="Resolution" unit="bit" value="Resolution_ADC" />
+          <SETTING __key="settings" exprType="standard" state="FSRdefinition" value="Relative" />
+          <SETTING __key="settings" exprType="standard" state="Range" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="Vmin" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="Vmax" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="HalfLSBOffset" value="Yes" />
+          <SETTING __key="settings" exprType="standard" state="SamplingJitter" value="Uniform" />
+          <SETTING __key="settings" exprType="standard" state="RMS" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="OffsetError" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="GainError" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="NonlinearityError" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="RestoreSampleRate" value="No" />
+          <SETTING __key="settings" exprType="standard" state="Interpolation" value="No" />
+          <SETTING __key="settings" exprType="standard" state="ShowENoB" value="No" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="UnPk_M_vtms1" master="URN:VPI_LIB::TC Modules\Signal Processing\Matrix Operations\Matrix-Vector Conversions\UnPk_M.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="75.0" y="22.0" />
+          <SETTING __key="settings" exprType="standard" state="numRows" value="120" />
+          <SETTING __key="settings" exprType="standard" state="numCols" value="1" />
+        </INSTANCE>
+        <LINK __key="links" inst1="FilterEl_vtms1" inst2="Photodiode_vtms1" points="47.0, 22.0, 45.0, 22.0" port1="input" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="AmpSysOpt_vtms1" inst2="Photodiode_vtms1" points="37.0, 22.0, 39.0, 22.0" port1="output" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="DC_Block_vtms1" inst2="FilterEl_vtms1" points="58.0, 22.0, 53.0, 22.0" port1="input" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="input_vtmy1" inst2="AmpSysOpt_vtms1" points="29.0, 22.0, 31.0, 22.0" port1="input" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="UnPk_M_vtms1" inst2="ADC_vtms1" points="72.0, 22.0, 71.0, 22.0" port1="input" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="UnPk_M_vtms1" inst2="output_vtmy1" points="78.0, 22.0, 84.0, 22.0" port1="output" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="DC_Block_vtms1" inst2="ADC_vtms1" points="64.0, 22.0, 65.0, 22.0" port1="output" port2="input" term1="0" term2="0" width="1" />
+        <properties __key="properties" />
+        <TEXTBOX __key="texts" font="sansserif, microsoft sans serif, tahoma" fontsize="0.8" height="0.9066667" horizjust="left" instanceId="caption_FilterEl_vtms1" preservesize="False" text="Bandwidth = Bandwidth_APD Hz" textcol="black" vertjust="center" width="11.63333">
+          <GEOMETRY __key="geom" x="51.57156" y="24.88275" />
+        </TEXTBOX>
+        <TEXTBOX __key="texts" font="sansserif, microsoft sans serif, tahoma" fontsize="0.8" height="0.9066667" horizjust="left" instanceId="caption_AmpSysOpt_vtms1" preservesize="False" text="NoiseFigure = 3.0 dB" textcol="black" vertjust="center" width="7.51">
+          <GEOMETRY __key="geom" x="34.505" y="24.895" />
+        </TEXTBOX>
+        <TEXTBOX __key="texts" font="sansserif" fontsize="0.8" height="1.813333" horizjust="left" instanceId="schematic_parameters" preservesize="False" text="SCHEMATIC PARAMETERS:&#xD;\nRandomNumberSeed = RNS_Rx [Py]" textcol="black" vertjust="center" width="13.31">
+          <GEOMETRY __key="geom" x="6.721667" y="0.9733336" />
+        </TEXTBOX>
+      </TOPOLOGY>
+    </CONTENTS>
+  </ENCRYPTION>
+</MASTER2>

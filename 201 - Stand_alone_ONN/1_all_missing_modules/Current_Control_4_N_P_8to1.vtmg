@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MASTER2 author="20180309" buildNum="924" created="2019-08-20T19:12:12.3346702Z" description="" domain="Auto" editor="20210154" encryptver="" keywords="" preserveIcon="true" product="VPI_TMM_OPTICALSYSTEMS.pro,VPI_CM_FIBERAMPLIFIER.pro,VPI_CM_ACTIVEPHOTONICS.pro" prodVer="11.5" ptName="Current_Control_4_N_P_8to1_vtmg" resVersion="" singleEntity="Auto" singleEntThreads="1" ver="3">
+  <ICONDEF __key="icon" bounds="-2.0, -2.0, 2.0, 3.0">
+    <body __key="body">
+      <rect_body __key="gprim" fillcolor="#FFFFFFFF" linecolor="#FF000000" lineweight="1" position="-2.0, -1.99" size="4.0, 4.0" />
+    </body>
+    <decoration __key="decoration">
+      <rect __key="gprim" linecolor="#FF000000" lineweight="1" position="-2.0, -2.0" size="4.0, 4.0" />
+      <oval __key="gprim" linecolor="#FF000000" lineweight="1" position="-1.86, -0.81" size="1.1, 1.1" />
+      <rect __key="gprim" fillcolor="#FF000000" linecolor="#FF000000" lineweight="1" position="-1.87, -0.305" size="1.1, 0.05" />
+      <rect __key="gprim" fillcolor="#FF000000" linecolor="#FF000000" lineweight="1" position="-1.335, -1.28" size="0.05, 0.45" />
+      <rect __key="gprim" fillcolor="#FF000000" linecolor="#FF000000" lineweight="1" position="-1.335, 0.31" size="0.05, 1.7" />
+      <rect __key="gprim" fillcolor="#FF000000" linecolor="#FF000000" lineweight="1" position="-0.155, 0.29" size="0.05, 1.7" />
+      <oval __key="gprim" linecolor="#FF000000" lineweight="1" position="-0.68, -0.81" size="1.1, 1.1" />
+      <rect __key="gprim" fillcolor="#FF000000" linecolor="#FF000000" lineweight="1" position="-0.67, -0.305" size="1.1, 0.05" />
+      <rect __key="gprim" fillcolor="#FF000000" linecolor="#FF000000" lineweight="1" position="-0.165, -1.26" size="0.05, 0.45" />
+      <textline __key="gprim" fillcolor="#FF000000" linecolor="#FF000000" lineweight="1" position="0.87, -1.0" size="0.65, 1.2" text="..." textheight="1" />
+    </decoration>
+    <physical __key="physical">
+      <line __key="gprim" linecolor="anytype" lineweight="1" points="0.0, 3.0, 0.0, 2.0" />
+    </physical>
+  </ICONDEF>
+  <INTERFACE __key="interface">
+    <PORTDEF __key="ports" dir="out" label="out" objectId="output1" type="anytype" width="-1">
+      <TERM __key="terms" look="icon" name="out" objectId="0">
+        <GEOMETRY __key="geom" rot="90" x="0.0" y="3.0" />
+      </TERM>
+    </PORTDEF>
+    <STATEDEF __key="states" category="Element_Sign" label="A0" objectId="A0" type="int">
+      <SETTING __key="default" exprType="standard" state="A0" value="0" />
+      <RANGEDEF __key="range" action="ignore" bounds="closed" maximum="1" minimum="0" />
+      <UNITDEF __key="unit" type="anytype" unit="" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Element_Sign" label="A1" objectId="A1" type="int">
+      <SETTING __key="default" exprType="standard" state="A1" value="0" />
+      <RANGEDEF __key="range" action="ignore" bounds="closed" maximum="1" minimum="0" />
+      <UNITDEF __key="unit" type="anytype" unit="" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Element_Sign" label="A2" objectId="A2" type="int">
+      <SETTING __key="default" exprType="standard" state="A2" value="0" />
+      <RANGEDEF __key="range" action="ignore" bounds="closed" maximum="1" minimum="0" />
+      <UNITDEF __key="unit" type="anytype" unit="" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Element_Sign" label="A3" objectId="A3" type="int">
+      <SETTING __key="default" exprType="standard" state="A3" value="0" />
+      <RANGEDEF __key="range" action="ignore" bounds="closed" maximum="1" minimum="0" />
+      <UNITDEF __key="unit" type="anytype" unit="" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Current_Weight_SOA" label="Current_SOA_1" objectId="Current_SOA_1" type="float">
+      <SETTING __key="default" exprType="standard" state="Current_SOA_1" unit="mA" value="7e-2" />
+      <RANGEDEF __key="range" action="ignore" bounds="closed" maximum="3e-1" minimum="0" />
+      <UNITDEF __key="unit" type="anytype" unit="mA" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Current_Weight_SOA" label="Current_SOA_2" objectId="Current_SOA_2" type="float">
+      <SETTING __key="default" exprType="standard" state="Current_SOA_2" unit="mA" value="7e-2" />
+      <RANGEDEF __key="range" action="ignore" bounds="closed" maximum="3e-1" minimum="0" />
+      <UNITDEF __key="unit" type="anytype" unit="mA" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Current_Weight_SOA" label="Current_SOA_3" objectId="Current_SOA_3" type="float">
+      <SETTING __key="default" exprType="standard" state="Current_SOA_3" unit="mA" value="7e-2" />
+      <RANGEDEF __key="range" action="ignore" bounds="closed" maximum="3e-1" minimum="0" />
+      <UNITDEF __key="unit" type="anytype" unit="mA" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Current_Weight_SOA" label="Current_SOA_4" objectId="Current_SOA_4" type="float">
+      <SETTING __key="default" exprType="standard" state="Current_SOA_4" unit="mA" value="7e-2" />
+      <RANGEDEF __key="range" action="ignore" bounds="closed" maximum="3e-1" minimum="0" />
+      <UNITDEF __key="unit" type="anytype" unit="mA" />
+    </STATEDEF>
+  </INTERFACE>
+  <ENCRYPTION __key="encryption" password="">
+    <CONTENTS __key="contents">
+      <TOPOLOGY __key="topology">
+        <GRAPHDEF __key="graphics" />
+        <INSTANCE __key="instances" instanceId="DC_Source_vtms1" master="URN:VPI_LIB::TC Modules\Electrical Sources\DC_Source.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="9.0" y="15.0" />
+          <SETTING __key="settings" exprType="standard" state="Amplitude" unit="V or A" value="Current_SOA_1*A0" />
+          <SETTING __key="settings" exprType="standard" state="SampleRate" unit="Hz" value="SampleRateDefault" />
+          <SETTING __key="settings" exprType="standard" state="AddLogicalInfo" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="OutputDataType" value="Samples" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="DC_Source_vtms2" master="URN:VPI_LIB::TC Modules\Electrical Sources\DC_Source.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="19.0" y="15.0" />
+          <SETTING __key="settings" exprType="standard" state="Amplitude" unit="V or A" value="Current_SOA_3*A2" />
+          <SETTING __key="settings" exprType="standard" state="SampleRate" unit="Hz" value="SampleRateDefault" />
+          <SETTING __key="settings" exprType="standard" state="AddLogicalInfo" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="OutputDataType" value="Samples" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="DC_Source_vtms3" master="URN:VPI_LIB::TC Modules\Electrical Sources\DC_Source.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="14.0" y="15.0" />
+          <SETTING __key="settings" exprType="standard" state="Amplitude" unit="V or A" value="Current_SOA_2*A1" />
+          <SETTING __key="settings" exprType="standard" state="SampleRate" unit="Hz" value="SampleRateDefault" />
+          <SETTING __key="settings" exprType="standard" state="AddLogicalInfo" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="OutputDataType" value="Samples" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="DC_Source_vtms4" master="URN:VPI_LIB::TC Modules\Electrical Sources\DC_Source.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="24.0" y="15.0" />
+          <SETTING __key="settings" exprType="standard" state="Amplitude" unit="V or A" value="Current_SOA_4*A3" />
+          <SETTING __key="settings" exprType="standard" state="SampleRate" unit="Hz" value="SampleRateDefault" />
+          <SETTING __key="settings" exprType="standard" state="AddLogicalInfo" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="OutputDataType" value="Samples" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="DC_Source_vtms5" master="URN:VPI_LIB::TC Modules\Electrical Sources\DC_Source.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="60.0" y="15.0" />
+          <SETTING __key="settings" exprType="standard" state="Amplitude" unit="V or A" value="Current_SOA_3*(1-A2)" />
+          <SETTING __key="settings" exprType="standard" state="SampleRate" unit="Hz" value="SampleRateDefault" />
+          <SETTING __key="settings" exprType="standard" state="AddLogicalInfo" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="OutputDataType" value="Samples" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="DC_Source_vtms6" master="URN:VPI_LIB::TC Modules\Electrical Sources\DC_Source.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="55.0" y="15.0" />
+          <SETTING __key="settings" exprType="standard" state="Amplitude" unit="V or A" value="Current_SOA_2*(1-A1)" />
+          <SETTING __key="settings" exprType="standard" state="SampleRate" unit="Hz" value="SampleRateDefault" />
+          <SETTING __key="settings" exprType="standard" state="AddLogicalInfo" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="OutputDataType" value="Samples" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="DC_Source_vtms7" master="URN:VPI_LIB::TC Modules\Electrical Sources\DC_Source.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="65.0" y="15.0" />
+          <SETTING __key="settings" exprType="standard" state="Amplitude" unit="V or A" value="Current_SOA_4*(1-A3)" />
+          <SETTING __key="settings" exprType="standard" state="SampleRate" unit="Hz" value="SampleRateDefault" />
+          <SETTING __key="settings" exprType="standard" state="AddLogicalInfo" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="OutputDataType" value="Samples" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="DC_Source_vtms8" master="URN:VPI_LIB::TC Modules\Electrical Sources\DC_Source.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="50.0" y="15.0" />
+          <SETTING __key="settings" exprType="standard" state="Amplitude" unit="V or A" value="Current_SOA_1*(1-A0)" />
+          <SETTING __key="settings" exprType="standard" state="SampleRate" unit="Hz" value="SampleRateDefault" />
+          <SETTING __key="settings" exprType="standard" state="AddLogicalInfo" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="OutputDataType" value="Samples" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreate4_1_vtms1" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusCreate4_1.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="25.0" y="28.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreate4_1_vtms2" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusCreate4_1.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="41.0" y="28.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="output_vtmy1" master="URN:VPI_LIB::TC Modules\Wiring Tools\output.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="31.0" y="45.0" />
+          <SETTING __key="settings" exprType="standard" state="port" value="output1" />
+          <SETTING __key="settings" exprType="standard" state="label" value="out" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusMerge_vtms1" master="URN:VPI_LIB::TC Modules\Signal Processing\Higher Order Functions (HOF)\Bus Manipulation\BusMerge.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="31.0" y="34.0" />
+        </INSTANCE>
+        <LINK __key="links" inst1="BusCreate4_1_vtms1" inst2="DC_Source_vtms1" points="24.0, 27.0, 24.0, 21.0, 9.0, 21.0, 9.0, 18.0" port1="input" port2="Output" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="DC_Source_vtms3" inst2="BusCreate4_1_vtms1" points="14.0, 18.0, 14.0, 20.0, 25.0, 20.0, 25.0, 27.0" port1="Output" port2="input" term1="0" term2="3" width="1" />
+        <LINK __key="links" inst1="DC_Source_vtms2" inst2="BusCreate4_1_vtms1" points="19.0, 18.0, 19.0, 19.0, 26.0, 19.0, 26.0, 27.0" port1="Output" port2="input" term1="0" term2="2" width="1" />
+        <LINK __key="links" inst1="BusCreate4_1_vtms1" inst2="DC_Source_vtms4" points="27.0, 27.0, 27.0, 18.0, 24.0, 18.0" port1="input" port2="Output" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreate4_1_vtms2" inst2="DC_Source_vtms8" points="40.0, 27.0, 40.0, 18.0, 50.0, 18.0" port1="input" port2="Output" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreate4_1_vtms2" inst2="DC_Source_vtms6" points="41.0, 27.0, 41.0, 19.0, 55.0, 19.0, 55.0, 18.0" port1="input" port2="Output" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreate4_1_vtms2" inst2="DC_Source_vtms5" points="42.0, 27.0, 42.0, 20.0, 60.0, 20.0, 60.0, 18.0" port1="input" port2="Output" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreate4_1_vtms2" inst2="DC_Source_vtms7" points="43.0, 27.0, 43.0, 21.0, 65.0, 21.0, 65.0, 18.0" port1="input" port2="Output" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreate4_1_vtms1" inst2="BusMerge_vtms1" points="25.0, 28.0, 30.0, 28.0, 30.0, 32.0" port1="output" port2="bottom" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusCreate4_1_vtms2" inst2="BusMerge_vtms1" points="41.0, 28.0, 32.0, 28.0, 32.0, 32.0" port1="output" port2="top" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusMerge_vtms1" inst2="output_vtmy1" points="31.0, 35.0, 31.0, 45.0" port1="output" port2="output" term1="0" term2="0" width="1" />
+        <properties __key="properties" />
+      </TOPOLOGY>
+    </CONTENTS>
+  </ENCRYPTION>
+</MASTER2>

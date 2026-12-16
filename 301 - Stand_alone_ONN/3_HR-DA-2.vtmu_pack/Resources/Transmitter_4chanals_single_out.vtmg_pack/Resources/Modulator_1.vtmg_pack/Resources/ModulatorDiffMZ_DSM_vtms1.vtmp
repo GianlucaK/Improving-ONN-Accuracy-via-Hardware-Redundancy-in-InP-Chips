@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+<SAVEDSTATES master="ModulatorDiffMZ_DSM.vtms" ver="2.0">
+  <STATEVALUE __key="value" label="VpiDC" category="Physical" value="VpiDC" type="float" unit="V" exprType="Standard" isFunc="false" contextExpr="" desc="DC voltage required for pi phase change (volts).">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="VpiRF" category="Physical" value="VpiRF" type="float" unit="V" exprType="Standard" isFunc="false" contextExpr="" desc="Peak RF voltage required for pi phase change (volts).">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="InsertionLoss" category="Physical" value="InsertionLoss" type="float" unit="dB" exprType="Standard" isFunc="false" contextExpr="" desc="Insertion loss of the modulator (dB).">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ExtinctionRatio" category="Physical" value="ExtinctionRatio" type="float" unit="dB" exprType="Standard" isFunc="false" contextExpr="" desc="Intrinsic extinction ratio (dB) - the maximum possible extinction ratio of the MZ.">
+    <RANGEDEF __key="range" min="6.1" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="LowerArmPhaseSense" category="Physical" value="NEGATIVE" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Specifies whether for a given applied voltage, the phase change in the MZ's lower arm is the same sign as the upper arm (POSITIVE), or whether it is the opposite sign (NEGATIVE).">
+    <ENUMVALUE __key="enum" value="POSITIVE" />
+    <ENUMVALUE __key="enum" value="NEGATIVE" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="dVpiDC_dTemperature" category="Physical" value="0" type="float" unit="V/degC" exprType="Standard" isFunc="false" contextExpr="" desc="First-order temperature dependence of VpiDC.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="dVpiRF_dTemperature" category="Physical" value="0" type="float" unit="V/degC" exprType="Standard" isFunc="false" contextExpr="" desc="First-order temperature dependence of VpiRF.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="OperatingTemperature" category="Physical" value="25" type="float" unit="degC" exprType="Standard" isFunc="false" contextExpr="" desc="Temperature used for temperature dependencies.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ReferenceTemperature" category="Physical" value="25" type="float" unit="degC" exprType="Standard" isFunc="false" contextExpr="" desc="Reference temperature for temperature dependencies.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="S21_BandwidthResponse" category="Physical" value="{S21_BandwidthResponse}" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Defines the type of S21 spectral shape. It can be either ideal, or read from a file, or calculated using  modulator characteristics.">
+    <ENUMVALUE __key="enum" value="Ideal" />
+    <ENUMVALUE __key="enum" value="Parameters" />
+    <ENUMVALUE __key="enum" value="ReadFromFile" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ElectrodeLengthUpper" category="Physical" value="40.0e-3" type="float" unit="m" exprType="Standard" isFunc="false" contextExpr="( ($S21_BandwidthResponse==&quot;Parameters&quot;) )" desc="Length of the upper electrode.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="IndexMismatchUpper" category="Physical" value="0.05" type="float" unit="" exprType="Standard" isFunc="false" contextExpr="( ($S21_BandwidthResponse==&quot;Parameters&quot;) )" desc="Difference between the microwave and optical index in the upper electrode.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="MicrowaveLossUpper" category="Physical" value="0.005" type="float" unit="dB/m/sqrt(Hz)" exprType="Standard" isFunc="false" contextExpr="( ($S21_BandwidthResponse==&quot;Parameters&quot;) )" desc="Microwave loss coefficient in the upper electrode.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ElectrodeLengthLower" category="Physical" value="40.0e-3" type="float" unit="m" exprType="Standard" isFunc="false" contextExpr="( ($S21_BandwidthResponse==&quot;Parameters&quot;) )" desc="Length of the lower electrode.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="IndexMismatchLower" category="Physical" value="0.05" type="float" unit="" exprType="Standard" isFunc="false" contextExpr="( ($S21_BandwidthResponse==&quot;Parameters&quot;) )" desc="Difference between the microwave and optical index in the lower electrode.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="MicrowaveLossLower" category="Physical" value="0.005" type="float" unit="dB/m/sqrt(Hz)" exprType="Standard" isFunc="false" contextExpr="( ($S21_BandwidthResponse==&quot;Parameters&quot;) )" desc="Microwave loss coefficient in the lower electrode.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="DataFilename" category="Physical" value="{DataFilename}" type="inputfilearray" unit="" exprType="Standard" isFunc="false" contextExpr="( ($S21_BandwidthResponse==&quot;ReadFromFile&quot;) )" desc="Name(s) of file(s) containing measured S21 data. If two files are specified, the first one is used for upper electrode, the second is used for lower electrode. If only one file is specified, it is used for both upper  and lower electrodes." />
+  <STATEVALUE __key="value" label="DigitalFilterOrder" category="Physical" value="1024" type="int" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="The order of a FIR filter employed for aperiodic simulation.">
+    <RANGEDEF __key="range" min="8" max="4096" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="LogicalChannelReference" category="Enhanced" value="UpperRfElectrode" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Specifies which RF electrical input to use for logical channel information.">
+    <ENUMVALUE __key="enum" value="UpperRfElectrode" />
+    <ENUMVALUE __key="enum" value="LowerRfElectrode" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ChannelIndex" category="Enhanced" value="-1" type="int" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Logical channels created at different simulation runs or loop iterations can be accessed by their channel index. This specifies the index of the logical channel related to the modulating signal. The index is counted starting from 0 in the ascending order. Negative numbers represent counting from the highest index (-1) in the descending order.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="Active" category="Enhanced" value="{Active}" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Defines if the module is active or not.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+</SAVEDSTATES>

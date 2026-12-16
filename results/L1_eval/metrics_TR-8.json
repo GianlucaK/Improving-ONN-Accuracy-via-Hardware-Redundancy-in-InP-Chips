@@ -1,0 +1,30 @@
+{
+  "config": "TR-8",
+  "n_samples": 2,
+  "nrmse_nn_vs_mmu_mean": 0.05727224199175874,
+  "nrmse_nn_vs_mmu_mean_variance": 1.9984913723435222e-08,
+  "nrmse_per_neuron": [
+    0.06814515800410993,
+    0.07115770809429522,
+    0.06551556882523371,
+    0.09463390608590387
+  ],
+  "nrmse_spread_per_sample": [
+    0.0054635029604859905,
+    0.0054635029604859905
+  ],
+  "nrmse_spread_mean": 0.0055,
+  "nrmse_spread_std": 0.0,
+  "acc_nn_baseline": 1.0,
+  "loss_nn_baseline": 0.1721707433462143,
+  "acc_onn_mean": 0.9541666666666666,
+  "acc_onn_std": 0.004166666666666707,
+  "acc_onn_per_sample": [
+    0.95,
+    0.9583333333333334
+  ],
+  "loss_onn_per_sample": [
+    0.1941855549812317,
+    0.1891835480928421
+  ]
+}

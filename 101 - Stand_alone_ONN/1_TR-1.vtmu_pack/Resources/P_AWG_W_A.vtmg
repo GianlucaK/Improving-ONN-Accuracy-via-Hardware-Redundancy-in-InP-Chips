@@ -1,0 +1,1747 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MASTER2 author="20210154" buildNum="924" created="2025-09-16T12:05:25.9180698Z" description="" domain="Auto" editor="20210154" encryptver="" keywords="" preserveIcon="true" product="VPI_TMM_OPTICALSYSTEMS.pro,VPI_CM_FIBERAMPLIFIER.pro,VPI_CM_ACTIVEPHOTONICS.pro" prodVer="11.5" ptName="P_AWG_W_A" resVersion="" singleEntity="Auto" singleEntThreads="1" ver="3">
+  <ICONDEF __key="icon" bounds="-3.0, -4.0, 3.0, 3.0">
+    <body __key="body">
+      <rect_body __key="gprim" fillcolor="#FFFFFFFF" linecolor="#FF000000" lineweight="1" position="-1.992, -3.0" size="4.0, 6.0" />
+    </body>
+    <decoration __key="decoration">
+      <textline __key="gprim" fillcolor="#FF000000" linecolor="#FF000000" lineweight="1" position="-1.104, -1.304" size="2.343333333, 1.44" text="Photonic&#xD;&#xA;MMU" textheight="0.6" />
+    </decoration>
+    <physical __key="physical">
+      <line __key="gprim" linecolor="electrical" lineweight="1" points="-1.0, -4.0, -1.0, -3.0" />
+      <line __key="gprim" linecolor="anytype" lineweight="1" points="0.0, -4.0, 0.0, -3.0" />
+      <line __key="gprim" linecolor="anytype" lineweight="1" points="1.0, -4.0, 1.0, -3.0" />
+      <line __key="gprim" linecolor="optical" lineweight="1" points="-3.0, 0.0, -1.992, 0.016" />
+      <line __key="gprim" linecolor="optical" lineweight="1" points="3.0, -2.0, 2.0, -2.0" />
+      <line __key="gprim" linecolor="optical" lineweight="1" points="3.0, -1.0, 2.0, -1.0" />
+      <line __key="gprim" linecolor="optical" lineweight="1" points="3.0, 1.0, 2.0, 1.0" />
+      <line __key="gprim" linecolor="optical" lineweight="1" points="3.0, 2.0, 2.0, 2.0" />
+    </physical>
+  </ICONDEF>
+  <INTERFACE __key="interface">
+    <PORTDEF __key="ports" dir="in" label="in" objectId="input1" type="electrical" width="-1">
+      <TERM __key="terms" look="icon" objectId="0">
+        <GEOMETRY __key="geom" rot="270" x="-1.0" y="-4.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="in" label="in" objectId="input2" type="anytype" width="-1">
+      <TERM __key="terms" look="icon" objectId="0">
+        <GEOMETRY __key="geom" rot="270" x="0.0" y="-4.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="in" label="in" objectId="input4" type="anytype" width="-1">
+      <TERM __key="terms" look="icon" objectId="0">
+        <GEOMETRY __key="geom" rot="270" x="1.0" y="-4.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="in" label="in" objectId="input3" type="optical">
+      <TERM __key="terms" look="icon" objectId="0">
+        <GEOMETRY __key="geom" rot="180" x="-3.0" y="0.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="out" label="out" objectId="output4" type="optical">
+      <TERM __key="terms" look="icon" objectId="0">
+        <GEOMETRY __key="geom" x="3.0" y="-2.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="out" label="out" objectId="output1" type="optical">
+      <TERM __key="terms" look="icon" objectId="0">
+        <GEOMETRY __key="geom" x="3.0" y="-1.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="out" label="out" objectId="output2" type="optical">
+      <TERM __key="terms" look="icon" objectId="0">
+        <GEOMETRY __key="geom" x="3.0" y="1.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="out" label="out" objectId="output3" type="optical">
+      <TERM __key="terms" look="icon" objectId="0">
+        <GEOMETRY __key="geom" x="3.0" y="2.0" />
+      </TERM>
+    </PORTDEF>
+    <STATEDEF __key="states" category="New category1" label="Laser_WL_1" objectId="Laser_WL_1" type="float">
+      <SETTING __key="default" exprType="standard" state="Laser_WL_1" unit="Hz" value="193.1e12" />
+      <UNITDEF __key="unit" type="anytype" unit="Hz" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="New category1" label="GridFr" objectId="GridFr" type="float">
+      <SETTING __key="default" exprType="standard" state="GridFr" unit="Hz" value="4e11" />
+      <UNITDEF __key="unit" type="anytype" unit="Hz" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="New category1" label="loss_m" objectId="loss_m" type="float">
+      <SETTING __key="default" exprType="standard" state="loss_m" unit="dB/m" value="500" />
+      <UNITDEF __key="unit" type="anytype" unit="dB/m" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="New category1" label="RandomNumberSeed" objectId="RandomNumberSeed" type="float">
+      <SETTING __key="default" exprType="standard" state="RandomNumberSeed" value="{RandomNumberSeed}" />
+      <UNITDEF __key="unit" type="anytype" unit="" />
+    </STATEDEF>
+  </INTERFACE>
+  <ENCRYPTION __key="encryption" password="">
+    <CONTENTS __key="contents">
+      <TOPOLOGY __key="topology">
+        <GRAPHDEF __key="graphics" />
+        <INSTANCE __key="instances" instanceId="AWG_M_N_vtms1" master="URN:VPI_LIB::TC Modules\PIC Elements\AWG_M_N.vtms:" resVersion="9.8" showInstanceId="False">
+          <GEOMETRY __key="geom" x="65.4" y="31.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="left" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="right" />
+          <SETTING __key="settings" exprType="standard" state="ModelType" value="Datasheet" />
+          <SETTING __key="settings" exprType="standard" state="NumberOfLeftPorts" value="8" />
+          <SETTING __key="settings" exprType="standard" state="ReverseLeftPorts" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="NumberOfRightPorts" value="8" />
+          <SETTING __key="settings" exprType="standard" state="ReverseRightPorts" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="SmatrixInputFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InterpolationOrder" value="Linear" />
+          <SETTING __key="settings" exprType="standard" state="DelayTime" unit="s" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="ChannelFrequency" unit="Hz" value="Laser_WL_1" />
+          <SETTING __key="settings" exprType="standard" state="ChannelSpacingLeft" unit="Hz" value="GridFr" />
+          <SETTING __key="settings" exprType="standard" state="ChannelSpacingRight" unit="Hz" value="GridFr" />
+          <SETTING __key="settings" exprType="standard" state="Colorless" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="FreeSpectralRange" unit="Hz" value="2.5e12" />
+          <SETTING __key="settings" exprType="standard" state="AddFrequencyVariations" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="ChannelFrequencyOffset" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="ChannelFrequencyVariation" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="ChannelFrequencyVariationType" value="RandomNormal" />
+          <SETTING __key="settings" exprType="standard" state="ChannelRandomNumberSeed" value="0" />
+          <SETTING __key="settings" exprType="standard" state="PassbandType" value="Ideal" />
+          <SETTING __key="settings" exprType="standard" state="MultipleGaussianShapes" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="AutomaticNumberOfGaussians" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="NumberOfGaussians" value="2" />
+          <SETTING __key="settings" exprType="standard" state="MaxPassbandRipple" unit="dB" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="PassbandClearWindow" unit="Hz" value="25.0e9" />
+          <SETTING __key="settings" exprType="standard" state="AutomaticGaussianOrder" value="On" />
+          <SETTING __key="settings" exprType="standard" state="GaussianOrder" value="2.0" />
+          <SETTING __key="settings" exprType="standard" state="NumberOfArrayedWaveguides" value="200" />
+          <SETTING __key="settings" exprType="standard" state="BandwidthDefinition" value="Bandwidth_3dB" />
+          <SETTING __key="settings" exprType="standard" state="Bandwidth_1dB" unit="Hz" value="25.0e9" />
+          <SETTING __key="settings" exprType="standard" state="Bandwidth_3dB" unit="Hz" value="50.0e9" />
+          <SETTING __key="settings" exprType="standard" state="RandomPhaseNoise" unit="deg" value="5.0" />
+          <SETTING __key="settings" exprType="standard" state="PhaseNoiseRandomNumberSeed" value="0" />
+          <SETTING __key="settings" exprType="standard" state="InputDataFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="AddPassbandRipple" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="RippleAmplitude" unit="dB" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="RippleOffset" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="RipplePeriod" unit="Hz" value="5.0e9" />
+          <SETTING __key="settings" exprType="standard" state="RippleFrequencyRange" unit="Hz" value="(-12.5e9, 12.5e9)" />
+          <SETTING __key="settings" exprType="standard" state="AdjustChromaticDispersion" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="DispersionMinimum" unit="s/m" value="-1.0e-2" />
+          <SETTING __key="settings" exprType="standard" state="DispersionMaximum" unit="s/m" value="1.0e-2" />
+          <SETTING __key="settings" exprType="standard" state="DispersionOffset" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="DispersionPeriod" unit="Hz" value="5.0e9" />
+          <SETTING __key="settings" exprType="standard" state="DispersionFrequencyRange" unit="Hz" value="(-12.5e9, 12.5e9)" />
+          <SETTING __key="settings" exprType="standard" state="AdjustCrosstalks" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="CrosstalkClearWindow" unit="Hz" value="180.0e9" />
+          <SETTING __key="settings" exprType="standard" state="AdjacentCrosstalk" unit="dB" value="30" />
+          <SETTING __key="settings" exprType="standard" state="CrosstalkDefinition" value="NonAdjacentCrosstalk" />
+          <SETTING __key="settings" exprType="standard" state="NonAdjacentCrosstalk" unit="dB" value="45" />
+          <SETTING __key="settings" exprType="standard" state="TotalCrosstalk" unit="dB" value="30" />
+          <SETTING __key="settings" exprType="standard" state="AdjustInsertionLosses" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="InsertionClearWindow" unit="Hz" value="25.0e9" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLoss" unit="dB" value="5.0" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLossUniformity" unit="dB" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="AddInsertionLossVariations" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLossOffset" unit="dB" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLossVariation" unit="dB" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLossVariationType" value="RandomNormal" />
+          <SETTING __key="settings" exprType="standard" state="InsertionRandomNumberSeed" value="0" />
+          <SETTING __key="settings" exprType="standard" state="DigitalFilterDesigner" value="Automatic" />
+          <SETTING __key="settings" exprType="standard" state="DigitalFilterOrder" value="256" />
+          <SETTING __key="settings" exprType="standard" state="ImpulseResponseLength" value="8*DigitalFilterOrder" />
+          <SETTING __key="settings" exprType="standard" state="ImpulseResponseAutoShift" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="ImpulseResponseShift" value="0" />
+          <SETTING __key="settings" exprType="standard" state="WindowFunction" value="Tukey" />
+          <SETTING __key="settings" exprType="standard" state="GaussianParameter" value="0.0 : 0.2 : 4.0" />
+          <SETTING __key="settings" exprType="standard" state="KaiserParameter" value="0.0 : 0.05 : 1.0" />
+          <SETTING __key="settings" exprType="standard" state="TukeyParameter" value="0.0, 0.005, 0.01, 0.02, 0.05, 0.10" />
+          <SETTING __key="settings" exprType="standard" state="OptimizationFrequencies" unit="Hz" value="" />
+          <SETTING __key="settings" exprType="standard" state="OptimizationMagnitudeWeights" unit="1/dB" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="OptimizationDelayWeights" unit="1/s" value="1e12" />
+          <SETTING __key="settings" exprType="standard" state="TransferFunctionRegularization" value="MagnitudeAndPhase" />
+          <SETTING __key="settings" exprType="standard" state="StitchingWidth" value="0.1" />
+          <SETTING __key="settings" exprType="standard" state="OptimizationActualDelay" value="On" />
+          <SETTING __key="settings" exprType="standard" state="LogicalDelay" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="ConserveMemory" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="SaveSmatrix" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="FrequenciesToSave" unit="Hz" value="192.1e12 : 1e10 : 194.1e12" />
+          <SETTING __key="settings" exprType="standard" state="SmatrixOutputFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="Verbosity" value="None" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="CombinerPow_N_1_vtms1" master="URN:VPI_LIB::TC Modules\Passive Components\CombinerPow_N_1.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="241.4" y="35.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms1" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="270" x="131.4" y="51.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_5__vtmg1" master="URN:CHILD::SOA_current(5).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="80.4" y="116.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 202" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="CombinerPow_N_1_vtms2" master="URN:VPI_LIB::TC Modules\Passive Components\CombinerPow_N_1.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="122.4" y="122.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg1" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="113.4" y="69.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg2" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="x" rot="90" x="49.4" y="67.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Attenuator_vtms1" master="URN:VPI_LIB::TC Modules\Passive Components\Attenuator.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="33.4" y="87.4" />
+          <SETTING __key="settings" exprType="standard" state="Attenuation" unit="dB" value="6150e-6*loss_m" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusMergeBi_vtmg1" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusMergeBi.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="x" x="79.4" y="65.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="top" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="bottom" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="merged" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg3" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="x" rot="90" x="130.4" y="38.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_21__vtmg1" master="URN:CHILD::SOA_current(21).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="41.4" y="116.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+61" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms2" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="80.4" y="82.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Splitter_1_8_vtmg1" master="URN:VPI_LIB::TC Modules\Passive Components\Splitter_1_8.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="24.4" y="73.4" />
+          <SETTING __key="settings" exprType="standard" state="CoupleFactor1" value="0.5" />
+          <SETTING __key="settings" exprType="standard" state="CoupleFactor2" value="0.5" />
+          <SETTING __key="settings" exprType="standard" state="CoupleFactor3" value="0.5" />
+          <SETTING __key="settings" exprType="standard" state="CoupleFactor4" value="0.5" />
+          <SETTING __key="settings" exprType="standard" state="CoupleFactor5" value="0.5" />
+          <SETTING __key="settings" exprType="standard" state="CoupleFactor6" value="0.5" />
+          <SETTING __key="settings" exprType="standard" state="CoupleFactor7" value="0.5" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="AWG_M_N_vtms2" master="URN:VPI_LIB::TC Modules\PIC Elements\AWG_M_N.vtms:" resVersion="9.8" showInstanceId="False">
+          <GEOMETRY __key="geom" x="65.4" y="89.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="left" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="right" />
+          <SETTING __key="settings" exprType="standard" state="ModelType" value="Datasheet" />
+          <SETTING __key="settings" exprType="standard" state="NumberOfLeftPorts" value="8" />
+          <SETTING __key="settings" exprType="standard" state="ReverseLeftPorts" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="NumberOfRightPorts" value="8" />
+          <SETTING __key="settings" exprType="standard" state="ReverseRightPorts" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="SmatrixInputFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InterpolationOrder" value="Linear" />
+          <SETTING __key="settings" exprType="standard" state="DelayTime" unit="s" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="ChannelFrequency" unit="Hz" value="Laser_WL_1" />
+          <SETTING __key="settings" exprType="standard" state="ChannelSpacingLeft" unit="Hz" value="GridFr" />
+          <SETTING __key="settings" exprType="standard" state="ChannelSpacingRight" unit="Hz" value="GridFr" />
+          <SETTING __key="settings" exprType="standard" state="Colorless" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="FreeSpectralRange" unit="Hz" value="2.5e12" />
+          <SETTING __key="settings" exprType="standard" state="AddFrequencyVariations" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="ChannelFrequencyOffset" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="ChannelFrequencyVariation" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="ChannelFrequencyVariationType" value="RandomNormal" />
+          <SETTING __key="settings" exprType="standard" state="ChannelRandomNumberSeed" value="0" />
+          <SETTING __key="settings" exprType="standard" state="PassbandType" value="Ideal" />
+          <SETTING __key="settings" exprType="standard" state="MultipleGaussianShapes" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="AutomaticNumberOfGaussians" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="NumberOfGaussians" value="2" />
+          <SETTING __key="settings" exprType="standard" state="MaxPassbandRipple" unit="dB" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="PassbandClearWindow" unit="Hz" value="25.0e9" />
+          <SETTING __key="settings" exprType="standard" state="AutomaticGaussianOrder" value="On" />
+          <SETTING __key="settings" exprType="standard" state="GaussianOrder" value="2.0" />
+          <SETTING __key="settings" exprType="standard" state="NumberOfArrayedWaveguides" value="200" />
+          <SETTING __key="settings" exprType="standard" state="BandwidthDefinition" value="Bandwidth_3dB" />
+          <SETTING __key="settings" exprType="standard" state="Bandwidth_1dB" unit="Hz" value="25.0e9" />
+          <SETTING __key="settings" exprType="standard" state="Bandwidth_3dB" unit="Hz" value="50.0e9" />
+          <SETTING __key="settings" exprType="standard" state="RandomPhaseNoise" unit="deg" value="5.0" />
+          <SETTING __key="settings" exprType="standard" state="PhaseNoiseRandomNumberSeed" value="0" />
+          <SETTING __key="settings" exprType="standard" state="InputDataFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="AddPassbandRipple" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="RippleAmplitude" unit="dB" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="RippleOffset" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="RipplePeriod" unit="Hz" value="5.0e9" />
+          <SETTING __key="settings" exprType="standard" state="RippleFrequencyRange" unit="Hz" value="(-12.5e9, 12.5e9)" />
+          <SETTING __key="settings" exprType="standard" state="AdjustChromaticDispersion" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="DispersionMinimum" unit="s/m" value="-1.0e-2" />
+          <SETTING __key="settings" exprType="standard" state="DispersionMaximum" unit="s/m" value="1.0e-2" />
+          <SETTING __key="settings" exprType="standard" state="DispersionOffset" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="DispersionPeriod" unit="Hz" value="5.0e9" />
+          <SETTING __key="settings" exprType="standard" state="DispersionFrequencyRange" unit="Hz" value="(-12.5e9, 12.5e9)" />
+          <SETTING __key="settings" exprType="standard" state="AdjustCrosstalks" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="CrosstalkClearWindow" unit="Hz" value="180.0e9" />
+          <SETTING __key="settings" exprType="standard" state="AdjacentCrosstalk" unit="dB" value="30" />
+          <SETTING __key="settings" exprType="standard" state="CrosstalkDefinition" value="NonAdjacentCrosstalk" />
+          <SETTING __key="settings" exprType="standard" state="NonAdjacentCrosstalk" unit="dB" value="45" />
+          <SETTING __key="settings" exprType="standard" state="TotalCrosstalk" unit="dB" value="30" />
+          <SETTING __key="settings" exprType="standard" state="AdjustInsertionLosses" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="InsertionClearWindow" unit="Hz" value="25.0e9" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLoss" unit="dB" value="5.0" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLossUniformity" unit="dB" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="AddInsertionLossVariations" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLossOffset" unit="dB" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLossVariation" unit="dB" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLossVariationType" value="RandomNormal" />
+          <SETTING __key="settings" exprType="standard" state="InsertionRandomNumberSeed" value="0" />
+          <SETTING __key="settings" exprType="standard" state="DigitalFilterDesigner" value="Automatic" />
+          <SETTING __key="settings" exprType="standard" state="DigitalFilterOrder" value="256" />
+          <SETTING __key="settings" exprType="standard" state="ImpulseResponseLength" value="8*DigitalFilterOrder" />
+          <SETTING __key="settings" exprType="standard" state="ImpulseResponseAutoShift" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="ImpulseResponseShift" value="0" />
+          <SETTING __key="settings" exprType="standard" state="WindowFunction" value="Tukey" />
+          <SETTING __key="settings" exprType="standard" state="GaussianParameter" value="0.0 : 0.2 : 4.0" />
+          <SETTING __key="settings" exprType="standard" state="KaiserParameter" value="0.0 : 0.05 : 1.0" />
+          <SETTING __key="settings" exprType="standard" state="TukeyParameter" value="0.0, 0.005, 0.01, 0.02, 0.05, 0.10" />
+          <SETTING __key="settings" exprType="standard" state="OptimizationFrequencies" unit="Hz" value="" />
+          <SETTING __key="settings" exprType="standard" state="OptimizationMagnitudeWeights" unit="1/dB" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="OptimizationDelayWeights" unit="1/s" value="1e12" />
+          <SETTING __key="settings" exprType="standard" state="TransferFunctionRegularization" value="MagnitudeAndPhase" />
+          <SETTING __key="settings" exprType="standard" state="StitchingWidth" value="0.1" />
+          <SETTING __key="settings" exprType="standard" state="OptimizationActualDelay" value="On" />
+          <SETTING __key="settings" exprType="standard" state="LogicalDelay" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="ConserveMemory" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="SaveSmatrix" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="FrequenciesToSave" unit="Hz" value="192.1e12 : 1e10 : 194.1e12" />
+          <SETTING __key="settings" exprType="standard" state="SmatrixOutputFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="Verbosity" value="None" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_6__vtmg1" master="URN:CHILD::SOA_current(6).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="89.4" y="116.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 20" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_7__vtmg1" master="URN:CHILD::SOA_current(7).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" x="98.4" y="130.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+444" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="input_vtmy1" master="URN:VPI_LIB::TC Modules\Wiring Tools\input.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="15.4" y="3.4" />
+          <SETTING __key="settings" exprType="standard" state="port" value="input1" />
+          <SETTING __key="settings" exprType="standard" state="label" value="in" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="output_vtmy1" master="URN:VPI_LIB::TC Modules\Wiring Tools\output.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="136.4" y="64.4" />
+          <SETTING __key="settings" exprType="standard" state="port" value="output1" />
+          <SETTING __key="settings" exprType="standard" state="label" value="out" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Attenuator_vtms2" master="URN:VPI_LIB::TC Modules\Passive Components\Attenuator.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="129.4" y="93.4" />
+          <SETTING __key="settings" exprType="standard" state="Attenuation" unit="dB" value="3450e-6*loss_m #path loss" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="input_vtmy2" master="URN:VPI_LIB::TC Modules\Wiring Tools\input.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="39.4" y="3.4" />
+          <SETTING __key="settings" exprType="standard" state="port" value="input2" />
+          <SETTING __key="settings" exprType="standard" state="label" value="in" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Attenuator_vtms3" master="URN:VPI_LIB::TC Modules\Passive Components\Attenuator.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="248.4" y="35.4" />
+          <SETTING __key="settings" exprType="standard" state="Attenuation" unit="dB" value="3450e-6*loss_m #path loss" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Attenuator_vtms4" master="URN:VPI_LIB::TC Modules\Passive Components\Attenuator.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="6.4" y="74.4" />
+          <SETTING __key="settings" exprType="standard" state="Attenuation" unit="dB" value="440*1.0e-6*loss_m #path loss" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg4" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="113.4" y="59.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="AWG_M_N_vtms3" master="URN:VPI_LIB::TC Modules\PIC Elements\AWG_M_N.vtms:" resVersion="9.8" showInstanceId="False">
+          <GEOMETRY __key="geom" x="65.4" y="60.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="left" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="right" />
+          <SETTING __key="settings" exprType="standard" state="ModelType" value="Datasheet" />
+          <SETTING __key="settings" exprType="standard" state="NumberOfLeftPorts" value="8" />
+          <SETTING __key="settings" exprType="standard" state="ReverseLeftPorts" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="NumberOfRightPorts" value="8" />
+          <SETTING __key="settings" exprType="standard" state="ReverseRightPorts" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="SmatrixInputFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InterpolationOrder" value="Linear" />
+          <SETTING __key="settings" exprType="standard" state="DelayTime" unit="s" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="ChannelFrequency" unit="Hz" value="Laser_WL_1" />
+          <SETTING __key="settings" exprType="standard" state="ChannelSpacingLeft" unit="Hz" value="GridFr" />
+          <SETTING __key="settings" exprType="standard" state="ChannelSpacingRight" unit="Hz" value="GridFr" />
+          <SETTING __key="settings" exprType="standard" state="Colorless" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="FreeSpectralRange" unit="Hz" value="2.5e12" />
+          <SETTING __key="settings" exprType="standard" state="AddFrequencyVariations" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="ChannelFrequencyOffset" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="ChannelFrequencyVariation" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="ChannelFrequencyVariationType" value="RandomNormal" />
+          <SETTING __key="settings" exprType="standard" state="ChannelRandomNumberSeed" value="0" />
+          <SETTING __key="settings" exprType="standard" state="PassbandType" value="Ideal" />
+          <SETTING __key="settings" exprType="standard" state="MultipleGaussianShapes" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="AutomaticNumberOfGaussians" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="NumberOfGaussians" value="2" />
+          <SETTING __key="settings" exprType="standard" state="MaxPassbandRipple" unit="dB" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="PassbandClearWindow" unit="Hz" value="25.0e9" />
+          <SETTING __key="settings" exprType="standard" state="AutomaticGaussianOrder" value="On" />
+          <SETTING __key="settings" exprType="standard" state="GaussianOrder" value="2.0" />
+          <SETTING __key="settings" exprType="standard" state="NumberOfArrayedWaveguides" value="200" />
+          <SETTING __key="settings" exprType="standard" state="BandwidthDefinition" value="Bandwidth_3dB" />
+          <SETTING __key="settings" exprType="standard" state="Bandwidth_1dB" unit="Hz" value="25.0e9" />
+          <SETTING __key="settings" exprType="standard" state="Bandwidth_3dB" unit="Hz" value="50.0e9" />
+          <SETTING __key="settings" exprType="standard" state="RandomPhaseNoise" unit="deg" value="5.0" />
+          <SETTING __key="settings" exprType="standard" state="PhaseNoiseRandomNumberSeed" value="0" />
+          <SETTING __key="settings" exprType="standard" state="InputDataFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="AddPassbandRipple" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="RippleAmplitude" unit="dB" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="RippleOffset" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="RipplePeriod" unit="Hz" value="5.0e9" />
+          <SETTING __key="settings" exprType="standard" state="RippleFrequencyRange" unit="Hz" value="(-12.5e9, 12.5e9)" />
+          <SETTING __key="settings" exprType="standard" state="AdjustChromaticDispersion" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="DispersionMinimum" unit="s/m" value="-1.0e-2" />
+          <SETTING __key="settings" exprType="standard" state="DispersionMaximum" unit="s/m" value="1.0e-2" />
+          <SETTING __key="settings" exprType="standard" state="DispersionOffset" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="DispersionPeriod" unit="Hz" value="5.0e9" />
+          <SETTING __key="settings" exprType="standard" state="DispersionFrequencyRange" unit="Hz" value="(-12.5e9, 12.5e9)" />
+          <SETTING __key="settings" exprType="standard" state="AdjustCrosstalks" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="CrosstalkClearWindow" unit="Hz" value="180.0e9" />
+          <SETTING __key="settings" exprType="standard" state="AdjacentCrosstalk" unit="dB" value="30" />
+          <SETTING __key="settings" exprType="standard" state="CrosstalkDefinition" value="NonAdjacentCrosstalk" />
+          <SETTING __key="settings" exprType="standard" state="NonAdjacentCrosstalk" unit="dB" value="45" />
+          <SETTING __key="settings" exprType="standard" state="TotalCrosstalk" unit="dB" value="30" />
+          <SETTING __key="settings" exprType="standard" state="AdjustInsertionLosses" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="InsertionClearWindow" unit="Hz" value="25.0e9" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLoss" unit="dB" value="5.0" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLossUniformity" unit="dB" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="AddInsertionLossVariations" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLossOffset" unit="dB" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLossVariation" unit="dB" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLossVariationType" value="RandomNormal" />
+          <SETTING __key="settings" exprType="standard" state="InsertionRandomNumberSeed" value="0" />
+          <SETTING __key="settings" exprType="standard" state="DigitalFilterDesigner" value="Automatic" />
+          <SETTING __key="settings" exprType="standard" state="DigitalFilterOrder" value="256" />
+          <SETTING __key="settings" exprType="standard" state="ImpulseResponseLength" value="8*DigitalFilterOrder" />
+          <SETTING __key="settings" exprType="standard" state="ImpulseResponseAutoShift" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="ImpulseResponseShift" value="0" />
+          <SETTING __key="settings" exprType="standard" state="WindowFunction" value="Tukey" />
+          <SETTING __key="settings" exprType="standard" state="GaussianParameter" value="0.0 : 0.2 : 4.0" />
+          <SETTING __key="settings" exprType="standard" state="KaiserParameter" value="0.0 : 0.05 : 1.0" />
+          <SETTING __key="settings" exprType="standard" state="TukeyParameter" value="0.0, 0.005, 0.01, 0.02, 0.05, 0.10" />
+          <SETTING __key="settings" exprType="standard" state="OptimizationFrequencies" unit="Hz" value="" />
+          <SETTING __key="settings" exprType="standard" state="OptimizationMagnitudeWeights" unit="1/dB" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="OptimizationDelayWeights" unit="1/s" value="1e12" />
+          <SETTING __key="settings" exprType="standard" state="TransferFunctionRegularization" value="MagnitudeAndPhase" />
+          <SETTING __key="settings" exprType="standard" state="StitchingWidth" value="0.1" />
+          <SETTING __key="settings" exprType="standard" state="OptimizationActualDelay" value="On" />
+          <SETTING __key="settings" exprType="standard" state="LogicalDelay" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="ConserveMemory" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="SaveSmatrix" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="FrequenciesToSave" unit="Hz" value="192.1e12 : 1e10 : 194.1e12" />
+          <SETTING __key="settings" exprType="standard" state="SmatrixOutputFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="Verbosity" value="None" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusMergeBi_vtmg2" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusMergeBi.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="57.4" y="36.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="top" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="bottom" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="merged" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Attenuator_vtms5" master="URN:VPI_LIB::TC Modules\Passive Components\Attenuator.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="129.4" y="64.4" />
+          <SETTING __key="settings" exprType="standard" state="Attenuation" unit="dB" value="3450e-6*loss_m #path loss" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg5" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="x" rot="90" x="49.4" y="38.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_8__vtmg1" master="URN:CHILD::SOA_current(8).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="156.4" y="27.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 309" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg6" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="49.4" y="63.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="NullSource_vtms1" master="URN:VPI_LIB::TC Modules\Wiring Tools\NullSource.vtms:" resVersion="9.2" showInstanceId="False">
+          <GEOMETRY __key="geom" x="42.4" y="40.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg7" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="x" rot="90" x="92.4" y="96.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusMergeBi_vtmg3" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusMergeBi.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="115.4" y="64.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="top" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="bottom" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="merged" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg8" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="92.4" y="63.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="CombinerPow_N_1_vtms3" master="URN:VPI_LIB::TC Modules\Passive Components\CombinerPow_N_1.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="122.4" y="64.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_vtmg1" master="URN:CHILD::SOA_current.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" x="226.4" y="43.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+1111" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="AWG_M_N_vtms4" master="URN:VPI_LIB::TC Modules\PIC Elements\AWG_M_N.vtms:" resVersion="9.8" showInstanceId="False">
+          <GEOMETRY __key="geom" x="65.4" y="118.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="left" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="right" />
+          <SETTING __key="settings" exprType="standard" state="ModelType" value="Datasheet" />
+          <SETTING __key="settings" exprType="standard" state="NumberOfLeftPorts" value="8" />
+          <SETTING __key="settings" exprType="standard" state="ReverseLeftPorts" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="NumberOfRightPorts" value="8" />
+          <SETTING __key="settings" exprType="standard" state="ReverseRightPorts" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="SmatrixInputFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InterpolationOrder" value="Linear" />
+          <SETTING __key="settings" exprType="standard" state="DelayTime" unit="s" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="ChannelFrequency" unit="Hz" value="Laser_WL_1" />
+          <SETTING __key="settings" exprType="standard" state="ChannelSpacingLeft" unit="Hz" value="GridFr" />
+          <SETTING __key="settings" exprType="standard" state="ChannelSpacingRight" unit="Hz" value="GridFr" />
+          <SETTING __key="settings" exprType="standard" state="Colorless" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="FreeSpectralRange" unit="Hz" value="2.5e12" />
+          <SETTING __key="settings" exprType="standard" state="AddFrequencyVariations" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="ChannelFrequencyOffset" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="ChannelFrequencyVariation" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="ChannelFrequencyVariationType" value="RandomNormal" />
+          <SETTING __key="settings" exprType="standard" state="ChannelRandomNumberSeed" value="0" />
+          <SETTING __key="settings" exprType="standard" state="PassbandType" value="Ideal" />
+          <SETTING __key="settings" exprType="standard" state="MultipleGaussianShapes" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="AutomaticNumberOfGaussians" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="NumberOfGaussians" value="2" />
+          <SETTING __key="settings" exprType="standard" state="MaxPassbandRipple" unit="dB" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="PassbandClearWindow" unit="Hz" value="25.0e9" />
+          <SETTING __key="settings" exprType="standard" state="AutomaticGaussianOrder" value="On" />
+          <SETTING __key="settings" exprType="standard" state="GaussianOrder" value="2.0" />
+          <SETTING __key="settings" exprType="standard" state="NumberOfArrayedWaveguides" value="200" />
+          <SETTING __key="settings" exprType="standard" state="BandwidthDefinition" value="Bandwidth_3dB" />
+          <SETTING __key="settings" exprType="standard" state="Bandwidth_1dB" unit="Hz" value="25.0e9" />
+          <SETTING __key="settings" exprType="standard" state="Bandwidth_3dB" unit="Hz" value="50.0e9" />
+          <SETTING __key="settings" exprType="standard" state="RandomPhaseNoise" unit="deg" value="5.0" />
+          <SETTING __key="settings" exprType="standard" state="PhaseNoiseRandomNumberSeed" value="0" />
+          <SETTING __key="settings" exprType="standard" state="InputDataFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="AddPassbandRipple" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="RippleAmplitude" unit="dB" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="RippleOffset" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="RipplePeriod" unit="Hz" value="5.0e9" />
+          <SETTING __key="settings" exprType="standard" state="RippleFrequencyRange" unit="Hz" value="(-12.5e9, 12.5e9)" />
+          <SETTING __key="settings" exprType="standard" state="AdjustChromaticDispersion" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="DispersionMinimum" unit="s/m" value="-1.0e-2" />
+          <SETTING __key="settings" exprType="standard" state="DispersionMaximum" unit="s/m" value="1.0e-2" />
+          <SETTING __key="settings" exprType="standard" state="DispersionOffset" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="DispersionPeriod" unit="Hz" value="5.0e9" />
+          <SETTING __key="settings" exprType="standard" state="DispersionFrequencyRange" unit="Hz" value="(-12.5e9, 12.5e9)" />
+          <SETTING __key="settings" exprType="standard" state="AdjustCrosstalks" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="CrosstalkClearWindow" unit="Hz" value="180.0e9" />
+          <SETTING __key="settings" exprType="standard" state="AdjacentCrosstalk" unit="dB" value="30" />
+          <SETTING __key="settings" exprType="standard" state="CrosstalkDefinition" value="NonAdjacentCrosstalk" />
+          <SETTING __key="settings" exprType="standard" state="NonAdjacentCrosstalk" unit="dB" value="45" />
+          <SETTING __key="settings" exprType="standard" state="TotalCrosstalk" unit="dB" value="30" />
+          <SETTING __key="settings" exprType="standard" state="AdjustInsertionLosses" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="InsertionClearWindow" unit="Hz" value="25.0e9" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLoss" unit="dB" value="5.0" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLossUniformity" unit="dB" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="AddInsertionLossVariations" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLossOffset" unit="dB" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLossVariation" unit="dB" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLossVariationType" value="RandomNormal" />
+          <SETTING __key="settings" exprType="standard" state="InsertionRandomNumberSeed" value="0" />
+          <SETTING __key="settings" exprType="standard" state="DigitalFilterDesigner" value="Automatic" />
+          <SETTING __key="settings" exprType="standard" state="DigitalFilterOrder" value="256" />
+          <SETTING __key="settings" exprType="standard" state="ImpulseResponseLength" value="8*DigitalFilterOrder" />
+          <SETTING __key="settings" exprType="standard" state="ImpulseResponseAutoShift" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="ImpulseResponseShift" value="0" />
+          <SETTING __key="settings" exprType="standard" state="WindowFunction" value="Tukey" />
+          <SETTING __key="settings" exprType="standard" state="GaussianParameter" value="0.0 : 0.2 : 4.0" />
+          <SETTING __key="settings" exprType="standard" state="KaiserParameter" value="0.0 : 0.05 : 1.0" />
+          <SETTING __key="settings" exprType="standard" state="TukeyParameter" value="0.0, 0.005, 0.01, 0.02, 0.05, 0.10" />
+          <SETTING __key="settings" exprType="standard" state="OptimizationFrequencies" unit="Hz" value="" />
+          <SETTING __key="settings" exprType="standard" state="OptimizationMagnitudeWeights" unit="1/dB" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="OptimizationDelayWeights" unit="1/s" value="1e12" />
+          <SETTING __key="settings" exprType="standard" state="TransferFunctionRegularization" value="MagnitudeAndPhase" />
+          <SETTING __key="settings" exprType="standard" state="StitchingWidth" value="0.1" />
+          <SETTING __key="settings" exprType="standard" state="OptimizationActualDelay" value="On" />
+          <SETTING __key="settings" exprType="standard" state="LogicalDelay" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="ConserveMemory" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="SaveSmatrix" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="FrequenciesToSave" unit="Hz" value="192.1e12 : 1e10 : 194.1e12" />
+          <SETTING __key="settings" exprType="standard" state="SmatrixOutputFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="Verbosity" value="None" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="output_vtmy2" master="URN:VPI_LIB::TC Modules\Wiring Tools\output.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="136.4" y="93.4" />
+          <SETTING __key="settings" exprType="standard" state="port" value="output2" />
+          <SETTING __key="settings" exprType="standard" state="label" value="out" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusMergeBi_vtmg4" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusMergeBi.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="57.4" y="94.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="top" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="bottom" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="merged" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusMergeBi_vtmg5" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusMergeBi.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="x" x="71.4" y="36.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="top" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="bottom" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="merged" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit_vtms1" master="URN:VPI_LIB::TC Modules\Signal Processing\Higher Order Functions (HOF)\Bus Manipulation\BusSplit.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="67.4" y="19.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms3" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="270" x="81.4" y="77.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms4" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="80.4" y="111.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_1__vtmg1" master="URN:CHILD::SOA_current(1).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" x="181.4" y="43.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+111" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms5" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="80.4" y="53.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms6" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="270" x="81.4" y="106.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusMergeBi_vtmg6" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusMergeBi.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="x" x="79.4" y="94.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="top" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="bottom" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="merged" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Attenuator_vtms6" master="URN:VPI_LIB::TC Modules\Passive Components\Attenuator.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="33.4" y="58.4" />
+          <SETTING __key="settings" exprType="standard" state="Attenuation" unit="dB" value="6150e-6*loss_m" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Attenuator_vtms7" master="URN:VPI_LIB::TC Modules\Passive Components\Attenuator.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="48.4" y="87.4" />
+          <SETTING __key="settings" exprType="standard" state="Attenuation" unit="dB" value="(2800+1700)*1.0e-6*loss_m #path loss" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="output_vtmy3" master="URN:VPI_LIB::TC Modules\Wiring Tools\output.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="136.4" y="122.4" />
+          <SETTING __key="settings" exprType="standard" state="port" value="output3" />
+          <SETTING __key="settings" exprType="standard" state="label" value="out" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="CombinerPow_N_1_vtms4" master="URN:VPI_LIB::TC Modules\Passive Components\CombinerPow_N_1.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="122.4" y="93.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg9" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="113.4" y="88.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg10" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="92.4" y="92.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg11" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="49.4" y="92.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg12" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="x" rot="90" x="92.4" y="67.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="NullSource_vtms2" master="URN:VPI_LIB::TC Modules\Wiring Tools\NullSource.vtms:" resVersion="9.2" showInstanceId="False">
+          <GEOMETRY __key="geom" x="42.4" y="98.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_2__vtmg1" master="URN:CHILD::SOA_current(2).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" x="89.4" y="130.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+44" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_3__vtmg1" master="URN:CHILD::SOA_current(3).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="80.4" y="58.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 29" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_4__vtmg1" master="URN:CHILD::SOA_current(4).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" x="80.4" y="130.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg13" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="130.4" y="34.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusMergeBi_vtmg7" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusMergeBi.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="115.4" y="93.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="top" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="bottom" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="merged" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Attenuator_vtms8" master="URN:VPI_LIB::TC Modules\Passive Components\Attenuator.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="129.4" y="122.4" />
+          <SETTING __key="settings" exprType="standard" state="Attenuation" unit="dB" value="3450e-6*loss_m #path loss" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_9__vtmg1" master="URN:CHILD::SOA_current(9).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" x="107.4" y="72.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+2222" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_31__vtmg1" master="URN:CHILD::SOA_current(31).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="41.4" y="29.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+55" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit_vtms2" master="URN:VPI_LIB::TC Modules\Signal Processing\Higher Order Functions (HOF)\Bus Manipulation\BusSplit.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="78.4" y="13.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_28__vtmg1" master="URN:CHILD::SOA_current(28).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="107.4" y="116.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Attenuator_vtms9" master="URN:VPI_LIB::TC Modules\Passive Components\Attenuator.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="33.4" y="29.4" />
+          <SETTING __key="settings" exprType="standard" state="Attenuation" unit="dB" value="6150e-6*loss_m" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit_vtms3" master="URN:VPI_LIB::TC Modules\Signal Processing\Higher Order Functions (HOF)\Bus Manipulation\BusSplit.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="73.4" y="83.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg14" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="92.4" y="121.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg15" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="x" rot="90" x="49.4" y="96.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_29__vtmg1" master="URN:CHILD::SOA_current(29).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="15.4" y="74.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="0.8e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+5" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit_vtms4" master="URN:VPI_LIB::TC Modules\Signal Processing\Higher Order Functions (HOF)\Bus Manipulation\BusSplit.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="73.4" y="110.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_30__vtmg1" master="URN:CHILD::SOA_current(30).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" x="90.4" y="42.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+1" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg16" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="x" rot="90" x="49.4" y="125.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Ground_vtms1" master="URN:VPI_LIB::TC Modules\Wiring Tools\Ground.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="34.4" y="80.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusMergeBi_vtmg8" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusMergeBi.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="x" x="79.4" y="123.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="top" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="bottom" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="merged" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit_vtms5" master="URN:VPI_LIB::TC Modules\Signal Processing\Higher Order Functions (HOF)\Bus Manipulation\BusSplit.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="74.4" y="9.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit_vtms6" master="URN:VPI_LIB::TC Modules\Signal Processing\Higher Order Functions (HOF)\Bus Manipulation\BusSplit.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="73.4" y="51.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit_vtms7" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="65.4" y="8.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_35__vtmg1" master="URN:CHILD::SOA_current(35).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" x="80.4" y="101.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+3" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms7" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="39.4" y="19.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_34__vtmg1" master="URN:CHILD::SOA_current(34).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="80.4" y="87.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 41" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg17" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="49.4" y="34.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_33__vtmg1" master="URN:CHILD::SOA_current(33).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="171.4" y="32.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 3092" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Attenuator_vtms10" master="URN:VPI_LIB::TC Modules\Passive Components\Attenuator.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="48.4" y="29.4" />
+          <SETTING __key="settings" exprType="standard" state="Attenuation" unit="dB" value="(2800+1700)*1.0e-6*loss_m #path loss" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg18" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="49.4" y="121.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusMergeBi_vtmg9" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusMergeBi.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="115.4" y="122.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="top" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="bottom" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="merged" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Attenuator_vtms11" master="URN:VPI_LIB::TC Modules\Passive Components\Attenuator.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="33.4" y="116.4" />
+          <SETTING __key="settings" exprType="standard" state="Attenuation" unit="dB" value="6150e-6*loss_m" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg19" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="x" rot="90" x="92.4" y="125.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_32__vtmg1" master="URN:CHILD::SOA_current(32).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="134.4" y="22.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 30" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusMergeBi_vtmg10" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusMergeBi.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="234.4" y="35.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="top" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="bottom" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="merged" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg20" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="113.4" y="98.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg21" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="232.4" y="40.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_25__vtmg1" master="URN:CHILD::SOA_current(25).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="98.4" y="116.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 2" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms8" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="270" x="81.4" y="135.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="input_vtmy3" master="URN:VPI_LIB::TC Modules\Wiring Tools\input.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="3.4" y="74.4" />
+          <SETTING __key="settings" exprType="standard" state="port" value="input3" />
+          <SETTING __key="settings" exprType="standard" state="label" value="in" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_10__vtmg1" master="URN:CHILD::SOA_current(10).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="98.4" y="87.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 43" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Attenuator_vtms12" master="URN:VPI_LIB::TC Modules\Passive Components\Attenuator.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="48.4" y="58.4" />
+          <SETTING __key="settings" exprType="standard" state="Attenuation" unit="dB" value="(2800+1700)*1.0e-6*loss_m #path loss" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_11__vtmg1" master="URN:CHILD::SOA_current(11).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" x="89.4" y="72.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+22" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_12__vtmg1" master="URN:CHILD::SOA_current(12).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" x="98.4" y="101.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+333" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_13__vtmg1" master="URN:CHILD::SOA_current(13).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="107.4" y="58.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 32" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_14__vtmg1" master="URN:CHILD::SOA_current(14).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="98.4" y="58.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 31" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_15__vtmg1" master="URN:CHILD::SOA_current(15).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="41.4" y="58.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+555" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_16__vtmg1" master="URN:CHILD::SOA_current(16).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" x="80.4" y="72.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+2" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_17__vtmg1" master="URN:CHILD::SOA_current(17).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="107.4" y="87.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 44" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_18__vtmg1" master="URN:CHILD::SOA_current(18).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" x="127.4" y="43.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+11" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="NullSource_vtms3" master="URN:VPI_LIB::TC Modules\Wiring Tools\NullSource.vtms:" resVersion="9.2" showInstanceId="False">
+          <GEOMETRY __key="geom" x="42.4" y="127.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_19__vtmg1" master="URN:CHILD::SOA_current(19).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="89.4" y="58.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 30" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="NullSource_vtms4" master="URN:VPI_LIB::TC Modules\Wiring Tools\NullSource.vtms:" resVersion="9.2" showInstanceId="False">
+          <GEOMETRY __key="geom" x="42.4" y="69.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_20__vtmg1" master="URN:CHILD::SOA_current(20).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" x="89.4" y="101.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+33" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg22" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="113.4" y="117.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="output_vtmy4" master="URN:VPI_LIB::TC Modules\Wiring Tools\output.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="255.4" y="35.4" />
+          <SETTING __key="settings" exprType="standard" state="port" value="output4" />
+          <SETTING __key="settings" exprType="standard" state="label" value="out" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="input_vtmy4" master="URN:VPI_LIB::TC Modules\Wiring Tools\input.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="65.4" y="3.4" />
+          <SETTING __key="settings" exprType="standard" state="port" value="input4" />
+          <SETTING __key="settings" exprType="standard" state="label" value="in" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_22__vtmg1" master="URN:CHILD::SOA_current(22).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" x="98.4" y="72.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+222" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg23" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="113.4" y="127.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_23__vtmg1" master="URN:CHILD::SOA_current(23).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="41.4" y="87.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+62" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms9" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="128.4" y="11.4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_24__vtmg1" master="URN:CHILD::SOA_current(24).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" x="107.4" y="130.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+4444" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_26__vtmg1" master="URN:CHILD::SOA_current(26).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="89.4" y="87.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 42" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Attenuator_vtms13" master="URN:VPI_LIB::TC Modules\Passive Components\Attenuator.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="48.4" y="116.4" />
+          <SETTING __key="settings" exprType="standard" state="Attenuation" unit="dB" value="(2800+1700)*1.0e-6*loss_m #path loss" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusCreateBi4_1_vtmg24" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusCreateBi4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="232.4" y="30.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port1" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port2" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port3" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="port4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="multiport" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_27__vtmg1" master="URN:CHILD::SOA_current(27).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" x="107.4" y="101.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+3333" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusMergeBi_vtmg11" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusMergeBi.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="57.4" y="123.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="top" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="bottom" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="merged" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusMergeBi_vtmg12" master="URN:VPI_LIB::TC Modules\Wiring Tools Bi\BusMergeBi.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="57.4" y="65.4" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="top" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="bottom" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="merged" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="PowerMeterEl_vtms2" master="URN:VPI_LIB::TC Modules\Instrumentation\PowerMeterEl.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="151.0" y="5.0" />
+          <SETTING __key="settings" exprType="standard" state="InputUnits" value="au" />
+          <SETTING __key="settings" exprType="standard" state="InputImpedance" unit="Ohms" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="PowerType" value="AC_and_DC" />
+          <SETTING __key="settings" exprType="standard" state="AverageOverBlocks" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="OutputUnits" value="dBW" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="NA1D_1" master="URN:VPI_LIB::TC Modules\Analyzers\NumericalAnalyzer1D.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="159.0" y="4.0" />
+          <SETTING __key="settings" exprType="standard" state="SettingsSource" value="AnalyzerFile" />
+          <SETTING __key="settings" exprType="standard" state="AnalyzerMode" value="StartAutomatically" />
+          <SETTING __key="settings" exprType="standard" state="InitialViewType" value="Plot" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="UpdateMode" value="EveryPoint" />
+          <SETTING __key="settings" exprType="standard" state="UpdatePeriod" value="50" />
+          <SETTING __key="settings" exprType="standard" state="Settings" value="" />
+          <SETTING __key="settings" exprType="standard" state="SettingsFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InternalVisualizersList" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="Off" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Ground_vtms2" master="URN:VPI_LIB::TC Modules\Wiring Tools\Ground.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="158.0" y="7.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="PowerMeterEl_vtms3" master="URN:VPI_LIB::TC Modules\Instrumentation\PowerMeterEl.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="150.0" y="12.0" />
+          <SETTING __key="settings" exprType="standard" state="InputUnits" value="au" />
+          <SETTING __key="settings" exprType="standard" state="InputImpedance" unit="Ohms" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="PowerType" value="AC_and_DC" />
+          <SETTING __key="settings" exprType="standard" state="AverageOverBlocks" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="OutputUnits" value="dBW" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="NA1D_2" master="URN:VPI_LIB::TC Modules\Analyzers\NumericalAnalyzer1D.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="158.0" y="11.0" />
+          <SETTING __key="settings" exprType="standard" state="SettingsSource" value="AnalyzerFile" />
+          <SETTING __key="settings" exprType="standard" state="AnalyzerMode" value="StartAutomatically" />
+          <SETTING __key="settings" exprType="standard" state="InitialViewType" value="Plot" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="UpdateMode" value="EveryPoint" />
+          <SETTING __key="settings" exprType="standard" state="UpdatePeriod" value="50" />
+          <SETTING __key="settings" exprType="standard" state="Settings" value="" />
+          <SETTING __key="settings" exprType="standard" state="SettingsFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InternalVisualizersList" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="Off" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Ground_vtms3" master="URN:VPI_LIB::TC Modules\Wiring Tools\Ground.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="157.0" y="13.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="PowerMeterEl_vtms4" master="URN:VPI_LIB::TC Modules\Instrumentation\PowerMeterEl.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="151.0" y="16.0" />
+          <SETTING __key="settings" exprType="standard" state="InputUnits" value="au" />
+          <SETTING __key="settings" exprType="standard" state="InputImpedance" unit="Ohms" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="PowerType" value="AC_and_DC" />
+          <SETTING __key="settings" exprType="standard" state="AverageOverBlocks" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="OutputUnits" value="dBW" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="NA1D_3" master="URN:VPI_LIB::TC Modules\Analyzers\NumericalAnalyzer1D.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="159.0" y="15.0" />
+          <SETTING __key="settings" exprType="standard" state="SettingsSource" value="AnalyzerFile" />
+          <SETTING __key="settings" exprType="standard" state="AnalyzerMode" value="StartAutomatically" />
+          <SETTING __key="settings" exprType="standard" state="InitialViewType" value="Plot" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="UpdateMode" value="EveryPoint" />
+          <SETTING __key="settings" exprType="standard" state="UpdatePeriod" value="50" />
+          <SETTING __key="settings" exprType="standard" state="Settings" value="" />
+          <SETTING __key="settings" exprType="standard" state="SettingsFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InternalVisualizersList" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="Off" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Ground_vtms4" master="URN:VPI_LIB::TC Modules\Wiring Tools\Ground.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="158.0" y="17.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="PowerMeterEl_vtms5" master="URN:VPI_LIB::TC Modules\Instrumentation\PowerMeterEl.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="151.0" y="20.0" />
+          <SETTING __key="settings" exprType="standard" state="InputUnits" value="au" />
+          <SETTING __key="settings" exprType="standard" state="InputImpedance" unit="Ohms" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="PowerType" value="AC_and_DC" />
+          <SETTING __key="settings" exprType="standard" state="AverageOverBlocks" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="OutputUnits" value="dBW" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="NA1D_4" master="URN:VPI_LIB::TC Modules\Analyzers\NumericalAnalyzer1D.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="159.0" y="19.0" />
+          <SETTING __key="settings" exprType="standard" state="SettingsSource" value="AnalyzerFile" />
+          <SETTING __key="settings" exprType="standard" state="AnalyzerMode" value="StartAutomatically" />
+          <SETTING __key="settings" exprType="standard" state="InitialViewType" value="Plot" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="UpdateMode" value="EveryPoint" />
+          <SETTING __key="settings" exprType="standard" state="UpdatePeriod" value="50" />
+          <SETTING __key="settings" exprType="standard" state="Settings" value="" />
+          <SETTING __key="settings" exprType="standard" state="SettingsFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InternalVisualizersList" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="Off" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Ground_vtms5" master="URN:VPI_LIB::TC Modules\Wiring Tools\Ground.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="158.0" y="21.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms10" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="x" rot="180" x="115.4" y="6.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusFork_vtms1" master="URN:VPI_LIB::TC Modules\Signal Processing\Control Elements\Single-Rate Operations\BusFork.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="99.0" y="10.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_current_36__vtmg1" master="URN:CHILD::SOA_current(36).vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="107.4" y="19.4" />
+          <SETTING __key="settings" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+          <SETTING __key="settings" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 3" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SampleToBlock_vtms1" master="URN:VPI_LIB::TC Modules\Signal Conversion\SampleToBlock.vtms:" resVersion="11.1" showInstanceId="False">
+          <GEOMETRY __key="geom" x="129.0" y="3.0" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SampleToBlock_vtms2" master="URN:VPI_LIB::TC Modules\Signal Conversion\SampleToBlock.vtms:" resVersion="11.1" showInstanceId="False">
+          <GEOMETRY __key="geom" x="133.0" y="6.0" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SampleToBlock_vtms3" master="URN:VPI_LIB::TC Modules\Signal Conversion\SampleToBlock.vtms:" resVersion="11.1" showInstanceId="False">
+          <GEOMETRY __key="geom" x="137.0" y="9.0" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SampleToBlock_vtms4" master="URN:VPI_LIB::TC Modules\Signal Conversion\SampleToBlock.vtms:" resVersion="11.1" showInstanceId="False">
+          <GEOMETRY __key="geom" x="141.0" y="12.0" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SampleToBlock_vtms5" master="URN:VPI_LIB::TC Modules\Signal Conversion\SampleToBlock.vtms:" resVersion="11.1" showInstanceId="False">
+          <GEOMETRY __key="geom" x="216.0" y="61.0" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SampleToBlock_vtms6" master="URN:VPI_LIB::TC Modules\Signal Conversion\SampleToBlock.vtms:" resVersion="11.1" showInstanceId="False">
+          <GEOMETRY __key="geom" x="212.0" y="58.0" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusFork_vtms2" master="URN:VPI_LIB::TC Modules\Signal Processing\Control Elements\Single-Rate Operations\BusFork.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="79.0" y="46.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms11" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="x" rot="180" x="198.4" y="61.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="NA1D_5" master="URN:VPI_LIB::TC Modules\Analyzers\NumericalAnalyzer1D.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="242.0" y="59.0" />
+          <SETTING __key="settings" exprType="standard" state="SettingsSource" value="AnalyzerFile" />
+          <SETTING __key="settings" exprType="standard" state="AnalyzerMode" value="StartAutomatically" />
+          <SETTING __key="settings" exprType="standard" state="InitialViewType" value="Plot" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="UpdateMode" value="EveryPoint" />
+          <SETTING __key="settings" exprType="standard" state="UpdatePeriod" value="50" />
+          <SETTING __key="settings" exprType="standard" state="Settings" value="" />
+          <SETTING __key="settings" exprType="standard" state="SettingsFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InternalVisualizersList" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="Off" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Ground_vtms6" master="URN:VPI_LIB::TC Modules\Wiring Tools\Ground.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="240.0" y="68.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="NA1D_7" master="URN:VPI_LIB::TC Modules\Analyzers\NumericalAnalyzer1D.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="242.0" y="70.0" />
+          <SETTING __key="settings" exprType="standard" state="SettingsSource" value="AnalyzerFile" />
+          <SETTING __key="settings" exprType="standard" state="AnalyzerMode" value="StartAutomatically" />
+          <SETTING __key="settings" exprType="standard" state="InitialViewType" value="Plot" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="UpdateMode" value="EveryPoint" />
+          <SETTING __key="settings" exprType="standard" state="UpdatePeriod" value="50" />
+          <SETTING __key="settings" exprType="standard" state="Settings" value="" />
+          <SETTING __key="settings" exprType="standard" state="SettingsFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InternalVisualizersList" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="Off" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="NA1D_8" master="URN:VPI_LIB::TC Modules\Analyzers\NumericalAnalyzer1D.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="242.0" y="74.0" />
+          <SETTING __key="settings" exprType="standard" state="SettingsSource" value="AnalyzerFile" />
+          <SETTING __key="settings" exprType="standard" state="AnalyzerMode" value="StartAutomatically" />
+          <SETTING __key="settings" exprType="standard" state="InitialViewType" value="Plot" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="UpdateMode" value="EveryPoint" />
+          <SETTING __key="settings" exprType="standard" state="UpdatePeriod" value="50" />
+          <SETTING __key="settings" exprType="standard" state="Settings" value="" />
+          <SETTING __key="settings" exprType="standard" state="SettingsFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InternalVisualizersList" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="Off" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Ground_vtms7" master="URN:VPI_LIB::TC Modules\Wiring Tools\Ground.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="241.0" y="72.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="PowerMeterEl_vtms1" master="URN:VPI_LIB::TC Modules\Instrumentation\PowerMeterEl.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="234.0" y="71.0" />
+          <SETTING __key="settings" exprType="standard" state="InputUnits" value="au" />
+          <SETTING __key="settings" exprType="standard" state="InputImpedance" unit="Ohms" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="PowerType" value="AC_and_DC" />
+          <SETTING __key="settings" exprType="standard" state="AverageOverBlocks" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="OutputUnits" value="dBW" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="PowerMeterEl_vtms6" master="URN:VPI_LIB::TC Modules\Instrumentation\PowerMeterEl.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="233.0" y="67.0" />
+          <SETTING __key="settings" exprType="standard" state="InputUnits" value="au" />
+          <SETTING __key="settings" exprType="standard" state="InputImpedance" unit="Ohms" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="PowerType" value="AC_and_DC" />
+          <SETTING __key="settings" exprType="standard" state="AverageOverBlocks" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="OutputUnits" value="dBW" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Ground_vtms8" master="URN:VPI_LIB::TC Modules\Wiring Tools\Ground.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="241.0" y="62.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="PowerMeterEl_vtms7" master="URN:VPI_LIB::TC Modules\Instrumentation\PowerMeterEl.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="234.0" y="60.0" />
+          <SETTING __key="settings" exprType="standard" state="InputUnits" value="au" />
+          <SETTING __key="settings" exprType="standard" state="InputImpedance" unit="Ohms" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="PowerType" value="AC_and_DC" />
+          <SETTING __key="settings" exprType="standard" state="AverageOverBlocks" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="OutputUnits" value="dBW" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Ground_vtms9" master="URN:VPI_LIB::TC Modules\Wiring Tools\Ground.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="241.0" y="76.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SampleToBlock_vtms7" master="URN:VPI_LIB::TC Modules\Signal Conversion\SampleToBlock.vtms:" resVersion="11.1" showInstanceId="False">
+          <GEOMETRY __key="geom" x="224.0" y="67.0" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="PowerMeterEl_vtms8" master="URN:VPI_LIB::TC Modules\Instrumentation\PowerMeterEl.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="234.0" y="75.0" />
+          <SETTING __key="settings" exprType="standard" state="InputUnits" value="au" />
+          <SETTING __key="settings" exprType="standard" state="InputImpedance" unit="Ohms" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="PowerType" value="AC_and_DC" />
+          <SETTING __key="settings" exprType="standard" state="AverageOverBlocks" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="OutputUnits" value="dBW" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SampleToBlock_vtms8" master="URN:VPI_LIB::TC Modules\Signal Conversion\SampleToBlock.vtms:" resVersion="11.1" showInstanceId="False">
+          <GEOMETRY __key="geom" x="220.0" y="64.0" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="NA1D_6" master="URN:VPI_LIB::TC Modules\Analyzers\NumericalAnalyzer1D.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="241.0" y="66.0" />
+          <SETTING __key="settings" exprType="standard" state="SettingsSource" value="AnalyzerFile" />
+          <SETTING __key="settings" exprType="standard" state="AnalyzerMode" value="StartAutomatically" />
+          <SETTING __key="settings" exprType="standard" state="InitialViewType" value="Plot" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="UpdateMode" value="EveryPoint" />
+          <SETTING __key="settings" exprType="standard" state="UpdatePeriod" value="50" />
+          <SETTING __key="settings" exprType="standard" state="Settings" value="" />
+          <SETTING __key="settings" exprType="standard" state="SettingsFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InternalVisualizersList" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="Off" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Input_SOA1" master="URN:VPI_LIB::TC Modules\Analyzers\SignalAnalyzer.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="x" x="91.0" y="29.0" />
+          <SETTING __key="settings" exprType="standard" state="SettingsSource" value="AnalyzerFile" />
+          <SETTING __key="settings" exprType="standard" state="AnalyzerMode" value="StartAutomatically" />
+          <SETTING __key="settings" exprType="standard" state="InitialAnalysisType" value="Spectrum" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="Settings" value="" />
+          <SETTING __key="settings" exprType="standard" state="SettingsFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InternalVisualizersList" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="Off" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Fork_2_vtms1" master="URN:VPI_LIB::TC Modules\Signal Processing\Control Elements\Single-Rate Operations\Fork_2.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="x" x="98.0" y="28.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Fork_2_vtms2" master="URN:VPI_LIB::TC Modules\Signal Processing\Control Elements\Single-Rate Operations\Fork_2.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="x" x="126.0" y="28.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Input_SOA2" master="URN:VPI_LIB::TC Modules\Analyzers\SignalAnalyzer.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="x" x="119.0" y="29.0" />
+          <SETTING __key="settings" exprType="standard" state="SettingsSource" value="AnalyzerFile" />
+          <SETTING __key="settings" exprType="standard" state="AnalyzerMode" value="StartAutomatically" />
+          <SETTING __key="settings" exprType="standard" state="InitialAnalysisType" value="Spectrum" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="Settings" value="" />
+          <SETTING __key="settings" exprType="standard" state="SettingsFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InternalVisualizersList" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="Off" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Fork_2_vtms3" master="URN:VPI_LIB::TC Modules\Signal Processing\Control Elements\Single-Rate Operations\Fork_2.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="134.0" y="28.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Input_SOA3" master="URN:VPI_LIB::TC Modules\Analyzers\SignalAnalyzer.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="141.0" y="29.0" />
+          <SETTING __key="settings" exprType="standard" state="SettingsSource" value="AnalyzerFile" />
+          <SETTING __key="settings" exprType="standard" state="AnalyzerMode" value="StartAutomatically" />
+          <SETTING __key="settings" exprType="standard" state="InitialAnalysisType" value="Spectrum" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="Settings" value="" />
+          <SETTING __key="settings" exprType="standard" state="SettingsFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InternalVisualizersList" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="Off" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Fork_2_vtms4" master="URN:VPI_LIB::TC Modules\Signal Processing\Control Elements\Single-Rate Operations\Fork_2.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="147.0" y="35.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Input_SOA4" master="URN:VPI_LIB::TC Modules\Analyzers\SignalAnalyzer.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="154.0" y="36.0" />
+          <SETTING __key="settings" exprType="standard" state="SettingsSource" value="AnalyzerFile" />
+          <SETTING __key="settings" exprType="standard" state="AnalyzerMode" value="StartAutomatically" />
+          <SETTING __key="settings" exprType="standard" state="InitialAnalysisType" value="Spectrum" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="Settings" value="" />
+          <SETTING __key="settings" exprType="standard" state="SettingsFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InternalVisualizersList" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="Off" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Fork_2_vtms5" master="URN:VPI_LIB::TC Modules\Signal Processing\Control Elements\Single-Rate Operations\Fork_2.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="114.0" y="19.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Output_SOA1" master="URN:VPI_LIB::TC Modules\Analyzers\SignalAnalyzer.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="121.0" y="20.0" />
+          <SETTING __key="settings" exprType="standard" state="SettingsSource" value="AnalyzerFile" />
+          <SETTING __key="settings" exprType="standard" state="AnalyzerMode" value="StartAutomatically" />
+          <SETTING __key="settings" exprType="standard" state="InitialAnalysisType" value="Spectrum" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="Settings" value="" />
+          <SETTING __key="settings" exprType="standard" state="SettingsFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InternalVisualizersList" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="Off" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Fork_2_vtms6" master="URN:VPI_LIB::TC Modules\Signal Processing\Control Elements\Single-Rate Operations\Fork_2.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="143.0" y="23.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Output_SOA2" master="URN:VPI_LIB::TC Modules\Analyzers\SignalAnalyzer.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="150.0" y="24.0" />
+          <SETTING __key="settings" exprType="standard" state="SettingsSource" value="AnalyzerFile" />
+          <SETTING __key="settings" exprType="standard" state="AnalyzerMode" value="StartAutomatically" />
+          <SETTING __key="settings" exprType="standard" state="InitialAnalysisType" value="Spectrum" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="Settings" value="" />
+          <SETTING __key="settings" exprType="standard" state="SettingsFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InternalVisualizersList" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="Off" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Fork_2_vtms7" master="URN:VPI_LIB::TC Modules\Signal Processing\Control Elements\Single-Rate Operations\Fork_2.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" x="165.0" y="27.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Output_SOA3" master="URN:VPI_LIB::TC Modules\Analyzers\SignalAnalyzer.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" x="172.0" y="26.0" />
+          <SETTING __key="settings" exprType="standard" state="SettingsSource" value="AnalyzerFile" />
+          <SETTING __key="settings" exprType="standard" state="AnalyzerMode" value="StartAutomatically" />
+          <SETTING __key="settings" exprType="standard" state="InitialAnalysisType" value="Spectrum" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="Settings" value="" />
+          <SETTING __key="settings" exprType="standard" state="SettingsFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InternalVisualizersList" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="Off" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Fork_2_vtms8" master="URN:VPI_LIB::TC Modules\Signal Processing\Control Elements\Single-Rate Operations\Fork_2.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="181.0" y="34.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Output_SOA4" master="URN:VPI_LIB::TC Modules\Analyzers\SignalAnalyzer.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="188.0" y="35.0" />
+          <SETTING __key="settings" exprType="standard" state="SettingsSource" value="AnalyzerFile" />
+          <SETTING __key="settings" exprType="standard" state="AnalyzerMode" value="StartAutomatically" />
+          <SETTING __key="settings" exprType="standard" state="InitialAnalysisType" value="Spectrum" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="Settings" value="" />
+          <SETTING __key="settings" exprType="standard" state="SettingsFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InternalVisualizersList" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="Off" />
+        </INSTANCE>
+        <LINK __key="links" inst1="BusMergeBi_vtmg2" inst2="BusCreateBi4_1_vtmg17" points="56.400001526, 35.400001526, 49.400001526, 35.400001526" port1="top" port2="multiport" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg2" inst2="AWG_M_N_vtms1" points="59.400001526, 36.400001526, 59.400001526, 35.399999619, 63.400001526, 35.399999619" port1="merged" port2="left" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg5" inst2="BusMergeBi_vtmg2" points="49.400001526, 37.400001526, 56.400001526, 37.400001526" port1="multiport" port2="bottom" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg5" inst2="BusCreateBi4_1_vtmg3" points="72.400001526, 37.400001526, 130.399993896, 37.400001526" port1="bottom" port2="multiport" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg5" inst2="BusCreateBi4_1_vtmg13" points="72.400001526, 35.400001526, 130.399993896, 35.400001526" port1="top" port2="multiport" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg24" inst2="BusMergeBi_vtmg10" points="233.399993896, 30.399999619, 233.399993896, 34.400001526" port1="multiport" port2="top" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg10" inst2="BusCreateBi4_1_vtmg21" points="233.399993896, 36.400001526, 233.399993896, 40.400001526" port1="bottom" port2="multiport" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="CombinerPow_N_1_vtms1" inst2="BusMergeBi_vtmg10" points="238.399993896, 35.400001526, 236.399993896, 35.400001526" port1="input" port2="merged" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="Attenuator_vtms10" inst2="BusCreateBi4_1_vtmg17" points="51.400001526, 29.399999619, 51.400001526, 33.400001526, 52.400001526, 33.400001526" port1="output" port2="port1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="AWG_M_N_vtms1" inst2="BusMergeBi_vtmg5" points="67.400001526, 35.399999619, 67.400001526, 36.400001526, 69.400001526, 36.400001526" port1="right" port2="merged" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="Attenuator_vtms3" inst2="output_vtmy4" points="251.399993896, 35.400001526, 255.399993896, 35.400001526" port1="output" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="CombinerPow_N_1_vtms1" inst2="Attenuator_vtms3" points="244.399993896, 35.400001526, 245.399993896, 35.400001526" port1="output" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Attenuator_vtms4" inst2="input_vtmy3" points="3.400000095, 74.400001526, 3.400000095, 74.400001526" port1="input" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Splitter_1_8_vtmg1" inst2="Attenuator_vtms9" points="27.399999619, 71.400001526, 28.399999976, 71.400001526, 28.399999976, 29.399999619, 30.400001526, 29.399999619" port1="output1" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg17" inst2="NullSource_vtms1" points="46.400001526, 33.400001526, 45.416666667, 33.400001526, 45.416666667, 40.400001526, 44.400001526, 40.400001526" port1="port4" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg17" inst2="NullSource_vtms1" points="48.400001526, 33.400001526, 47.416666667, 33.400001526, 47.416666667, 40.400001526, 44.400001526, 40.400001526" port1="port3" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg17" inst2="NullSource_vtms1" points="50.400001526, 33.400001526, 49.416666667, 33.400001526, 49.416666667, 40.400001526, 44.400001526, 40.400001526" port1="port2" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg5" inst2="NullSource_vtms1" points="46.400001526, 39.400001526, 46.400001526, 40.400001526, 44.400001526, 40.400001526" port1="port4" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg5" inst2="NullSource_vtms1" points="48.400001526, 39.400001526, 48.400001526, 40.400001526, 44.400001526, 40.400001526" port1="port3" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg5" inst2="NullSource_vtms1" points="50.400001526, 39.400001526, 50.400001526, 40.400001526, 44.400001526, 40.400001526" port1="port2" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg5" inst2="NullSource_vtms1" points="52.400001526, 39.400001526, 52.400001526, 40.400001526, 44.400001526, 40.400001526" port1="port1" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg12" inst2="BusCreateBi4_1_vtmg6" points="56.400001526, 64.400001526, 49.400001526, 64.400001526" port1="top" port2="multiport" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg12" inst2="AWG_M_N_vtms3" points="59.400001526, 65.400001526, 59.400001526, 64.400001526, 63.400001526, 64.400001526" port1="merged" port2="left" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg2" inst2="BusMergeBi_vtmg12" points="49.400001526, 66.400001526, 56.400001526, 66.400001526" port1="multiport" port2="bottom" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg1" inst2="BusCreateBi4_1_vtmg12" points="80.400001526, 66.400001526, 92.400001526, 66.400001526" port1="bottom" port2="multiport" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg1" inst2="BusCreateBi4_1_vtmg8" points="80.400001526, 64.400001526, 92.400001526, 64.400001526" port1="top" port2="multiport" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg4" inst2="BusMergeBi_vtmg3" points="114.400001526, 59.400001526, 114.400001526, 63.400001526" port1="multiport" port2="top" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg3" inst2="BusCreateBi4_1_vtmg1" points="114.400001526, 65.400001526, 114.400001526, 69.400001526" port1="bottom" port2="multiport" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="CombinerPow_N_1_vtms3" inst2="BusMergeBi_vtmg3" points="119.400001526, 64.400001526, 117.400001526, 64.400001526" port1="input" port2="merged" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="Attenuator_vtms12" inst2="BusCreateBi4_1_vtmg6" points="51.400001526, 58.400001526, 51.400001526, 62.400001526, 52.400001526, 62.400001526" port1="output" port2="port1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="AWG_M_N_vtms3" inst2="BusMergeBi_vtmg1" points="67.400001526, 64.400001526, 67.400001526, 65.400001526, 77.400001526, 65.400001526" port1="right" port2="merged" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="Attenuator_vtms5" inst2="output_vtmy1" points="132.399993896, 64.400001526, 136.399993896, 64.400001526" port1="output" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="CombinerPow_N_1_vtms3" inst2="Attenuator_vtms5" points="125.400001526, 64.400001526, 126.399993896, 64.400001526" port1="output" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg6" inst2="NullSource_vtms4" points="46.400001526, 62.400001526, 45.416666667, 62.400001526, 45.416666667, 69.400001526, 44.400001526, 69.400001526" port1="port4" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg6" inst2="NullSource_vtms4" points="48.400001526, 62.400001526, 47.416666667, 62.400001526, 47.416666667, 69.400001526, 44.400001526, 69.400001526" port1="port3" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg6" inst2="NullSource_vtms4" points="50.400001526, 62.400001526, 49.416666667, 62.400001526, 49.416666667, 69.400001526, 44.400001526, 69.400001526" port1="port2" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg2" inst2="NullSource_vtms4" points="46.400001526, 68.400001526, 46.400001526, 69.400001526, 44.400001526, 69.400001526" port1="port4" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg2" inst2="NullSource_vtms4" points="48.400001526, 68.400001526, 48.400001526, 69.400001526, 44.400001526, 69.400001526" port1="port3" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg2" inst2="NullSource_vtms4" points="50.400001526, 68.400001526, 50.400001526, 69.400001526, 44.400001526, 69.400001526" port1="port2" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg2" inst2="NullSource_vtms4" points="52.400001526, 68.400001526, 52.400001526, 69.400001526, 44.400001526, 69.400001526" port1="port1" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="input_vtmy2" inst2="BusSplit1_4_vtms7" points="39.400001526, 3.400000095, 39.400001526, 19.399999619" port1="input" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Splitter_1_8_vtmg1" inst2="Attenuator_vtms6" points="27.399999619, 72.400001526, 27.399999619, 58.400001526, 30.400001526, 58.400001526" port1="output2" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg4" inst2="BusCreateBi4_1_vtmg11" points="56.400001526, 93.400001526, 49.400001526, 93.400001526" port1="top" port2="multiport" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg4" inst2="AWG_M_N_vtms2" points="59.400001526, 94.400001526, 59.400001526, 93.400001526, 63.400001526, 93.400001526" port1="merged" port2="left" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg15" inst2="BusMergeBi_vtmg4" points="49.400001526, 95.400001526, 56.400001526, 95.400001526" port1="multiport" port2="bottom" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg6" inst2="BusCreateBi4_1_vtmg7" points="80.400001526, 95.400001526, 92.400001526, 95.400001526" port1="bottom" port2="multiport" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg6" inst2="BusCreateBi4_1_vtmg10" points="80.400001526, 93.400001526, 92.400001526, 93.400001526" port1="top" port2="multiport" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg9" inst2="BusMergeBi_vtmg7" points="114.400001526, 88.400001526, 114.400001526, 92.400001526" port1="multiport" port2="top" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg7" inst2="BusCreateBi4_1_vtmg20" points="114.400001526, 94.400001526, 114.400001526, 98.400001526" port1="bottom" port2="multiport" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="CombinerPow_N_1_vtms4" inst2="BusMergeBi_vtmg7" points="119.400001526, 93.400001526, 117.400001526, 93.400001526" port1="input" port2="merged" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="Attenuator_vtms7" inst2="BusCreateBi4_1_vtmg11" points="51.400001526, 87.400001526, 51.400001526, 91.400001526, 52.400001526, 91.400001526" port1="output" port2="port1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="AWG_M_N_vtms2" inst2="BusMergeBi_vtmg6" points="67.400001526, 93.400001526, 67.400001526, 94.400001526, 77.400001526, 94.400001526" port1="right" port2="merged" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="Attenuator_vtms2" inst2="output_vtmy2" points="132.399993896, 93.400001526, 136.399993896, 93.400001526" port1="output" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="CombinerPow_N_1_vtms4" inst2="Attenuator_vtms2" points="125.400001526, 93.400001526, 126.399993896, 93.400001526" port1="output" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg11" inst2="NullSource_vtms2" points="46.400001526, 91.400001526, 45.416666667, 91.400001526, 45.416666667, 98.400001526, 44.400001526, 98.400001526" port1="port4" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg11" inst2="NullSource_vtms2" points="48.400001526, 91.400001526, 47.416666667, 91.400001526, 47.416666667, 98.400001526, 44.400001526, 98.400001526" port1="port3" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg11" inst2="NullSource_vtms2" points="50.400001526, 91.400001526, 49.416666667, 91.400001526, 49.416666667, 98.400001526, 44.400001526, 98.400001526" port1="port2" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg15" inst2="NullSource_vtms2" points="46.400001526, 97.400001526, 46.400001526, 98.400001526, 44.400001526, 98.400001526" port1="port4" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg15" inst2="NullSource_vtms2" points="48.400001526, 97.400001526, 48.400001526, 98.400001526, 44.400001526, 98.400001526" port1="port3" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg15" inst2="NullSource_vtms2" points="50.400001526, 97.400001526, 50.400001526, 98.400001526, 44.400001526, 98.400001526" port1="port2" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg15" inst2="NullSource_vtms2" points="52.400001526, 97.400001526, 52.400001526, 98.400001526, 44.400001526, 98.400001526" port1="port1" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Splitter_1_8_vtmg1" inst2="Attenuator_vtms1" points="27.399999619, 73.400001526, 27.399999619, 87.400001526, 30.400001526, 87.400001526" port1="output3" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg11" inst2="BusCreateBi4_1_vtmg18" points="56.400001526, 122.400001526, 49.400001526, 122.400001526" port1="top" port2="multiport" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg11" inst2="AWG_M_N_vtms4" points="59.400001526, 123.400001526, 59.400001526, 122.400001526, 63.400001526, 122.400001526" port1="merged" port2="left" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg16" inst2="BusMergeBi_vtmg11" points="49.400001526, 124.400001526, 56.400001526, 124.400001526" port1="multiport" port2="bottom" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg8" inst2="BusCreateBi4_1_vtmg19" points="80.400001526, 124.400001526, 92.400001526, 124.400001526" port1="bottom" port2="multiport" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg8" inst2="BusCreateBi4_1_vtmg14" points="80.400001526, 122.400001526, 92.400001526, 122.400001526" port1="top" port2="multiport" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg22" inst2="BusMergeBi_vtmg9" points="114.400001526, 117.400001526, 114.400001526, 121.400001526" port1="multiport" port2="top" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusMergeBi_vtmg9" inst2="BusCreateBi4_1_vtmg23" points="114.400001526, 123.400001526, 114.400001526, 127.400001526" port1="bottom" port2="multiport" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="CombinerPow_N_1_vtms2" inst2="BusMergeBi_vtmg9" points="119.400001526, 122.400001526, 117.400001526, 122.400001526" port1="input" port2="merged" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="Attenuator_vtms13" inst2="BusCreateBi4_1_vtmg18" points="51.400001526, 116.400001526, 51.400001526, 120.400001526, 52.400001526, 120.400001526" port1="output" port2="port1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="AWG_M_N_vtms4" inst2="BusMergeBi_vtmg8" points="67.400001526, 122.400001526, 67.400001526, 123.400001526, 77.400001526, 123.400001526" port1="right" port2="merged" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="Attenuator_vtms8" inst2="output_vtmy3" points="132.399993896, 122.400001526, 136.399993896, 122.400001526" port1="output" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="CombinerPow_N_1_vtms2" inst2="Attenuator_vtms8" points="125.400001526, 122.400001526, 126.399993896, 122.400001526" port1="output" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg18" inst2="NullSource_vtms3" points="46.400001526, 120.400001526, 45.416666667, 120.400001526, 45.416666667, 127.400001526, 44.400001526, 127.400001526" port1="port4" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg18" inst2="NullSource_vtms3" points="48.400001526, 120.400001526, 47.416666667, 120.400001526, 47.416666667, 127.400001526, 44.400001526, 127.400001526" port1="port3" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg18" inst2="NullSource_vtms3" points="50.400001526, 120.400001526, 49.416666667, 120.400001526, 49.416666667, 127.400001526, 44.400001526, 127.400001526" port1="port2" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg16" inst2="NullSource_vtms3" points="46.400001526, 126.400001526, 46.400001526, 127.400001526, 44.400001526, 127.400001526" port1="port4" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg16" inst2="NullSource_vtms3" points="48.400001526, 126.400001526, 48.400001526, 127.400001526, 44.400001526, 127.400001526" port1="port3" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg16" inst2="NullSource_vtms3" points="50.400001526, 126.400001526, 50.400001526, 127.400001526, 44.400001526, 127.400001526" port1="port2" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg16" inst2="NullSource_vtms3" points="52.400001526, 126.400001526, 52.400001526, 127.400001526, 44.400001526, 127.400001526" port1="port1" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Splitter_1_8_vtmg1" inst2="Attenuator_vtms11" points="27.399999619, 74.400001526, 28.399999976, 74.400001526, 28.399999976, 116.400001526, 30.400001526, 116.400001526" port1="output4" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Splitter_1_8_vtmg1" inst2="Ground_vtms1" points="27.399999619, 75.400001526, 27.399999619, 80.400001526, 31.400001526, 80.400001526" port1="output5" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Splitter_1_8_vtmg1" inst2="Ground_vtms1" points="27.399999619, 76.400001526, 27.399999619, 80.400001526, 31.400001526, 80.400001526" port1="output6" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Splitter_1_8_vtmg1" inst2="Ground_vtms1" points="27.399999619, 77.400001526, 27.399999619, 80.400001526, 31.400001526, 80.400001526" port1="output7" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Splitter_1_8_vtmg1" inst2="Ground_vtms1" points="27.399999619, 78.400001526, 27.399999619, 80.400001526, 31.400001526, 80.400001526" port1="output8" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit_vtms6" inst2="BusSplit1_4_vtms3" points="72.400001526, 53.400001526, 72.400001526, 77.400001526, 81.400001526, 77.400001526" port1="bottom" port2="input" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusSplit_vtms4" inst2="BusSplit1_4_vtms4" points="75.400001526, 109.400001526, 75.400001526, 111.400001526, 80.400001526, 111.400001526" port1="top" port2="input" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusSplit_vtms4" inst2="BusSplit1_4_vtms8" points="75.400001526, 111.400001526, 75.400001526, 135.399993896, 81.400001526, 135.399993896" port1="bottom" port2="input" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusSplit_vtms1" inst2="BusSplit_vtms3" points="68.400001526, 21.399999619, 68.400001526, 83.400001526, 72.400001526, 83.400001526" port1="top" port2="input" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="BusSplit_vtms1" inst2="BusSplit_vtms4" points="66.400001526, 21.399999619, 66.400001526, 110.400001526, 72.400001526, 110.400001526" port1="bottom" port2="input" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="BusSplit_vtms3" inst2="BusSplit1_4_vtms2" points="75.400001526, 82.400001526, 80.400001526, 82.400001526" port1="top" port2="input" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusSplit_vtms3" inst2="BusSplit1_4_vtms6" points="75.400001526, 84.400001526, 75.400001526, 106.400001526, 81.400001526, 106.400001526" port1="bottom" port2="input" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusSplit_vtms5" inst2="BusSplit_vtms2" points="75.400001526, 11.399999619, 75.400001526, 12.399999619, 78.400001526, 12.399999619" port1="top" port2="input" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="BusSplit_vtms5" inst2="BusSplit_vtms6" points="73.400001526, 11.399999619, 73.400001526, 50.400001526" port1="bottom" port2="input" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="BusSplit_vtms6" inst2="BusSplit1_4_vtms5" points="74.400001526, 53.400001526, 80.400001526, 53.400001526" port1="top" port2="input" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="input_vtmy4" inst2="BusSplit_vtms7" points="65.400001526, 3.400000095, 65.400001526, 7.399999619" port1="input" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit_vtms7" inst2="BusSplit_vtms5" points="66.400001526, 10.399999619, 67.400001526, 10.399999619, 67.400001526, 8.399999619, 74.400001526, 8.399999619" port1="top" port2="input" term1="0" term2="0" width="16" />
+        <LINK __key="links" inst1="BusSplit_vtms7" inst2="BusSplit_vtms1" points="64.400001526, 10.399999619, 64.400001526, 18.399999619, 67.400001526, 18.399999619" port1="bottom" port2="input" term1="0" term2="0" width="16" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms9" inst2="SOA_current_32__vtmg1" points="128.399993896, 12.399999619, 128.399993896, 19.399999619, 134.399993896, 19.399999619" port1="output" port2="input2" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms9" inst2="SOA_current_8__vtmg1" points="129.399993896, 12.399999619, 129.399993896, 24.399999619, 156.399993896, 24.399999619" port1="output" port2="input2" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms9" inst2="SOA_current_33__vtmg1" points="130.399993896, 12.399999619, 130.399993896, 29.400001526, 171.399993896, 29.400001526" port1="output" port2="input2" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms1" inst2="SOA_current_1__vtmg1" points="130.399993896, 50.400001526, 130.399993896, 46.400001526, 181.399993896, 46.400001526" port1="output" port2="input2" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg3" inst2="SOA_current_1__vtmg1" points="131.399993896, 39.400001526, 131.399993896, 41.399999976, 178.399993896, 41.399999976, 178.399993896, 43.400001526" port1="port2" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_1__vtmg1" inst2="BusCreateBi4_1_vtmg21" points="184.399993896, 43.400001526, 184.399993896, 41.399999976, 231.399993896, 41.399999976, 231.399993896, 39.400001526" port1="output2" port2="port2" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms1" inst2="SOA_current_30__vtmg1" points="132.399993896, 50.400001526, 132.399993896, 45.400001526, 90.400001526, 45.400001526" port1="output" port2="input2" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg3" inst2="SOA_current_30__vtmg1" points="127.399993896, 39.400001526, 127.399993896, 41.399999976, 87.400001526, 41.399999976, 87.400001526, 42.400001526" port1="port4" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_30__vtmg1" inst2="BusCreateBi4_1_vtmg21" points="93.400001526, 42.400001526, 93.400001526, 41.399999976, 231.399993896, 41.399999976, 231.399993896, 43.400001526" port1="output2" port2="port4" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms1" inst2="SOA_current_18__vtmg1" points="131.399993896, 50.400001526, 131.399993896, 46.400001526, 127.400001526, 46.400001526" port1="output" port2="input2" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg3" inst2="SOA_current_18__vtmg1" points="129.399993896, 39.400001526, 129.399993896, 41.399999976, 124.400001526, 41.399999976, 124.400001526, 43.400001526" port1="port3" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_18__vtmg1" inst2="BusCreateBi4_1_vtmg21" points="130.400001526, 43.400001526, 130.400001526, 41.400001526, 231.399993896, 41.400001526" port1="output2" port2="port3" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms1" inst2="SOA_current_vtmg1" points="129.399993896, 50.400001526, 129.399993896, 46.400001526, 226.399993896, 46.400001526" port1="output" port2="input2" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg3" inst2="SOA_current_vtmg1" points="133.399993896, 39.400001526, 133.399993896, 41.399999976, 223.399993896, 41.399999976, 223.399993896, 43.400001526" port1="port1" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_vtmg1" inst2="BusCreateBi4_1_vtmg21" points="229.399993896, 43.400001526, 229.399993896, 41.399999976, 231.399993896, 41.399999976, 231.399993896, 37.400001526" port1="output2" port2="port1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="input_vtmy1" inst2="SOA_current_29__vtmg1" points="15.399999619, 3.400000095, 15.399999619, 71.400001526" port1="input" port2="input2" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Attenuator_vtms4" inst2="SOA_current_29__vtmg1" points="9.400000095, 74.400001526, 12.399999619, 74.400001526" port1="output" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Splitter_1_8_vtmg1" inst2="SOA_current_29__vtmg1" points="21.399999619, 74.400001526, 18.399999619, 74.400001526" port1="input1" port2="output2" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms7" inst2="SOA_current_31__vtmg1" points="41.400001526, 20.399999619, 41.400001526, 26.399999619" port1="output" port2="input2" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="Attenuator_vtms9" inst2="SOA_current_31__vtmg1" points="36.400001526, 29.399999619, 38.400001526, 29.399999619" port1="output" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_31__vtmg1" inst2="Attenuator_vtms10" points="44.400001526, 29.399999619, 45.400001526, 29.399999619" port1="output2" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms3" inst2="SOA_current_11__vtmg1" points="81.400001526, 76.400001526, 81.400001526, 75.400001526, 89.400001526, 75.400001526" port1="output" port2="input2" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg12" inst2="SOA_current_11__vtmg1" points="91.400001526, 68.400001526, 91.400001526, 70.399999976, 86.400001526, 70.399999976, 86.400001526, 72.400001526" port1="port3" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_11__vtmg1" inst2="BusCreateBi4_1_vtmg1" points="92.400001526, 72.400001526, 92.400001526, 70.400001526, 112.400001526, 70.400001526" port1="output2" port2="port3" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms5" inst2="SOA_current_3__vtmg1" points="79.400001526, 54.400001526, 79.400001526, 55.400001526, 80.400001526, 55.400001526" port1="output" port2="input2" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_3__vtmg1" inst2="BusCreateBi4_1_vtmg8" points="77.400001526, 58.400001526, 77.400001526, 60.399999976, 89.400001526, 60.399999976, 89.400001526, 62.400001526" port1="input1" port2="port4" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_3__vtmg1" inst2="BusCreateBi4_1_vtmg4" points="83.400001526, 58.400001526, 83.400001526, 60.399999976, 112.400001526, 60.399999976, 112.400001526, 56.400001526" port1="output2" port2="port1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms5" inst2="SOA_current_19__vtmg1" points="80.400001526, 54.400001526, 80.400001526, 55.400001526, 89.400001526, 55.400001526" port1="output" port2="input2" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_19__vtmg1" inst2="BusCreateBi4_1_vtmg8" points="86.400001526, 58.400001526, 86.400001526, 60.399999976, 91.400001526, 60.399999976, 91.400001526, 62.400001526" port1="input1" port2="port3" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_19__vtmg1" inst2="BusCreateBi4_1_vtmg4" points="92.400001526, 58.400001526, 92.400001526, 60.399999976, 112.400001526, 60.399999976, 112.400001526, 58.400001526" port1="output2" port2="port2" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms3" inst2="SOA_current_9__vtmg1" points="79.400001526, 76.400001526, 79.400001526, 75.400001526, 107.400001526, 75.400001526" port1="output" port2="input2" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg12" inst2="SOA_current_9__vtmg1" points="95.400001526, 68.400001526, 95.400001526, 70.399999976, 104.400001526, 70.399999976, 104.400001526, 72.400001526" port1="port1" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_9__vtmg1" inst2="BusCreateBi4_1_vtmg1" points="110.400001526, 72.400001526, 110.400001526, 70.399999976, 112.400001526, 70.399999976, 112.400001526, 66.400001526" port1="output2" port2="port1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms5" inst2="SOA_current_13__vtmg1" points="82.400001526, 54.400001526, 82.400001526, 55.400001526, 107.400001526, 55.400001526" port1="output" port2="input2" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_13__vtmg1" inst2="BusCreateBi4_1_vtmg8" points="104.400001526, 58.400001526, 104.400001526, 60.399999976, 95.400001526, 60.399999976, 95.400001526, 62.400001526" port1="input1" port2="port1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_13__vtmg1" inst2="BusCreateBi4_1_vtmg4" points="110.400001526, 58.400001526, 110.400001526, 60.399999976, 112.400001526, 60.399999976, 112.400001526, 62.400001526" port1="output2" port2="port4" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms5" inst2="SOA_current_14__vtmg1" points="81.400001526, 54.400001526, 81.400001526, 55.400001526, 98.400001526, 55.400001526" port1="output" port2="input2" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_14__vtmg1" inst2="BusCreateBi4_1_vtmg8" points="95.400001526, 58.400001526, 95.400001526, 60.399999976, 93.400001526, 60.399999976, 93.400001526, 62.400001526" port1="input1" port2="port2" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_14__vtmg1" inst2="BusCreateBi4_1_vtmg4" points="101.400001526, 58.400001526, 101.400001526, 60.400001526, 112.400001526, 60.400001526" port1="output2" port2="port3" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms7" inst2="SOA_current_15__vtmg1" points="40.400001526, 20.399999619, 40.400001526, 55.400001526, 41.400001526, 55.400001526" port1="output" port2="input2" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="Attenuator_vtms6" inst2="SOA_current_15__vtmg1" points="36.400001526, 58.400001526, 38.400001526, 58.400001526" port1="output" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_15__vtmg1" inst2="Attenuator_vtms12" points="44.400001526, 58.400001526, 45.400001526, 58.400001526" port1="output2" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms3" inst2="SOA_current_22__vtmg1" points="80.400001526, 76.400001526, 80.400001526, 75.400001526, 98.400001526, 75.400001526" port1="output" port2="input2" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg12" inst2="SOA_current_22__vtmg1" points="93.400001526, 68.400001526, 93.400001526, 70.399999976, 95.400001526, 70.399999976, 95.400001526, 72.400001526" port1="port2" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_22__vtmg1" inst2="BusCreateBi4_1_vtmg1" points="101.400001526, 72.400001526, 101.400001526, 70.399999976, 112.400001526, 70.399999976, 112.400001526, 68.400001526" port1="output2" port2="port2" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms3" inst2="SOA_current_16__vtmg1" points="82.400001526, 76.400001526, 82.400001526, 75.400001526, 80.400001526, 75.400001526" port1="output" port2="input2" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg12" inst2="SOA_current_16__vtmg1" points="89.400001526, 68.400001526, 89.400001526, 70.399999976, 77.400001526, 70.399999976, 77.400001526, 72.400001526" port1="port4" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_16__vtmg1" inst2="BusCreateBi4_1_vtmg1" points="83.400001526, 72.400001526, 83.400001526, 70.399999976, 112.400001526, 70.399999976, 112.400001526, 72.400001526" port1="output2" port2="port4" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms2" inst2="SOA_current_17__vtmg1" points="82.400001526, 83.400001526, 82.400001526, 84.400001526, 107.400001526, 84.400001526" port1="output" port2="input2" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_17__vtmg1" inst2="BusCreateBi4_1_vtmg10" points="104.400001526, 87.400001526, 104.400001526, 89.399999976, 95.400001526, 89.399999976, 95.400001526, 91.400001526" port1="input1" port2="port1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_17__vtmg1" inst2="BusCreateBi4_1_vtmg9" points="110.400001526, 87.400001526, 110.400001526, 89.399999976, 112.400001526, 89.399999976, 112.400001526, 91.400001526" port1="output2" port2="port4" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms6" inst2="SOA_current_20__vtmg1" points="81.400001526, 105.400001526, 81.400001526, 104.400001526, 89.400001526, 104.400001526" port1="output" port2="input2" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg7" inst2="SOA_current_20__vtmg1" points="91.400001526, 97.400001526, 91.400001526, 99.399999976, 86.400001526, 99.399999976, 86.400001526, 101.400001526" port1="port3" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_20__vtmg1" inst2="BusCreateBi4_1_vtmg20" points="92.400001526, 101.400001526, 92.400001526, 99.400001526, 112.400001526, 99.400001526" port1="output2" port2="port3" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms2" inst2="SOA_current_34__vtmg1" points="79.400001526, 83.400001526, 79.400001526, 84.400001526, 80.400001526, 84.400001526" port1="output" port2="input2" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_34__vtmg1" inst2="BusCreateBi4_1_vtmg10" points="77.400001526, 87.400001526, 77.400001526, 89.399999976, 89.400001526, 89.399999976, 89.400001526, 91.400001526" port1="input1" port2="port4" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_34__vtmg1" inst2="BusCreateBi4_1_vtmg9" points="83.400001526, 87.400001526, 83.400001526, 89.399999976, 112.400001526, 89.399999976, 112.400001526, 85.400001526" port1="output2" port2="port1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms2" inst2="SOA_current_10__vtmg1" points="81.400001526, 83.400001526, 81.400001526, 84.400001526, 98.400001526, 84.400001526" port1="output" port2="input2" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_10__vtmg1" inst2="BusCreateBi4_1_vtmg10" points="95.400001526, 87.400001526, 95.400001526, 89.399999976, 93.400001526, 89.399999976, 93.400001526, 91.400001526" port1="input1" port2="port2" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_10__vtmg1" inst2="BusCreateBi4_1_vtmg9" points="101.400001526, 87.400001526, 101.400001526, 89.400001526, 112.400001526, 89.400001526" port1="output2" port2="port3" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms6" inst2="SOA_current_35__vtmg1" points="82.400001526, 105.400001526, 82.400001526, 104.400001526, 80.400001526, 104.400001526" port1="output" port2="input2" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg7" inst2="SOA_current_35__vtmg1" points="89.400001526, 97.400001526, 89.400001526, 99.399999976, 77.400001526, 99.399999976, 77.400001526, 101.400001526" port1="port4" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_35__vtmg1" inst2="BusCreateBi4_1_vtmg20" points="83.400001526, 101.400001526, 83.400001526, 99.399999976, 112.400001526, 99.399999976, 112.400001526, 101.400001526" port1="output2" port2="port4" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms7" inst2="SOA_current_23__vtmg1" points="39.400001526, 20.399999619, 39.400001526, 84.400001526, 41.400001526, 84.400001526" port1="output" port2="input2" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="Attenuator_vtms1" inst2="SOA_current_23__vtmg1" points="36.400001526, 87.400001526, 38.400001526, 87.400001526" port1="output" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_23__vtmg1" inst2="Attenuator_vtms7" points="44.400001526, 87.400001526, 45.400001526, 87.400001526" port1="output2" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms6" inst2="SOA_current_27__vtmg1" points="79.400001526, 105.400001526, 79.400001526, 104.400001526, 107.400001526, 104.400001526" port1="output" port2="input2" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg7" inst2="SOA_current_27__vtmg1" points="95.400001526, 97.400001526, 95.400001526, 99.399999976, 104.400001526, 99.399999976, 104.400001526, 101.400001526" port1="port1" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_27__vtmg1" inst2="BusCreateBi4_1_vtmg20" points="110.400001526, 101.400001526, 110.400001526, 99.399999976, 112.400001526, 99.399999976, 112.400001526, 95.400001526" port1="output2" port2="port1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms2" inst2="SOA_current_26__vtmg1" points="80.400001526, 83.400001526, 80.400001526, 84.400001526, 89.400001526, 84.400001526" port1="output" port2="input2" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_26__vtmg1" inst2="BusCreateBi4_1_vtmg10" points="86.400001526, 87.400001526, 86.400001526, 89.399999976, 91.400001526, 89.399999976, 91.400001526, 91.400001526" port1="input1" port2="port3" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_26__vtmg1" inst2="BusCreateBi4_1_vtmg9" points="92.400001526, 87.400001526, 92.400001526, 89.399999976, 112.400001526, 89.399999976, 112.400001526, 87.400001526" port1="output2" port2="port2" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms6" inst2="SOA_current_12__vtmg1" points="80.400001526, 105.400001526, 80.400001526, 104.400001526, 98.400001526, 104.400001526" port1="output" port2="input2" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg7" inst2="SOA_current_12__vtmg1" points="93.400001526, 97.400001526, 93.400001526, 99.399999976, 95.400001526, 99.399999976, 95.400001526, 101.400001526" port1="port2" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_12__vtmg1" inst2="BusCreateBi4_1_vtmg20" points="101.400001526, 101.400001526, 101.400001526, 99.399999976, 112.400001526, 99.399999976, 112.400001526, 97.400001526" port1="output2" port2="port2" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms4" inst2="SOA_current_28__vtmg1" points="82.400001526, 112.400001526, 82.400001526, 113.400001526, 107.400001526, 113.400001526" port1="output" port2="input2" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_28__vtmg1" inst2="BusCreateBi4_1_vtmg14" points="104.400001526, 116.400001526, 104.400001526, 118.399999976, 95.400001526, 118.399999976, 95.400001526, 120.400001526" port1="input1" port2="port1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_28__vtmg1" inst2="BusCreateBi4_1_vtmg22" points="110.400001526, 116.400001526, 110.400001526, 118.399999976, 112.400001526, 118.399999976, 112.400001526, 120.400001526" port1="output2" port2="port4" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms8" inst2="SOA_current_2__vtmg1" points="81.400001526, 134.399993896, 81.400001526, 133.399993896, 89.400001526, 133.399993896" port1="output" port2="input2" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg19" inst2="SOA_current_2__vtmg1" points="91.400001526, 126.400001526, 91.400001526, 128.399999976, 86.400001526, 128.399999976, 86.400001526, 130.399993896" port1="port3" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_2__vtmg1" inst2="BusCreateBi4_1_vtmg23" points="92.400001526, 130.399993896, 92.400001526, 128.400001526, 112.400001526, 128.400001526" port1="output2" port2="port3" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms4" inst2="SOA_current_5__vtmg1" points="79.400001526, 112.400001526, 79.400001526, 113.400001526, 80.400001526, 113.400001526" port1="output" port2="input2" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_5__vtmg1" inst2="BusCreateBi4_1_vtmg14" points="77.400001526, 116.400001526, 77.400001526, 118.399999976, 89.400001526, 118.399999976, 89.400001526, 120.400001526" port1="input1" port2="port4" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_5__vtmg1" inst2="BusCreateBi4_1_vtmg22" points="83.400001526, 116.400001526, 83.400001526, 118.399999976, 112.400001526, 118.399999976, 112.400001526, 114.400001526" port1="output2" port2="port1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms4" inst2="SOA_current_25__vtmg1" points="81.400001526, 112.400001526, 81.400001526, 113.400001526, 98.400001526, 113.400001526" port1="output" port2="input2" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_25__vtmg1" inst2="BusCreateBi4_1_vtmg14" points="95.400001526, 116.400001526, 95.400001526, 118.399999976, 93.400001526, 118.399999976, 93.400001526, 120.400001526" port1="input1" port2="port2" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_25__vtmg1" inst2="BusCreateBi4_1_vtmg22" points="101.400001526, 116.400001526, 101.400001526, 118.400001526, 112.400001526, 118.400001526" port1="output2" port2="port3" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms8" inst2="SOA_current_4__vtmg1" points="82.400001526, 134.399993896, 82.400001526, 133.399993896, 80.400001526, 133.399993896" port1="output" port2="input2" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg19" inst2="SOA_current_4__vtmg1" points="89.400001526, 126.400001526, 89.400001526, 128.399999976, 77.400001526, 128.399999976, 77.400001526, 130.399993896" port1="port4" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_4__vtmg1" inst2="BusCreateBi4_1_vtmg23" points="83.400001526, 130.399993896, 83.400001526, 128.399999976, 112.400001526, 128.399999976, 112.400001526, 130.400001526" port1="output2" port2="port4" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms7" inst2="SOA_current_21__vtmg1" points="38.400001526, 20.399999619, 38.400001526, 113.400001526, 41.400001526, 113.400001526" port1="output" port2="input2" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="Attenuator_vtms11" inst2="SOA_current_21__vtmg1" points="36.400001526, 116.400001526, 38.400001526, 116.400001526" port1="output" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_21__vtmg1" inst2="Attenuator_vtms13" points="44.400001526, 116.400001526, 45.400001526, 116.400001526" port1="output2" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms8" inst2="SOA_current_24__vtmg1" points="79.400001526, 134.399993896, 79.400001526, 133.399993896, 107.400001526, 133.399993896" port1="output" port2="input2" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg19" inst2="SOA_current_24__vtmg1" points="95.400001526, 126.400001526, 95.400001526, 128.399999976, 104.400001526, 128.399999976, 104.400001526, 130.399993896" port1="port1" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_24__vtmg1" inst2="BusCreateBi4_1_vtmg23" points="110.400001526, 130.399993896, 110.400001526, 128.399999976, 112.400001526, 128.399999976, 112.400001526, 124.400001526" port1="output2" port2="port1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms4" inst2="SOA_current_6__vtmg1" points="80.400001526, 112.400001526, 80.400001526, 113.400001526, 89.400001526, 113.400001526" port1="output" port2="input2" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_6__vtmg1" inst2="BusCreateBi4_1_vtmg14" points="86.400001526, 116.400001526, 86.400001526, 118.399999976, 91.400001526, 118.399999976, 91.400001526, 120.400001526" port1="input1" port2="port3" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_6__vtmg1" inst2="BusCreateBi4_1_vtmg22" points="92.400001526, 116.400001526, 92.400001526, 118.399999976, 112.400001526, 118.399999976, 112.400001526, 116.400001526" port1="output2" port2="port2" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms8" inst2="SOA_current_7__vtmg1" points="80.400001526, 134.399993896, 80.400001526, 133.399993896, 98.400001526, 133.399993896" port1="output" port2="input2" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg19" inst2="SOA_current_7__vtmg1" points="93.400001526, 126.400001526, 93.400001526, 128.399999976, 95.400001526, 128.399999976, 95.400001526, 130.399993896" port1="port2" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_7__vtmg1" inst2="BusCreateBi4_1_vtmg23" points="101.400001526, 130.399993896, 101.400001526, 128.399999976, 112.400001526, 128.399999976, 112.400001526, 126.400001526" port1="output2" port2="port2" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="PowerMeterEl_vtms2" inst2="NA1D_1" points="154.0, 4.0, 156.0, 4.0" port1="DCoutput" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="PowerMeterEl_vtms2" inst2="Ground_vtms2" points="154.0, 6.0, 154.0, 7.0, 155.0, 7.0" port1="PowerOutput" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="PowerMeterEl_vtms3" inst2="NA1D_2" points="153.0, 11.0, 155.0, 11.0" port1="DCoutput" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="PowerMeterEl_vtms3" inst2="Ground_vtms3" points="153.0, 13.0, 154.0, 13.0" port1="PowerOutput" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="PowerMeterEl_vtms4" inst2="NA1D_3" points="154.0, 15.0, 156.0, 15.0" port1="DCoutput" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="PowerMeterEl_vtms4" inst2="Ground_vtms4" points="154.0, 17.0, 155.0, 17.0" port1="PowerOutput" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="PowerMeterEl_vtms5" inst2="NA1D_4" points="154.0, 19.0, 156.0, 19.0" port1="DCoutput" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="PowerMeterEl_vtms5" inst2="Ground_vtms5" points="154.0, 21.0, 155.0, 21.0" port1="PowerOutput" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit_vtms2" inst2="BusFork_vtms1" points="79.400001526, 15.399999619, 80.400001526, 15.399999619, 80.400001526, 10.0, 97.0, 10.0" port1="top" port2="input" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusFork_vtms1" inst2="BusSplit1_4_vtms10" points="101.0, 9.0, 115.400001526, 9.0, 115.400001526, 6.0" port1="outputA" port2="input" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusFork_vtms1" inst2="BusSplit1_4_vtms9" points="101.0, 11.0, 128.0, 11.0, 128.0, 11.399999619, 128.399993896, 11.399999619" port1="outputB" port2="input" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms9" inst2="SOA_current_36__vtmg1" points="127.399993896, 12.399999619, 127.399993896, 16.399999619, 107.400001526, 16.399999619" port1="output" port2="input2" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms10" inst2="SampleToBlock_vtms1" points="116.400001526, 5.0, 126.0, 5.0, 126.0, 3.0" port1="output" port2="input" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="SampleToBlock_vtms1" inst2="PowerMeterEl_vtms2" points="132.0, 3.0, 148.0, 3.0, 148.0, 5.0" port1="output" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms10" inst2="SampleToBlock_vtms2" points="116.400001526, 6.0, 130.0, 6.0" port1="output" port2="input" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="SampleToBlock_vtms2" inst2="PowerMeterEl_vtms3" points="136.0, 6.0, 147.0, 6.0, 147.0, 12.0" port1="output" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms10" inst2="SampleToBlock_vtms3" points="116.400001526, 7.0, 129.0, 7.0, 129.0, 9.0, 134.0, 9.0" port1="output" port2="input" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="SampleToBlock_vtms3" inst2="PowerMeterEl_vtms4" points="140.0, 9.0, 145.5, 9.0, 145.5, 16.0, 148.0, 16.0" port1="output" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms10" inst2="SampleToBlock_vtms4" points="116.400001526, 8.0, 116.400001526, 10.0, 132.0, 10.0, 132.0, 12.0, 138.0, 12.0" port1="output" port2="input" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="SampleToBlock_vtms4" inst2="PowerMeterEl_vtms5" points="144.0, 12.0, 144.0, 20.0, 148.0, 20.0" port1="output" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="PowerMeterEl_vtms7" inst2="NA1D_5" points="237.0, 59.0, 239.0, 59.0" port1="DCoutput" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="PowerMeterEl_vtms7" inst2="Ground_vtms8" points="237.0, 61.0, 237.0, 62.0, 238.0, 62.0" port1="PowerOutput" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="PowerMeterEl_vtms6" inst2="NA1D_6" points="236.0, 66.0, 238.0, 66.0" port1="DCoutput" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="PowerMeterEl_vtms6" inst2="Ground_vtms6" points="236.0, 68.0, 237.0, 68.0" port1="PowerOutput" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="PowerMeterEl_vtms1" inst2="NA1D_7" points="237.0, 70.0, 239.0, 70.0" port1="DCoutput" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="PowerMeterEl_vtms1" inst2="Ground_vtms7" points="237.0, 72.0, 238.0, 72.0" port1="PowerOutput" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="PowerMeterEl_vtms8" inst2="NA1D_8" points="237.0, 74.0, 239.0, 74.0" port1="DCoutput" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="PowerMeterEl_vtms8" inst2="Ground_vtms9" points="237.0, 76.0, 238.0, 76.0" port1="PowerOutput" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusFork_vtms2" inst2="BusSplit1_4_vtms11" points="81.0, 45.0, 198.399993896, 45.0, 198.399993896, 61.0" port1="outputA" port2="input" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms11" inst2="SampleToBlock_vtms6" points="199.399993896, 60.0, 209.0, 60.0, 209.0, 58.0" port1="output" port2="input" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="SampleToBlock_vtms6" inst2="PowerMeterEl_vtms7" points="215.0, 58.0, 231.0, 58.0, 231.0, 60.0" port1="output" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms11" inst2="SampleToBlock_vtms5" points="199.399993896, 61.0, 213.0, 61.0" port1="output" port2="input" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="SampleToBlock_vtms5" inst2="PowerMeterEl_vtms6" points="219.0, 61.0, 230.0, 61.0, 230.0, 67.0" port1="output" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms11" inst2="SampleToBlock_vtms8" points="199.399993896, 62.0, 212.0, 62.0, 212.0, 64.0, 217.0, 64.0" port1="output" port2="input" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="SampleToBlock_vtms8" inst2="PowerMeterEl_vtms1" points="223.0, 64.0, 228.5, 64.0, 228.5, 71.0, 231.0, 71.0" port1="output" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms11" inst2="SampleToBlock_vtms7" points="199.399993896, 63.0, 199.399993896, 65.0, 215.0, 65.0, 215.0, 67.0, 221.0, 67.0" port1="output" port2="input" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="SampleToBlock_vtms7" inst2="PowerMeterEl_vtms8" points="227.0, 67.0, 227.0, 75.0, 231.0, 75.0" port1="output" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusFork_vtms2" inst2="BusSplit1_4_vtms1" points="81.0, 47.0, 81.0, 51.400001526, 131.399993896, 51.400001526" port1="outputB" port2="input" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusSplit_vtms2" inst2="BusFork_vtms2" points="77.400001526, 15.399999619, 77.0, 15.399999619, 77.0, 46.0" port1="bottom" port2="input" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg13" inst2="Fork_2_vtms1" points="127.399993896, 33.400001526, 100.0, 33.400001526, 100.0, 28.0" port1="port4" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Fork_2_vtms1" inst2="Input_SOA1" points="96.0, 29.0, 94.0, 29.0" port1="output" port2="input" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="Fork_2_vtms1" inst2="SOA_current_36__vtmg1" points="96.0, 27.0, 96.0, 19.399999619, 104.400001526, 19.399999619" port1="output" port2="input1" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="Fork_2_vtms2" inst2="Input_SOA2" points="124.0, 29.0, 122.0, 29.0" port1="output" port2="input" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg13" inst2="Fork_2_vtms2" points="129.399993896, 33.400001526, 129.399993896, 28.0, 128.0, 28.0" port1="port3" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Fork_2_vtms2" inst2="SOA_current_32__vtmg1" points="124.0, 27.0, 124.0, 22.399999619, 131.399993896, 22.399999619" port1="output" port2="input1" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="Fork_2_vtms3" inst2="Input_SOA3" points="136.0, 29.0, 138.0, 29.0" port1="output" port2="input" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg13" inst2="Fork_2_vtms3" points="131.399993896, 33.400001526, 132.0, 33.400001526, 132.0, 28.0" port1="port2" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Fork_2_vtms3" inst2="SOA_current_8__vtmg1" points="136.0, 27.0, 153.399993896, 27.0, 153.399993896, 27.399999619" port1="output" port2="input1" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="Fork_2_vtms4" inst2="Input_SOA4" points="149.0, 36.0, 151.0, 36.0" port1="output" port2="input" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="BusCreateBi4_1_vtmg13" inst2="Fork_2_vtms4" points="133.399993896, 33.400001526, 145.0, 33.400001526, 145.0, 35.0" port1="port1" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Fork_2_vtms4" inst2="SOA_current_33__vtmg1" points="149.0, 34.0, 168.399993896, 34.0, 168.399993896, 32.400001526" port1="output" port2="input1" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="Fork_2_vtms5" inst2="Output_SOA1" points="116.0, 20.0, 118.0, 20.0" port1="output" port2="input" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_36__vtmg1" inst2="Fork_2_vtms5" points="110.400001526, 19.399999619, 112.0, 19.399999619, 112.0, 19.0" port1="output2" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Fork_2_vtms5" inst2="BusCreateBi4_1_vtmg24" points="116.0, 18.0, 231.399993896, 18.0, 231.399993896, 27.399999619" port1="output" port2="port1" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="Fork_2_vtms6" inst2="Output_SOA2" points="145.0, 24.0, 147.0, 24.0" port1="output" port2="input" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_32__vtmg1" inst2="Fork_2_vtms6" points="137.399993896, 22.399999619, 141.0, 22.399999619, 141.0, 23.0" port1="output2" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Fork_2_vtms6" inst2="BusCreateBi4_1_vtmg24" points="145.0, 22.0, 145.0, 29.5, 231.399993896, 29.5, 231.399993896, 29.399999619" port1="output" port2="port2" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="Fork_2_vtms7" inst2="Output_SOA3" points="167.0, 26.0, 169.0, 26.0" port1="output" port2="input" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_8__vtmg1" inst2="Fork_2_vtms7" points="159.399993896, 27.399999619, 163.0, 27.399999619, 163.0, 27.0" port1="output2" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Fork_2_vtms7" inst2="BusCreateBi4_1_vtmg24" points="167.0, 28.0, 231.399993896, 28.0, 231.399993896, 31.399999619" port1="output" port2="port3" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="Fork_2_vtms8" inst2="Output_SOA4" points="183.0, 35.0, 185.0, 35.0" port1="output" port2="input" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_current_33__vtmg1" inst2="Fork_2_vtms8" points="174.399993896, 32.400001526, 179.0, 32.400001526, 179.0, 34.0" port1="output2" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Fork_2_vtms8" inst2="BusCreateBi4_1_vtmg24" points="183.0, 33.0, 231.399993896, 33.0, 231.399993896, 33.399999619" port1="output" port2="port4" term1="1" term2="0" width="1" />
+        <properties __key="properties" />
+      </TOPOLOGY>
+    </CONTENTS>
+  </ENCRYPTION>
+</MASTER2>

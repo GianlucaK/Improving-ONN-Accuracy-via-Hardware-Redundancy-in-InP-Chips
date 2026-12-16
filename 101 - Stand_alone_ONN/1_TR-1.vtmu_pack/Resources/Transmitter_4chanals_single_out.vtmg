@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MASTER2 author="20180309" buildNum="924" created="2019-08-16T08:56:14.2722654Z" description="" domain="Auto" editor="20210154" encryptver="" keywords="" preserveIcon="true" product="VPI_TMM_OPTICALSYSTEMS.pro,VPI_CM_FIBERAMPLIFIER.pro,VPI_CM_ACTIVEPHOTONICS.pro" prodVer="11.5" ptName="Transmitter_4chanals_single_out_vtmg" resVersion="" singleEntity="Auto" singleEntThreads="1" ver="3">
+  <ICONDEF __key="icon" bounds="-2.0, -3.0, 3.0, 2.0">
+    <body __key="body">
+      <rect_body __key="gprim" fillcolor="#FFFFFFFF" linecolor="#FF000000" lineweight="1" position="-2.0, -2.0" size="4.0, 4.0" />
+    </body>
+    <decoration __key="decoration">
+      <textline __key="gprim" fillcolor="#FF000000" linecolor="#FF000000" lineweight="1" position="-1.45, -0.72" size="3.053333333, 1.44" text="Lasers &amp;&#xD;&#xA;Modulators" textheight="0.6" />
+    </decoration>
+    <physical __key="physical">
+      <line __key="gprim" linecolor="anytype" lineweight="1" points="0.0, -3.0, 0.0, -2.0" />
+      <line __key="gprim" linecolor="optical" lineweight="1" points="3.0, 0.0, 2.0, 0.0" />
+    </physical>
+  </ICONDEF>
+  <INTERFACE __key="interface">
+    <PORTDEF __key="ports" dir="in" label="in" objectId="input1" type="anytype" width="-1">
+      <TERM __key="terms" look="icon" name="in" objectId="0">
+        <GEOMETRY __key="geom" rot="270" x="0.0" y="-3.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="out" label="out" objectId="output1" type="optical">
+      <TERM __key="terms" look="icon" name="out" objectId="0">
+        <GEOMETRY __key="geom" x="3.0" y="0.0" />
+      </TERM>
+    </PORTDEF>
+    <STATEDEF __key="states" category="Laserparameters" label="LaserPower" objectId="LaserPower" type="float">
+      <SETTING __key="default" exprType="standard" state="LaserPower" unit="mW" value="6e-3" />
+      <RANGEDEF __key="range" action="ignore" bounds="closed" maximum="2e-2" minimum="0" />
+      <UNITDEF __key="unit" type="anytype" unit="mW" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Laserparameters" label="Laser_WL_1" objectId="Laser_WL_1" type="float">
+      <SETTING __key="default" exprType="standard" state="Laser_WL_1" unit="Hz" value="193.1e12" />
+      <RANGEDEF __key="range" action="ignore" bounds="closed" maximum="3e14" minimum="15e13" />
+      <UNITDEF __key="unit" type="anytype" unit="Hz" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Laserparameters" label="GridFr" objectId="GridFr" type="float">
+      <SETTING __key="default" exprType="standard" state="GridFr" unit="Hz" value="4e11" />
+      <RANGEDEF __key="range" action="ignore" bounds="closed" maximum="1e12" minimum="25e9" />
+      <UNITDEF __key="unit" type="anytype" unit="Hz" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Laserparameters" label="Bias" objectId="Bias" type="float">
+      <SETTING __key="default" exprType="standard" state="Bias" unit="V" value="3.75" />
+      <RANGEDEF __key="range" action="ignore" bounds="closed" maximum="100" minimum="-1" />
+      <UNITDEF __key="unit" type="anytype" unit="V" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Seeding" label="RandomNumberSeed" objectId="RandomNumberSeed" type="float">
+      <SETTING __key="default" exprType="standard" state="RandomNumberSeed" value="{RandomNumberSeed}" />
+      <UNITDEF __key="unit" type="anytype" unit="" />
+    </STATEDEF>
+  </INTERFACE>
+  <ENCRYPTION __key="encryption" password="">
+    <CONTENTS __key="contents">
+      <TOPOLOGY __key="topology">
+        <GRAPHDEF __key="graphics" />
+        <INSTANCE __key="instances" instanceId="LaserCW_vtms1" master="URN:VPI_LIB::TC Modules\Optical Sources\LaserCW.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="26.0" y="21.0" />
+          <SETTING __key="settings" exprType="standard" state="EmissionFrequency" unit="Hz" value="Laser_WL_1" />
+          <SETTING __key="settings" exprType="standard" state="SampleRate" unit="Hz" value="SampleRateDefault" />
+          <SETTING __key="settings" exprType="standard" state="AveragePower" unit="W" value="LaserPower" />
+          <SETTING __key="settings" exprType="standard" state="Linewidth" unit="Hz" value="10e6" />
+          <SETTING __key="settings" exprType="standard" state="Azimuth" unit="deg" value="0" />
+          <SETTING __key="settings" exprType="standard" state="Ellipticity" unit="deg" value="0" />
+          <SETTING __key="settings" exprType="standard" state="InitialPhase" unit="deg" value="0" />
+          <SETTING __key="settings" exprType="standard" state="OutputDataType" value="Blocks" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed" />
+          <SETTING __key="settings" exprType="standard" state="QuantizedEmissionFreq" value="Yes" />
+          <SETTING __key="settings" exprType="standard" state="SimulationBandDefinition" value="EmissionFrequency" />
+          <SETTING __key="settings" exprType="standard" state="SimulationBandCenterFreq" unit="Hz" value="193.1e12" />
+          <SETTING __key="settings" exprType="standard" state="NoiseBandwidth" unit="Hz" value="0" />
+          <SETTING __key="settings" exprType="standard" state="NoiseDynamic" unit="dB" value="3.0" />
+          <SETTING __key="settings" exprType="standard" state="NoiseResolution" unit="Hz" value="BitRateDefault/4." />
+          <SETTING __key="settings" exprType="standard" state="NoiseThreshold" unit="dB" value="-100" />
+          <SETTING __key="settings" exprType="standard" state="AddLogicalInfo" value="On" />
+          <SETTING __key="settings" exprType="standard" state="ChannelLabel" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="LaserCW_vtms2" master="URN:VPI_LIB::TC Modules\Optical Sources\LaserCW.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="26.0" y="25.0" />
+          <SETTING __key="settings" exprType="standard" state="EmissionFrequency" unit="Hz" value="Laser_WL_1+GridFr" />
+          <SETTING __key="settings" exprType="standard" state="SampleRate" unit="Hz" value="SampleRateDefault" />
+          <SETTING __key="settings" exprType="standard" state="AveragePower" unit="W" value="LaserPower" />
+          <SETTING __key="settings" exprType="standard" state="Linewidth" unit="Hz" value="10e6" />
+          <SETTING __key="settings" exprType="standard" state="Azimuth" unit="deg" value="0" />
+          <SETTING __key="settings" exprType="standard" state="Ellipticity" unit="deg" value="0" />
+          <SETTING __key="settings" exprType="standard" state="InitialPhase" unit="deg" value="0" />
+          <SETTING __key="settings" exprType="standard" state="OutputDataType" value="Blocks" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+1" />
+          <SETTING __key="settings" exprType="standard" state="QuantizedEmissionFreq" value="Yes" />
+          <SETTING __key="settings" exprType="standard" state="SimulationBandDefinition" value="EmissionFrequency" />
+          <SETTING __key="settings" exprType="standard" state="SimulationBandCenterFreq" unit="Hz" value="193.1e12" />
+          <SETTING __key="settings" exprType="standard" state="NoiseBandwidth" unit="Hz" value="0" />
+          <SETTING __key="settings" exprType="standard" state="NoiseDynamic" unit="dB" value="3.0" />
+          <SETTING __key="settings" exprType="standard" state="NoiseResolution" unit="Hz" value="BitRateDefault/4." />
+          <SETTING __key="settings" exprType="standard" state="NoiseThreshold" unit="dB" value="-100" />
+          <SETTING __key="settings" exprType="standard" state="AddLogicalInfo" value="On" />
+          <SETTING __key="settings" exprType="standard" state="ChannelLabel" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="LaserCW_vtms3" master="URN:VPI_LIB::TC Modules\Optical Sources\LaserCW.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="26.0" y="29.0" />
+          <SETTING __key="settings" exprType="standard" state="EmissionFrequency" unit="Hz" value="Laser_WL_1+GridFr*2" />
+          <SETTING __key="settings" exprType="standard" state="SampleRate" unit="Hz" value="SampleRateDefault" />
+          <SETTING __key="settings" exprType="standard" state="AveragePower" unit="W" value="LaserPower" />
+          <SETTING __key="settings" exprType="standard" state="Linewidth" unit="Hz" value="10e6" />
+          <SETTING __key="settings" exprType="standard" state="Azimuth" unit="deg" value="0" />
+          <SETTING __key="settings" exprType="standard" state="Ellipticity" unit="deg" value="0" />
+          <SETTING __key="settings" exprType="standard" state="InitialPhase" unit="deg" value="0" />
+          <SETTING __key="settings" exprType="standard" state="OutputDataType" value="Blocks" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+2" />
+          <SETTING __key="settings" exprType="standard" state="QuantizedEmissionFreq" value="Yes" />
+          <SETTING __key="settings" exprType="standard" state="SimulationBandDefinition" value="EmissionFrequency" />
+          <SETTING __key="settings" exprType="standard" state="SimulationBandCenterFreq" unit="Hz" value="193.1e12" />
+          <SETTING __key="settings" exprType="standard" state="NoiseBandwidth" unit="Hz" value="0" />
+          <SETTING __key="settings" exprType="standard" state="NoiseDynamic" unit="dB" value="3.0" />
+          <SETTING __key="settings" exprType="standard" state="NoiseResolution" unit="Hz" value="BitRateDefault/4." />
+          <SETTING __key="settings" exprType="standard" state="NoiseThreshold" unit="dB" value="-100" />
+          <SETTING __key="settings" exprType="standard" state="AddLogicalInfo" value="On" />
+          <SETTING __key="settings" exprType="standard" state="ChannelLabel" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="LaserCW_vtms4" master="URN:VPI_LIB::TC Modules\Optical Sources\LaserCW.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="26.0" y="33.0" />
+          <SETTING __key="settings" exprType="standard" state="EmissionFrequency" unit="Hz" value="Laser_WL_1+GridFr*3" />
+          <SETTING __key="settings" exprType="standard" state="SampleRate" unit="Hz" value="SampleRateDefault" />
+          <SETTING __key="settings" exprType="standard" state="AveragePower" unit="W" value="LaserPower" />
+          <SETTING __key="settings" exprType="standard" state="Linewidth" unit="Hz" value="10e6" />
+          <SETTING __key="settings" exprType="standard" state="Azimuth" unit="deg" value="0" />
+          <SETTING __key="settings" exprType="standard" state="Ellipticity" unit="deg" value="0" />
+          <SETTING __key="settings" exprType="standard" state="InitialPhase" unit="deg" value="0" />
+          <SETTING __key="settings" exprType="standard" state="OutputDataType" value="Blocks" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed+3" />
+          <SETTING __key="settings" exprType="standard" state="QuantizedEmissionFreq" value="Yes" />
+          <SETTING __key="settings" exprType="standard" state="SimulationBandDefinition" value="EmissionFrequency" />
+          <SETTING __key="settings" exprType="standard" state="SimulationBandCenterFreq" unit="Hz" value="193.1e12" />
+          <SETTING __key="settings" exprType="standard" state="NoiseBandwidth" unit="Hz" value="0" />
+          <SETTING __key="settings" exprType="standard" state="NoiseDynamic" unit="dB" value="3.0" />
+          <SETTING __key="settings" exprType="standard" state="NoiseResolution" unit="Hz" value="BitRateDefault/4." />
+          <SETTING __key="settings" exprType="standard" state="NoiseThreshold" unit="dB" value="-100" />
+          <SETTING __key="settings" exprType="standard" state="AddLogicalInfo" value="On" />
+          <SETTING __key="settings" exprType="standard" state="ChannelLabel" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms5" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="39.0" y="12.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="input_vtmy1" master="URN:VPI_LIB::TC Modules\Wiring Tools\input.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="39.0" y="6.0" />
+          <SETTING __key="settings" exprType="standard" state="port" value="input1" />
+          <SETTING __key="settings" exprType="standard" state="label" value="in" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="output_vtmy1" master="URN:VPI_LIB::TC Modules\Wiring Tools\output.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="76.0" y="27.0" />
+          <SETTING __key="settings" exprType="standard" state="port" value="output1" />
+          <SETTING __key="settings" exprType="standard" state="label" value="out" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="WDM_MUX_4_1_vtmg1" master="URN:VPI_LIB::TC Modules\WDM Multiplexers\WDM_MUX_4_1.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="56.0" y="27.0" />
+          <SETTING __key="settings" exprType="standard" state="InsertionLoss" unit="dB" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="FilterType" value="BandPass" />
+          <SETTING __key="settings" exprType="standard" state="TransferFunction" value="Gaussian" />
+          <SETTING __key="settings" exprType="standard" state="Bandwidth" unit="Hz" value="4*BitRateDefault" />
+          <SETTING __key="settings" exprType="standard" state="FilterOrder" value="3" />
+          <SETTING __key="settings" exprType="standard" state="CenterFrequency_Filter1" unit="Hz" value="Laser_WL_1" />
+          <SETTING __key="settings" exprType="standard" state="CenterFrequency_Filter2" unit="Hz" value="Laser_WL_1+GridFr" />
+          <SETTING __key="settings" exprType="standard" state="CenterFrequency_Filter3" unit="Hz" value="Laser_WL_1+GridFr*2" />
+          <SETTING __key="settings" exprType="standard" state="CenterFrequency_Filter4" unit="Hz" value="Laser_WL_1+GridFr*3" />
+          <SETTING __key="settings" exprType="standard" state="PassBandRipple" unit="dB" value="0.5" />
+          <SETTING __key="settings" exprType="standard" state="FilterOrderDefinition" value="FilterOrder" />
+          <SETTING __key="settings" exprType="standard" state="GaussianOrder" value="1" />
+          <SETTING __key="settings" exprType="standard" state="StopBandwidth" unit="Hz" value="8*BitRateDefault" />
+          <SETTING __key="settings" exprType="standard" state="StopbandAttenuation" unit="dB" value="40" />
+          <SETTING __key="settings" exprType="standard" state="DataFilename" value="filter.dat" />
+          <SETTING __key="settings" exprType="standard" state="DataFormat" value="Frequency Magnitude Phase" />
+          <SETTING __key="settings" exprType="standard" state="LogScale" value="On" />
+          <SETTING __key="settings" exprType="standard" state="PowerScaling" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="FrequencyScaling" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="ScalingReferenceFrequency" unit="Hz" value="193.1e12" />
+          <SETTING __key="settings" exprType="standard" state="TruncateFrequencyMin" unit="Hz" value="50e12" />
+          <SETTING __key="settings" exprType="standard" state="TruncateFrequencyMax" unit="Hz" value="350e12" />
+          <SETTING __key="settings" exprType="standard" state="ReferenceFrequency" unit="Hz" value="193.1e12" />
+          <SETTING __key="settings" exprType="standard" state="DelayAtReferenceFrequency" unit="s" value="0" />
+          <SETTING __key="settings" exprType="standard" state="MinimumLoss" unit="dB" value="0" />
+          <SETTING __key="settings" exprType="standard" state="MinimumPhase" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="FrequencyAxisScaling" value="Linear" />
+          <SETTING __key="settings" exprType="standard" state="NoiseDynamic" unit="dB" value="3.0" />
+          <SETTING __key="settings" exprType="standard" state="NoiseResolution" unit="Hz" value="BitRateDefault/4.0" />
+          <SETTING __key="settings" exprType="standard" state="NoiseThreshold" unit="dB" value="-100" />
+          <SETTING __key="settings" exprType="standard" state="ActiveFilterBandwidth" unit="Hz" value="1.0e12" />
+          <SETTING __key="settings" exprType="standard" state="LimitToActiveFilterBandwidth" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="ConserveMemory" value="On" />
+          <SETTING __key="settings" exprType="standard" state="Active_Filter1" value="On" />
+          <SETTING __key="settings" exprType="standard" state="Active_Filter2" value="On" />
+          <SETTING __key="settings" exprType="standard" state="Active_Filter3" value="On" />
+          <SETTING __key="settings" exprType="standard" state="Active_Filter4" value="On" />
+          <SETTING __key="settings" exprType="standard" state="DigitalFilterOrderDefinition" value="Automatic" />
+          <SETTING __key="settings" exprType="standard" state="DigitalFilterOrder" value="64" />
+          <SETTING __key="settings" exprType="standard" state="DigitalFilterAccuracyGoal" value="1.e-4" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="single_modulator_vtmg1" master="URN:CHILD::single_modulator.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="41.0" y="18.0" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 1000" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="single_modulator_vtmg2" master="URN:CHILD::single_modulator.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="41.0" y="24.0" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 2000" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="single_modulator_vtmg3" master="URN:CHILD::single_modulator.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="41.0" y="31.0" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 3000" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="single_modulator_vtmg4" master="URN:CHILD::single_modulator.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="41.0" y="39.0" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="RandomNumberSeed + 4000" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Attenuator_vtms1" master="URN:VPI_LIB::TC Modules\Passive Components\Attenuator.vtms:" resVersion="" showInstanceId="True">
+          <GEOMETRY __key="geom" x="66.0" y="27.0" />
+          <SETTING __key="settings" exprType="standard" state="Attenuation" unit="dB" value="6.5#spilter and coupling loss" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <LINK __key="links" inst1="input_vtmy1" inst2="BusSplit1_4_vtms5" points="39.0, 6.0, 39.0, 12.0" port1="input" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms5" inst2="single_modulator_vtmg1" points="41.0, 13.0, 41.0, 15.0" port1="output" port2="input2" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="LaserCW_vtms1" inst2="single_modulator_vtmg1" points="29.0, 21.0, 29.0, 18.0, 38.0, 18.0" port1="output" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="single_modulator_vtmg1" inst2="WDM_MUX_4_1_vtmg1" points="44.0, 18.0, 48.0, 18.0, 48.0, 25.0, 53.0, 25.0" port1="output1" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms5" inst2="single_modulator_vtmg2" points="40.0, 13.0, 40.0, 21.0, 41.0, 21.0" port1="output" port2="input2" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="LaserCW_vtms2" inst2="single_modulator_vtmg2" points="29.0, 25.0, 29.0, 24.0, 38.0, 24.0" port1="output" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="single_modulator_vtmg2" inst2="WDM_MUX_4_1_vtmg1" points="44.0, 24.0, 44.0, 26.0, 53.0, 26.0" port1="output1" port2="input2" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms5" inst2="single_modulator_vtmg3" points="39.0, 13.0, 39.0, 28.0, 41.0, 28.0" port1="output" port2="input2" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="LaserCW_vtms3" inst2="single_modulator_vtmg3" points="29.0, 29.0, 29.0, 31.0, 38.0, 31.0" port1="output" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="single_modulator_vtmg3" inst2="WDM_MUX_4_1_vtmg1" points="44.0, 31.0, 44.0, 28.0, 53.0, 28.0" port1="output1" port2="input3" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms5" inst2="single_modulator_vtmg4" points="38.0, 13.0, 38.0, 36.0, 41.0, 36.0" port1="output" port2="input2" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="LaserCW_vtms4" inst2="single_modulator_vtmg4" points="29.0, 33.0, 29.0, 39.0, 38.0, 39.0" port1="output" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="single_modulator_vtmg4" inst2="WDM_MUX_4_1_vtmg1" points="44.0, 39.0, 46.0, 39.0, 46.0, 29.0, 53.0, 29.0" port1="output1" port2="input4" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="WDM_MUX_4_1_vtmg1" inst2="Attenuator_vtms1" points="59.0, 27.0, 63.0, 27.0" port1="output" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Attenuator_vtms1" inst2="output_vtmy1" points="69.0, 27.0, 76.0, 27.0" port1="output" port2="output" term1="0" term2="0" width="1" />
+        <properties __key="properties" />
+        <TEXTBOX __key="texts" font="sansserif, microsoft sans serif, tahoma" fontsize="0.8" height="0.9066667" horizjust="left" instanceId="caption_Attenuator_vtms1" preservesize="False" text="Attenuator_vtms1" textcol="black" vertjust="center" width="6.063334">
+          <GEOMETRY __key="geom" x="65.8009" y="29.89179" />
+        </TEXTBOX>
+      </TOPOLOGY>
+    </CONTENTS>
+  </ENCRYPTION>
+</MASTER2>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SIMCONTROL description="" label="Untitled-2" mode="sweep" parallelsweeps="false" runs="1" sliderslip="false" sweepmode="active" version="6.0">
+  <CTRLASSIGNMENT __key="assignment" control="Control1" instance="RandomNumberSeed" />
+  <SLIDERCTRL __key="slider" active="True" datatype="int" depth="0" label="Control1" type="random">
+    <RANDOMPARAMS __key="random" distribution="uniform" iterations="32" lowerlimit="0" mean="0" seed="0" spread="0" spreaddef="stddev" upperlimit="1000" />
+  </SLIDERCTRL>
+</SIMCONTROL>

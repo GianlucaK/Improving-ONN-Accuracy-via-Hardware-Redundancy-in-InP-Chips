@@ -1,0 +1,275 @@
+<?xml version="1.0"?>
+<SAVEDSTATES master="AWG_M_N.vtms" ver="2.0">
+  <STATEVALUE __key="value" label="ModelType" category="Physical" value="Datasheet" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Selects the model type employed for simulation of the AWG device. For the 'Datasheet' type, the AWG device is characterized by the datasheet parameters. For the 'Measured' type, the S-matrix of the modeled  AWG device is loaded from file.">
+    <ENUMVALUE __key="enum" value="Datasheet" />
+    <ENUMVALUE __key="enum" value="Measured" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="NumberOfLeftPorts" category="Physical" value="1" type="int" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Number of ports at the left side of the AWG.">
+    <RANGEDEF __key="range" min="1" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ReverseLeftPorts" category="Physical" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($NumberOfLeftPorts &gt; 1) )" desc="Selects whether the default (Off) or reversed (On) order of the left ports should be used.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="NumberOfRightPorts" category="Physical" value="NumberOfLambda" type="int" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Number of ports at the right side of the AWG.">
+    <RANGEDEF __key="range" min="1" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ReverseRightPorts" category="Physical" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($NumberOfRightPorts &gt; 1) )" desc="Selects whether the default (Off) or reversed (On) order of the right ports should be used.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="SmatrixInputFile" category="Physical" value="" type="inputfile" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType == &quot;Measured&quot;) )" desc="Name of the file containing the measured S-matrix data." />
+  <STATEVALUE __key="value" label="InterpolationOrder" category="Physical" value="Linear" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType == &quot;Measured&quot;) )" desc="Selects whether the S-matrix data should be interpolated linearly between the loaded frequency points, or using a cubic spline. Note: although cubic spline interpolation significantly improves the accuracy of the transfer function interpolation, it becomes fragile for coarse data.">
+    <ENUMVALUE __key="enum" value="Linear" />
+    <ENUMVALUE __key="enum" value="Cubic" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="DelayTime" category="Physical" value="0.0" type="floatarray" unit="s" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) )" desc="The total time delay experienced by all the channels due to propagation along  the AWG device.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ChannelFrequency" category="Physical" value="Laser_frequency" type="floatarray" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) )" desc="Reference channel frequency of the AWG defined as the central  frequency of the channel that passes from the first left port to  the first right port. Normally, it should coincide with the ITU grid.  It is recommended to account for any systematic and/or random  deviations of the channel frequency from the ITU grid by setting  AddFrequencyVariations to &quot;On&quot; and specifying nonzero values for  the parameters ChannelFrequencyOffset and/or ChannelFrequencyVariation,  correspondingly.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ChannelSpacingLeft" category="Physical" value="GridFr" type="floatarray" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) )" desc="Frequency spacing between adjacent channels at the left ports.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ChannelSpacingRight" category="Physical" value="GridFr" type="floatarray" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) )" desc="Frequency spacing between adjacent channels at the right ports.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="Colorless" category="Physical" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($PassbandType != &quot;Physical&quot;) )" desc="Selects whether the AWG is colorless / cyclic (On) or not (Off), except for the case of the Physical model type for which the AWG is always colorless.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="FreeSpectralRange" category="Physical" value="2.5e12" type="floatarray" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; (($Colorless == &quot;On&quot;) || ($PassbandType == &quot;Physical&quot;)) )" desc="Free spectral range of the AWG that determines spectral periodicity of its transfer function for each given pair of the input and output ports. This parameter should be specified if the AWG is colorless, that is, either the parameter Colorless is set to &quot;On&quot; or the parameter PassbandType is set to &quot;Physical&quot;.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="AddFrequencyVariations" category="Physical" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) )" desc="Selects whether systematic offset and/or random variations should be added to the channel central frequencies determined by the above parameters. This permits to account, in particular, for manufacturing imperfections, temperature dependences, and so forth.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ChannelFrequencyOffset" category="Physical" value="0.0" type="floatarray" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AddFrequencyVariations == &quot;On&quot;) )" desc="Systematic offset of the channel central frequencies from the values determined by the above parameters. Identical frequency offset is applied to all channels.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ChannelFrequencyVariation" category="Physical" value="0.0" type="floatarray" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AddFrequencyVariations == &quot;On&quot;) )" desc="Standard deviation of random variations of the channel central frequencies from the values determined by the above parameters, including the ChannelFrequencyOffset. A unique frequency variation is applied to each individual channel. The distribution law of these variations is determined by the parameter ChannelFrequencyVariationType while the employed random number sequence is controlled by the parameter ChannelRandomNumberSeed.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ChannelFrequencyVariationType" category="Physical" value="RandomNormal" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AddFrequencyVariations == &quot;On&quot;) )" desc="Selects the distribution law (either normal or uniform) of the random variations of the channel central frequencies whose standard deviation is determined by the parameter ChannelFrequencyVariation.">
+    <ENUMVALUE __key="enum" value="RandomNormal" />
+    <ENUMVALUE __key="enum" value="RandomUniform" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ChannelRandomNumberSeed" category="Physical" value="0" type="intarray" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AddFrequencyVariations == &quot;On&quot;) )" desc="Random seed lookup index used for generation of random variations of the channel central frequencies whose standard deviation is determined by the parameter ChannelFrequencyVariation. Zero value corresponds to an automatic unique seed.">
+    <RANGEDEF __key="range" min="0" max="10000" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="PassbandType" category="Physical" value="Gaussian" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) )" desc="Selects how the AWG transfer function is calculated. By default,  an ideal AWG with a rectangle-shaped transfer function whose bandwidth  is equal to the channel spacing is assumed. More realistically,  it can be calculated from datasheet parameters by either fast  approximate fitting with mathematical functions (Gaussian, FlatMultiGauss  or FlatHyperGauss) or by inverse design of the physical model in the  Gaussian-mode approximation (Physical). Finally, it can be read from  file for a single channel (Measured), with the subsequent adjusting of the complete transfer function on the basis of the datasheet parameters.">
+    <ENUMVALUE __key="enum" value="Ideal" />
+    <ENUMVALUE __key="enum" value="Physical" />
+    <ENUMVALUE __key="enum" value="Gaussian" />
+    <ENUMVALUE __key="enum" value="FlatMultiGauss" />
+    <ENUMVALUE __key="enum" value="FlatHyperGauss" />
+    <ENUMVALUE __key="enum" value="Measured" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="MultipleGaussianShapes" category="Physical" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($PassbandType == &quot;Gaussian&quot;) )" desc="Selects whether the Gaussian passband type should employ a more realistic multi-Gaussian mode profile in AWG waveguides (On) or a simplified single-Gaussian mode profile approximation (Off).">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="AutomaticNumberOfGaussians" category="Physical" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($PassbandType == &quot;FlatMultiGauss&quot;) )" desc="Selects whether the FlatMultiGauss passband type should employ a user-defined number of Gaussians (Off) or determine it automatically from the maximally allowed passband ripple over the specified passband clear window (On).">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="NumberOfGaussians" category="Physical" value="2" type="int" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($PassbandType == &quot;FlatMultiGauss&quot;) &amp;&amp; ($AutomaticNumberOfGaussians == &quot;Off&quot;) )" desc="Number of Gaussians that should be used for the FlatMultiGauss passband type.">
+    <RANGEDEF __key="range" min="2" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="MaxPassbandRipple" category="Physical" value="1.0" type="floatarray" unit="dB" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($PassbandType == &quot;FlatMultiGauss&quot;) &amp;&amp; ($AutomaticNumberOfGaussians == &quot;On&quot;) )" desc="Maximally allowed passband ripple over the PassbandClearWindow for the FlatMultiGauss passband type.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="PassbandClearWindow" category="Physical" value="25.0e9" type="floatarray" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($PassbandType == &quot;FlatMultiGauss&quot;) &amp;&amp; ($AutomaticNumberOfGaussians == &quot;On&quot;) )" desc="Clear window of the channel passband over which the passband ripple for the FlatMultiGauss passband type should be measured.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="AutomaticGaussianOrder" category="Physical" value="On" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($PassbandType == &quot;FlatHyperGauss&quot;) )" desc="Selects whether the FlatHyperGauss passband type should use a user-defined Gaussian order (Off) or determine it automatically from the ratio of Bandwidth_3dB and Bandwidth_1dB (On).">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="GaussianOrder" category="Physical" value="2.0" type="floatarray" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($PassbandType == &quot;FlatHyperGauss&quot;) &amp;&amp; ($AutomaticGaussianOrder == &quot;Off&quot;) )" desc="Order of the Gaussian that should be used in case of the FlatHyperGauss passband type. Unity corresponds to the normal Gaussian. Usually the AWGs on the market can be characterized by the Gaussian order between 0.8 and 1.0 for &quot;Gaussian&quot; passband shape, around 1.1 for the &quot;Semi-flat&quot; passband shape, and between 1.35 and 2.1 for the &quot;Flat-top&quot; passband shape.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="NumberOfArrayedWaveguides" category="Physical" value="200" type="int" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($PassbandType == &quot;Physical&quot;) )" desc="Number of arrayed waveguides employed in the Physical model type.">
+    <RANGEDEF __key="range" min="1" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="BandwidthDefinition" category="Physical" value="Bandwidth_3dB" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ((($PassbandType == &quot;Gaussian&quot;) &amp;&amp; ($MultipleGaussianShapes == &quot;Off&quot;)) || (($PassbandType == &quot;FlatHyperGauss&quot;) &amp;&amp; ($AutomaticGaussianOrder == &quot;Off&quot;)) || ($PassbandType == &quot;Physical&quot;)) )" desc="Selects which of two possible bandwidth definitions (either 1-dB or 3-dB bandwidth) should be used to specify the passband bandwidth when only one of the bandwidths is assumed to be independent.">
+    <ENUMVALUE __key="enum" value="Bandwidth_1dB" />
+    <ENUMVALUE __key="enum" value="Bandwidth_3dB" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="Bandwidth_1dB" category="Physical" value="25.0e9" type="floatarray" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ((($PassbandType == &quot;Gaussian&quot;) &amp;&amp; (($MultipleGaussianShapes == &quot;On&quot;) || (($MultipleGaussianShapes == &quot;Off&quot;) &amp;&amp; ($BandwidthDefinition == &quot;Bandwidth_1dB&quot;)))) || (($PassbandType == &quot;FlatHyperGauss&quot;) &amp;&amp; (($AutomaticGaussianOrder == &quot;On&quot;) || (($AutomaticGaussianOrder == &quot;Off&quot;) &amp;&amp; ($BandwidthDefinition == &quot;Bandwidth_1dB&quot;)))) || (($PassbandType == &quot;FlatMultiGauss&quot;)) || (($PassbandType == &quot;Physical&quot;) &amp;&amp; ($BandwidthDefinition == &quot;Bandwidth_1dB&quot;))) )" desc="Bandwidth of the channel passband at 1 dB below the maximum peak.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="Bandwidth_3dB" category="Physical" value="!&quot; expr {GridFr}*0.45" type="floatarray" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ((($PassbandType == &quot;Gaussian&quot;) &amp;&amp; (($MultipleGaussianShapes == &quot;On&quot;) || (($MultipleGaussianShapes == &quot;Off&quot;) &amp;&amp; ($BandwidthDefinition == &quot;Bandwidth_3dB&quot;)))) || (($PassbandType == &quot;FlatHyperGauss&quot;) &amp;&amp; (($AutomaticGaussianOrder == &quot;On&quot;) || (($AutomaticGaussianOrder == &quot;Off&quot;) &amp;&amp; ($BandwidthDefinition == &quot;Bandwidth_3dB&quot;)))) || (($PassbandType == &quot;FlatMultiGauss&quot;)) || (($PassbandType == &quot;Physical&quot;) &amp;&amp; ($BandwidthDefinition == &quot;Bandwidth_3dB&quot;))) )" desc="Bandwidth of the channel passband at 3 dB below the maximum peak.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="RandomPhaseNoise" category="Physical" value="5.0" type="floatarray" unit="deg" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($PassbandType == &quot;Physical&quot;) )" desc="Standard deviation of random phase noise in the arrayed waveguides for the Physical model type.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="PhaseNoiseRandomNumberSeed" category="Physical" value="0" type="intarray" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($PassbandType == &quot;Physical&quot;) )" desc="Random seed lookup index used for generation of random phase noise in the arrayed waveguides for the Physical model type. Zero value corresponds to an automatic unique seed.">
+    <RANGEDEF __key="range" min="0" max="10000" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="InputDataFile" category="Physical" value="" type="inputfile" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($PassbandType == &quot;Measured&quot;) )" desc="Name of the file containing the measured transfer function for a single channel." />
+  <STATEVALUE __key="value" label="AddPassbandRipple" category="Physical" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) )" desc="Selects whether a periodically oscillating passband ripple should be added to the passband regions on the top of the above calculated / loaded transfer function.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="RippleAmplitude" category="Physical" value="1.0" type="floatarray" unit="dB" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AddPassbandRipple == &quot;On&quot;) )" desc="Amplitude of the added passband ripple oscillations.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="RippleOffset" category="Physical" value="0.0" type="floatarray" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AddPassbandRipple == &quot;On&quot;) )" desc="Offset of the frequency location of one of the deeps caused by adding a periodic passband ripple from the central channel frequency with all channel frequency variations taken into account.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="RipplePeriod" category="Physical" value="5.0e9" type="floatarray" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AddPassbandRipple == &quot;On&quot;) )" desc="Frequency period of the added passband ripple oscillations.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="RippleFrequencyRange" category="Physical" value="(-12.5e9, 12.5e9)" type="complexarray" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AddPassbandRipple == &quot;On&quot;) )" desc="Two float numbers separated by a space that determine the frequency range (relative to the central channel frequency with all channel frequency variations taken into account) where the passband ripple oscillations should be added.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="AdjustChromaticDispersion" category="Physical" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) )" desc="Selects whether a periodically oscillating chromatic dispersion should be added to the passband regions.  This dispersion replaces the dispersion of the above calculated / loaded transfer function. The average group delay  will vanish in this case; however, if required, it can be added by other modules.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="DispersionMinimum" category="Physical" value="-1.0e-2" type="floatarray" unit="s/m" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AdjustChromaticDispersion == &quot;On&quot;) )" desc="Minimal possible value of the adjusted chromatic dispersion oscillations.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="DispersionMaximum" category="Physical" value="1.0e-2" type="floatarray" unit="s/m" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AdjustChromaticDispersion == &quot;On&quot;) )" desc="Maximal possible value of the adjusted chromatic dispersion oscillations.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="DispersionOffset" category="Physical" value="0.0" type="floatarray" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AdjustChromaticDispersion == &quot;On&quot;) )" desc="Offset of the frequency location of one of the maxima of the adjusted periodic chromatic dispersion from the central channel frequency with all channel frequency variations taken into account.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="DispersionPeriod" category="Physical" value="5.0e9" type="floatarray" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AdjustChromaticDispersion == &quot;On&quot;) )" desc="Frequency period of the adjusted chromatic dispersion oscillations.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="DispersionFrequencyRange" category="Physical" value="(-12.5e9, 12.5e9)" type="complexarray" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AdjustChromaticDispersion == &quot;On&quot;) )" desc="Two float numbers separated by a space that determine the frequency range (relative to the central channel frequency with all channel frequency variations taken into account) where the chromatic dispersion should be adjusted.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="AdjustCrosstalks" category="Physical" value="On" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) )" desc="Selects whether the transfer function tails outside the passband region should be adjusted according to the user-defined levels of adjacent and nonadjacent (or total) crosstalks.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="CrosstalkClearWindow" category="Physical" value="!&quot; expr {GridFr}*0.45&quot;" type="floatarray" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AdjustCrosstalks == &quot;On&quot;) )" desc="Clear window of the channel passband over which the adjacent and nonadjacent crosstalks are measured. Zero value corresponds to measuring these parameters at the central channel frequencies.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="AdjacentCrosstalk" category="Physical" value="Xtalk" type="floatarray" unit="dB" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AdjustCrosstalks == &quot;On&quot;) )" desc="Adjacent channel crosstalk defined as the difference between the minimum transmission within the CrosstalkClearWindow at the channel passband and the maximum transmission within the CrosstalkClearWindow at both adjacent channel passbands. All transmissions are expressed in dB.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="CrosstalkDefinition" category="Physical" value="NonAdjacentCrosstalk" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AdjustCrosstalks == &quot;On&quot;) )" desc="Selects whether the level of nonadjacent crosstalk should be specified directly or via the total crosstalk.">
+    <ENUMVALUE __key="enum" value="NonAdjacentCrosstalk" />
+    <ENUMVALUE __key="enum" value="TotalCrosstalk" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="NonAdjacentCrosstalk" category="Physical" value="!&quot; expr {Xtalk}+5" type="floatarray" unit="dB" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AdjustCrosstalks == &quot;On&quot;) &amp;&amp; ($CrosstalkDefinition == &quot;NonAdjacentCrosstalk&quot;) )" desc="Nonadjacent channel crosstalk defined as the difference between the minimum transmission within the CrosstalkClearWindow at the channel passband and the worst-case maximum transmission in all nonadjacent channel passbands. All transmissions are expressed in dB.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="TotalCrosstalk" category="Physical" value="30" type="floatarray" unit="dB" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AdjustCrosstalks == &quot;On&quot;) &amp;&amp; ($CrosstalkDefinition == &quot;TotalCrosstalk&quot;) )" desc="Total (maximum integrated) crosstalk defined as the cumulative sum of all adjacent channel and nonadjacent channel crosstalk values.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="AdjustInsertionLosses" category="Physical" value="On" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) )" desc="Selects whether the insertion losses for different channels of the calculated / loaded transfer function should be adjusted according to the user-defined levels of the InsertionLoss and InsertionLossUniformity.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="InsertionClearWindow" category="Physical" value="25.0e9" type="floatarray" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AdjustInsertionLosses == &quot;On&quot;) )" desc="Clear window of the channel passband over which the insertion losses are measured. Zero value corresponds to measuring these parameters at the central channel frequencies.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="InsertionLoss" category="Physical" value="5.0" type="floatarray" unit="dB" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AdjustInsertionLosses == &quot;On&quot;) )" desc="Insertion loss defined as the maximum loss (minimum transmission) within the InsertionClearWindow of all channel passbands.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="InsertionLossUniformity" category="Physical" value="1.0" type="floatarray" unit="dB" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AdjustInsertionLosses == &quot;On&quot;) )" desc="Insertion loss uniformity defined as the maximum difference between the insertion losses across all channels, assuming standard Gaussian insertion loss nonuniformity with the minimal insertion loss at the central channel. Additional systematic and/or random variations of the insertion losses can be taken into account by setting the parameter AddInsertionLossVariations to &quot;On&quot;.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="AddInsertionLossVariations" category="Physical" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) )" desc="Selects whether systematic offset and/or random variations of the insertion losses should be added to the transfer functions determined by all the above parameters. This permits to account, in particular, for manufacturing imperfections, aging, and so forth.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="InsertionLossOffset" category="Physical" value="0.0" type="floatarray" unit="dB" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AddInsertionLossVariations == &quot;On&quot;) )" desc="Systematic offset of the insertion losses from the values determined by the above parameters. Identical insertion loss offset is applied to all channels.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="InsertionLossVariation" category="Physical" value="0.0" type="floatarray" unit="dB" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AddInsertionLossVariations == &quot;On&quot;) )" desc="Standard deviation of random variations of the insertion losses from the values determined by the above parameters, including the InsertionLossOffset. A unique insertion loss variation is applied to each individual channel. The distribution law of these variations is determined by the parameter InsertionLossVariationType, while the employed random number sequence is controlled by the parameter InsertionRandomNumberSeed.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="InsertionLossVariationType" category="Physical" value="RandomNormal" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AddInsertionLossVariations == &quot;On&quot;) )" desc="Selects the distribution law (either normal or uniform) of the random variations of the insertion losses whose standard deviation is determined by the parameter InsertionLossVariation.">
+    <ENUMVALUE __key="enum" value="RandomNormal" />
+    <ENUMVALUE __key="enum" value="RandomUniform" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="InsertionRandomNumberSeed" category="Physical" value="0" type="intarray" unit="" exprType="Standard" isFunc="false" contextExpr="( ($ModelType != &quot;Measured&quot;) &amp;&amp; ($AddInsertionLossVariations == &quot;On&quot;) )" desc="Random seed lookup index used for generation of random variations of the insertion losses whose standard deviation is determined by the parameter InsertionLossVariation. Zero value corresponds to an automatic unique seed.">
+    <RANGEDEF __key="range" min="0" max="10000" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="DigitalFilterDesigner" category="Digital Filter" value="Automatic" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( $ModelType != &quot;Ideal&quot; )" desc="Selects whether the FIR digital filter employed for aperiodic simulations should be designed automatically or manually.">
+    <ENUMVALUE __key="enum" value="Automatic" />
+    <ENUMVALUE __key="enum" value="WindowedFIR" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="DigitalFilterOrder" category="Digital Filter" value="256" type="int" unit="" exprType="Standard" isFunc="false" contextExpr="( ($DigitalFilterDesigner==&quot;WindowedFIR&quot;) )" desc="The order of FIR digital filter employed for aperiodic simulations.">
+    <RANGEDEF __key="range" min="1" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ImpulseResponseLength" category="Digital Filter" value="8*DigitalFilterOrder" type="int" unit="" exprType="Standard" isFunc="false" contextExpr="( ($DigitalFilterDesigner==&quot;WindowedFIR&quot;) )" desc="Length (in samples) of the initial impulse response used for FIR  digital filter design. It should be equal to or exceed the used DigitalFilterOrder.  In the latter case, the impulse response will be shifted  according to the selected ImpulseResponseAutoShift and  ImpulseResponseShift and then truncated.">
+    <RANGEDEF __key="range" min="1" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ImpulseResponseAutoShift" category="Digital Filter" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($DigitalFilterDesigner==&quot;WindowedFIR&quot;) )" desc="Specifies whether the impulse response of the FIR digital filter should be automatically shifted to achieve the most accurate filter design. If 'On', the group delay of the filter is adjusted automatically to achieve the best possible accuracy at the given digital filter order and window function. If 'Off', the group delay should be adjusted manually by specifying the parameter ImpulseResponseShift.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ImpulseResponseShift" category="Digital Filter" value="0" type="int" unit="" exprType="Standard" isFunc="false" contextExpr="( (($DigitalFilterDesigner==&quot;WindowedFIR&quot;)) &amp;&amp; ($ImpulseResponseAutoShift == &quot;Off&quot;) )" desc="Defines the cyclic shift (in samples) that should be applied to the  impulse response of the designed FIR digital filter. The shift  affects group and phase delays accumulated by propagating signals and  thus should be used with care. It is normally applied to improve  digital filter accuracy while keeping the digital filter order and/or  the signal sample rate in systems with no feedbacks, where the absolute  values of accumulated group and phase delays may be safely disregarded.">
+    <RANGEDEF __key="range" min="-inf" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="WindowFunction" category="Digital Filter" value="Tukey" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( ($DigitalFilterDesigner==&quot;WindowedFIR&quot;) )" desc="Selects the window function that should be applied to the impulse response during the FIR filter design. If set to 'Automatic', the window function will be chosen automatically to obtain the best possible accuracy at the frequencies specified by the parameter OptimizationFrequencies. In this case, the optimization strategy is controlled by the GaussianParameter, KaiserParameter, TukeyParameter, OptimizationMagnitudeWeights, and OptimizationDelayWeights. A partial  automatization mode is also supported for Gaussian, Kaiser, and Tukey  window functions.">
+    <ENUMVALUE __key="enum" value="Automatic" />
+    <ENUMVALUE __key="enum" value="BartlettHann" />
+    <ENUMVALUE __key="enum" value="Blackman" />
+    <ENUMVALUE __key="enum" value="BlackmanHarris" />
+    <ENUMVALUE __key="enum" value="Bohman" />
+    <ENUMVALUE __key="enum" value="Flattop" />
+    <ENUMVALUE __key="enum" value="Gaussian" />
+    <ENUMVALUE __key="enum" value="Hamming" />
+    <ENUMVALUE __key="enum" value="Hann" />
+    <ENUMVALUE __key="enum" value="Kaiser" />
+    <ENUMVALUE __key="enum" value="Nuttall" />
+    <ENUMVALUE __key="enum" value="Parzen" />
+    <ENUMVALUE __key="enum" value="Rectangular" />
+    <ENUMVALUE __key="enum" value="Triangular" />
+    <ENUMVALUE __key="enum" value="Tukey" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="GaussianParameter" category="Digital Filter" value="0.0 : 0.2 : 4.0" type="string" unit="" exprType="Standard" isFunc="false" contextExpr="( (($DigitalFilterDesigner==&quot;WindowedFIR&quot;)) &amp;&amp; (($WindowFunction == &quot;Gaussian&quot;) || ($WindowFunction == &quot;Automatic&quot;)) )" desc="Defines the free parameter in the 'Gaussian' window function. A zero value creates a rectangular window. If this parameter is specified with a range such as '0.0 : 0.05 : 1.0' (a range of values from 0.0 to 1.0 with a step size of 0.05), all the specified values will be scanned, and the value that provides the most accurate results at the given OptimizationFrequencies will be chosen." />
+  <STATEVALUE __key="value" label="KaiserParameter" category="Digital Filter" value="0.0 : 0.05 : 1.0" type="string" unit="" exprType="Standard" isFunc="false" contextExpr="( (($DigitalFilterDesigner==&quot;WindowedFIR&quot;)) &amp;&amp; (($WindowFunction == &quot;Kaiser&quot;) || ($WindowFunction == &quot;Automatic&quot;)) )" desc="Defines the free parameter in the 'Kaiser' window function. If this  parameter is specified with a range such as '0.0 : 0.05 : 1.0' (a range  of values from 0.0 to 1.0 with a step size of 0.05), all the specified  values will be scanned, and the value that provides the most accurate  results at the given OptimizationFrequencies will be chosen." />
+  <STATEVALUE __key="value" label="TukeyParameter" category="Digital Filter" value="0.0, 0.005, 0.01, 0.02, 0.05, 0.10" type="string" unit="" exprType="Standard" isFunc="false" contextExpr="( (($DigitalFilterDesigner==&quot;WindowedFIR&quot;)) &amp;&amp; (($WindowFunction == &quot;Tukey&quot;) || ($WindowFunction == &quot;Automatic&quot;)) )" desc="Defines the ratio of taper to constant sections in the 'Tukey' window  function. A zero value creates a rectangular window; a one value  creates a Hann window. If this parameter is specified with a range such  as '0.0 : 0.05 : 1.0' (a range of values from 0.0 to 1.0 with a step  size of 0.05), all the specified values will be scanned, and the value  that provides the most accurate results at the given OptimizationFrequencies will be chosen." />
+  <STATEVALUE __key="value" label="OptimizationFrequencies" category="Digital Filter" value="" type="string" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( (($DigitalFilterDesigner==&quot;WindowedFIR&quot;)) &amp;&amp; (($WindowFunction == &quot;Gaussian&quot;) || ($WindowFunction == &quot;Tukey&quot;) || ($WindowFunction == &quot;Kaiser&quot;) || ($WindowFunction == &quot;Automatic&quot;)) )" desc="Frequencies for which the accuracy of the designed digital filter should be estimated while choosing the most appropriate window function and/or window parameter value. This parameter may be specified with a range such as '193e12 : 1e9 : 194e12' (a range of frequencies from 193 to 194 THz with a step size of 1 GHz). If additional ranges or individual frequencies are added, they should be separated by commas. If empty, the accuracy of the designed filter will be estimated for several automatically chosen frequencies around the signal carrier frequency." />
+  <STATEVALUE __key="value" label="OptimizationMagnitudeWeights" category="Digital Filter" value="1.0" type="floatarray" unit="1/dB" exprType="Standard" isFunc="false" contextExpr="( (($DigitalFilterDesigner==&quot;WindowedFIR&quot;)) &amp;&amp; (($WindowFunction == &quot;Gaussian&quot;) || ($WindowFunction == &quot;Tukey&quot;) || ($WindowFunction == &quot;Kaiser&quot;) || ($WindowFunction == &quot;Automatic&quot;)) )" desc="Determines the weights applied to errors in transfer function magnitudes of the designed FIR filters while choosing the most appropriate window function and/or window parameter value. If specified by a single value, weights are assumed to be identical for all frequencies from the OptimizationFrequencies list. Otherwise, the number of weights should be equal to the number of frequencies in the OptimizationFrequencies list.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="OptimizationDelayWeights" category="Digital Filter" value="1e12" type="floatarray" unit="1/s" exprType="Standard" isFunc="false" contextExpr="( (($DigitalFilterDesigner==&quot;WindowedFIR&quot;)) &amp;&amp; (($WindowFunction == &quot;Gaussian&quot;) || ($WindowFunction == &quot;Tukey&quot;) || ($WindowFunction == &quot;Kaiser&quot;) || ($WindowFunction == &quot;Automatic&quot;)) )" desc="Determines the weights applied to errors in transfer function delay (or delay variations) of the designed FIR filters while choosing the most appropriate window function and/or window parameter value. If specified by a single value, weights are assumed to be identical for all frequencies from the OptimizationFrequencies list. Otherwise, the number of weights should be equal to the number of frequencies in the OptimizationFrequencies list.">
+    <RANGEDEF __key="range" min="0" max="inf" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="TransferFunctionRegularization" category="Digital Filter" value="MagnitudeAndPhase" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( True )" desc="Defines whether the transfer functions of the designed FIR filters  should be preliminary regularized in the frequency domain to remove  discontinuities at their band edges. If set to None, the device transfer functions will not be modified.  If set to Phase (Magnitude), the phases (magnitudes) of the transfer  functions will be regularized near the edges of simulated band(s)  in the frequency intervals defined by the StitchingWidth parameter. If set to MagnitudeAndPhase, both magnitudes and phases will be handled.">
+    <ENUMVALUE __key="enum" value="None" />
+    <ENUMVALUE __key="enum" value="Phase" />
+    <ENUMVALUE __key="enum" value="Magnitude" />
+    <ENUMVALUE __key="enum" value="MagnitudeAndPhase" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="StitchingWidth" category="Digital Filter" value="0.1" type="floatarray" unit="" exprType="Standard" isFunc="false" contextExpr="( (True) &amp;&amp; ($TransferFunctionRegularization != &quot;None&quot;) )" desc="Defines the frequency intervals (in terms of the simulated signal bandwidth) inside  which the transfer functions will be modified during their regularization.  If specified by two values, the first value corresponds to the low-frequency  band edge and the second value corresponds to the high-frequency band edge. If specified by a single value, both stitching widths are assumed to be equal.">
+    <RANGEDEF __key="range" min="0.0" max="1.0" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="OptimizationActualDelay" category="Digital Filter" value="On" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="( (($DigitalFilterDesigner==&quot;WindowedFIR&quot;)) &amp;&amp; (($WindowFunction == &quot;Gaussian&quot;) || ($WindowFunction == &quot;Tukey&quot;) || ($WindowFunction == &quot;Kaiser&quot;) || ($WindowFunction == &quot;Automatic&quot;)) )" desc="Selects whether a constant group delay shift should be discarded (Off) or not (On)  when estimating the accuracy of the designed FIR filter.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="LogicalDelay" category="Enhanced" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Specifies whether a logical delay will be associated with the module input ports. A logical delay is necessary to resolve deadlocks in simulation setups with rings and bidirectional signal flow. Note: in Sample Mode simulations, logical delay is subtracted from the designed FIR digital filter group delay to achieve an accurate value for the total signal delay (except for the Ideal model types characterized  by zero signal delays).">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="ConserveMemory" category="Enhanced" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Defines whether signal filtering in Periodic Block Mode simulations should be performed slower to conserve memory (On) or faster and more memory intensive (Off).">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="SaveSmatrix" category="Visualization" value="Off" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Selects whether the device S-matrix should be saved to the SmatrixOutputFile.">
+    <ENUMVALUE __key="enum" value="On" />
+    <ENUMVALUE __key="enum" value="Off" />
+  </STATEVALUE>
+  <STATEVALUE __key="value" label="FrequenciesToSave" category="Visualization" value="192.1e12 : 1e10 : 194.1e12" type="string" unit="Hz" exprType="Standard" isFunc="false" contextExpr="( ($SaveSmatrix==&quot;On&quot;) )" desc="Defines the list of frequency points for which the device S-matrix should be saved to file. The list may consist of one or more frequency ranges separated by commas. Each range should consist of three float numbers (start frequency, frequency step, and end frequency) separated by colons. Example of two frequency ranges with different frequency steps: '189.8e12:0.5e9:190.4e12, 192.9e12:1e9:193.3e12'." />
+  <STATEVALUE __key="value" label="SmatrixOutputFile" category="Visualization" value="" type="outputfile" unit="" exprType="Standard" isFunc="false" contextExpr="( ($SaveSmatrix==&quot;On&quot;) )" desc="Name of the file to which the calculated or interpolated device S-matrix should be saved." />
+  <STATEVALUE __key="value" label="Verbosity" category="Visualization" value="None" type="enumeration" unit="" exprType="Standard" isFunc="false" contextExpr="" desc="Selects whether the module should write its additional simulation information (details about device design, FIR filter design, and so on) to the message log as progress messages (&quot;Progress&quot;), standard  information messages (&quot;Info&quot;) or should not write it at all (&quot;None&quot;).">
+    <ENUMVALUE __key="enum" value="None" />
+    <ENUMVALUE __key="enum" value="Progress" />
+    <ENUMVALUE __key="enum" value="Info" />
+  </STATEVALUE>
+</SAVEDSTATES>

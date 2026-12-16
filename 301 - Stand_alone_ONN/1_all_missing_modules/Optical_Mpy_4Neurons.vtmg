@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MASTER2 author="20180309" buildNum="924" created="2019-08-21T09:39:27.3367503Z" description="" domain="Auto" editor="20210154" encryptver="" keywords="" product="VPI_TMM_OPTICALSYSTEMS.pro,VPI_CM_FIBERAMPLIFIER.pro,VPI_CM_ACTIVEPHOTONICS.pro" prodVer="11.5" ptName="Optical_Mpy_4Neurons_vtmg" resVersion="" singleEntity="Auto" singleEntThreads="1" ver="3">
+  <ICONDEF __key="icon" bounds="-4.0, -4.0, 4.0, 3.0">
+    <body __key="body">
+      <rect_body __key="gprim" fillcolor="#FFFFFFFF" linecolor="black" lineweight="1" position="-3.0, -3.0" size="6.0, 6.0" />
+    </body>
+    <decoration __key="decoration">
+      <polygon __key="gprim" closed="True" fillcolor="blue" lineweight="1" points="-1.0, 0.0, -2.0, 1.0, -1.4, 0.2, -2.0, 0.16, -2.0, -0.16, -1.4, -0.2, -2.0, -1.0" />
+      <polygon __key="gprim" closed="True" fillcolor="blue" lineweight="1" points="2.0, 0.0, 1.0, 1.0, 1.6, 0.2, 1.0, 0.16, 1.0, -0.16, 1.6, -0.2, 1.0, -1.0" />
+      <rect __key="gprim" linecolor="black" lineweight="1" position="-0.5, 1.2" size="1.0, 0.6" />
+      <line __key="gprim" linecolor="black" lineweight="1" points="-1.1, 1.5, -0.5, 1.5" />
+      <line __key="gprim" linecolor="black" lineweight="1" points="0.5, 1.5, 1.1, 1.5" />
+      <line __key="gprim" linecolor="black" lineweight="1" points="-1.2, -0.6, 1.2, -0.6" />
+      <oval __key="gprim" linecolor="black" lineweight="1" position="-1.0, -1.8" size="1.2, 1.2" />
+      <oval __key="gprim" linecolor="black" lineweight="1" position="-0.2, -1.8" size="1.2, 1.2" />
+      <polygon __key="gprim" closed="True" linecolor="black" lineweight="1" points="0.5, 0.3, -0.5, 0.9, -0.5, -0.3" />
+      <line __key="gprim" linecolor="black" lineweight="1" points="-1.0, 0.3, -0.5, 0.3" />
+      <line __key="gprim" linecolor="black" lineweight="1" points="0.5, 0.3, 1.0, 0.3" />
+    </decoration>
+    <physical __key="physical">
+      <line __key="gprim" linecolor="anytype" lineweight="1" points="-2.0, -4.0, -2.0, -3.0" />
+      <line __key="gprim" linecolor="anytype" lineweight="1" points="-1.0, -4.0, -1.0, -3.0" />
+      <line __key="gprim" linecolor="anytype" lineweight="1" points="1.0, -4.0, 1.0, -3.0" />
+      <line __key="gprim" linecolor="anytype" lineweight="1" points="2.0, -4.0, 2.0, -3.0" />
+      <line __key="gprim" linecolor="optical" lineweight="1" points="-4.0, -1.0, -3.0, -1.0" />
+      <line __key="gprim" linecolor="optical" lineweight="1" points="-4.0, 1.0, -3.0, 1.0" />
+      <line __key="gprim" linecolor="optical" lineweight="1" points="4.0, -2.0, 3.0, -2.0" />
+      <line __key="gprim" linecolor="optical" lineweight="1" points="4.0, -1.0, 3.0, -1.0" />
+      <line __key="gprim" linecolor="optical" lineweight="1" points="4.0, 1.0, 3.0, 1.0" />
+      <line __key="gprim" linecolor="optical" lineweight="1" points="4.0, 2.0, 3.0, 2.0" />
+    </physical>
+  </ICONDEF>
+  <INTERFACE __key="interface">
+    <PORTDEF __key="ports" dir="in" label="in" objectId="input3" type="anytype" width="-1">
+      <TERM __key="terms" look="icon" objectId="0">
+        <GEOMETRY __key="geom" rot="270" x="-2.0" y="-4.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="in" label="in" objectId="input4" type="anytype" width="-1">
+      <TERM __key="terms" look="icon" objectId="0">
+        <GEOMETRY __key="geom" rot="270" x="-1.0" y="-4.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="in" label="in" objectId="input5" type="anytype" width="-1">
+      <TERM __key="terms" look="icon" objectId="0">
+        <GEOMETRY __key="geom" rot="270" x="1.0" y="-4.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="in" label="in" objectId="input6" type="anytype" width="-1">
+      <TERM __key="terms" look="icon" objectId="0">
+        <GEOMETRY __key="geom" rot="270" x="2.0" y="-4.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="in" label="in" objectId="input1" type="optical">
+      <TERM __key="terms" look="icon" objectId="0">
+        <GEOMETRY __key="geom" rot="180" x="-4.0" y="-1.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="in" label="in" objectId="input2" type="optical">
+      <TERM __key="terms" look="icon" objectId="0">
+        <GEOMETRY __key="geom" rot="180" x="-4.0" y="1.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="out" label="out" objectId="output1" type="optical">
+      <TERM __key="terms" look="icon" objectId="0">
+        <GEOMETRY __key="geom" x="4.0" y="-2.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="out" label="out" objectId="output2" type="optical">
+      <TERM __key="terms" look="icon" objectId="0">
+        <GEOMETRY __key="geom" x="4.0" y="-1.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="out" label="out" objectId="output3" type="optical">
+      <TERM __key="terms" look="icon" objectId="0">
+        <GEOMETRY __key="geom" x="4.0" y="1.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="out" label="out" objectId="output4" type="optical">
+      <TERM __key="terms" look="icon" objectId="0">
+        <GEOMETRY __key="geom" x="4.0" y="2.0" />
+      </TERM>
+    </PORTDEF>
+  </INTERFACE>
+  <ENCRYPTION __key="encryption" password="">
+    <CONTENTS __key="contents">
+      <TOPOLOGY __key="topology">
+        <GRAPHDEF __key="graphics" />
+        <INSTANCE __key="instances" instanceId="photoAWG_NP_4channels_vtmg1" master="URN:LOCAL::C:\Users\20210154\OneDrive - TU Eindhoven\VPI\noise_reduction\1_all_missing_modules\photoAWG_NP_4channels.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="32.0" y="29.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Splitter_1_4_vtmg1" master="URN:VPI_LIB::TC Modules\Passive Components\Splitter_1_4.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="14.0" y="27.0" />
+          <SETTING __key="settings" exprType="standard" state="CoupleFactor1" value="0.5" />
+          <SETTING __key="settings" exprType="standard" state="CoupleFactor2" value="0.5" />
+          <SETTING __key="settings" exprType="standard" state="CoupleFactor3" value="0.5" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Splitter_1_4_vtmg2" master="URN:VPI_LIB::TC Modules\Passive Components\Splitter_1_4.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="14.0" y="39.0" />
+          <SETTING __key="settings" exprType="standard" state="CoupleFactor1" value="0.5" />
+          <SETTING __key="settings" exprType="standard" state="CoupleFactor2" value="0.5" />
+          <SETTING __key="settings" exprType="standard" state="CoupleFactor3" value="0.5" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="input_vtmy1" master="URN:VPI_LIB::TC Modules\Wiring Tools\input.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="3.0" y="27.0" />
+          <SETTING __key="settings" exprType="standard" state="port" value="input1" />
+          <SETTING __key="settings" exprType="standard" state="label" value="in" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="input_vtmy2" master="URN:VPI_LIB::TC Modules\Wiring Tools\input.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="3.0" y="39.0" />
+          <SETTING __key="settings" exprType="standard" state="port" value="input2" />
+          <SETTING __key="settings" exprType="standard" state="label" value="in" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="output_vtmy1" master="URN:VPI_LIB::TC Modules\Wiring Tools\output.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="95.0" y="26.0" />
+          <SETTING __key="settings" exprType="standard" state="port" value="output1" />
+          <SETTING __key="settings" exprType="standard" state="label" value="out" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms1" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="29.0" y="19.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms2" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="34.0" y="19.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit_vtms1" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="32.0" y="7.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="photoAWG_NP_4channels_vtmg2" master="URN:LOCAL::C:\Users\20210154\OneDrive - TU Eindhoven\VPI\noise_reduction\1_all_missing_modules\photoAWG_NP_4channels.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="66.0" y="160.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms3" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="68.0" y="155.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms4" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="63.0" y="155.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="output_vtmy2" master="URN:VPI_LIB::TC Modules\Wiring Tools\output.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="92.0" y="160.0" />
+          <SETTING __key="settings" exprType="standard" state="port" value="output2" />
+          <SETTING __key="settings" exprType="standard" state="label" value="out" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit_vtms2" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="61.0" y="139.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="photoAWG_NP_4channels_vtmg3" master="URN:LOCAL::C:\Users\20210154\OneDrive - TU Eindhoven\VPI\noise_reduction\1_all_missing_modules\photoAWG_NP_4channels.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="66.0" y="173.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms5" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="68.0" y="168.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms6" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="63.0" y="168.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="output_vtmy3" master="URN:VPI_LIB::TC Modules\Wiring Tools\output.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="92.0" y="173.0" />
+          <SETTING __key="settings" exprType="standard" state="port" value="output3" />
+          <SETTING __key="settings" exprType="standard" state="label" value="out" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit_vtms3" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="71.0" y="139.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="photoAWG_NP_4channels_vtmg4" master="URN:LOCAL::C:\Users\20210154\OneDrive - TU Eindhoven\VPI\noise_reduction\1_all_missing_modules\photoAWG_NP_4channels.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="66.0" y="184.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms7" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="68.0" y="179.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms8" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="63.0" y="179.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="output_vtmy4" master="URN:VPI_LIB::TC Modules\Wiring Tools\output.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="92.0" y="184.0" />
+          <SETTING __key="settings" exprType="standard" state="port" value="output4" />
+          <SETTING __key="settings" exprType="standard" state="label" value="out" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit_vtms4" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="79.0" y="139.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="input_vtmy3" master="URN:VPI_LIB::TC Modules\Wiring Tools\input.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="14.0" y="3.0" />
+          <SETTING __key="settings" exprType="standard" state="port" value="input3" />
+          <SETTING __key="settings" exprType="standard" state="label" value="in" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="input_vtmy4" master="URN:VPI_LIB::TC Modules\Wiring Tools\input.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="61.0" y="134.0" />
+          <SETTING __key="settings" exprType="standard" state="port" value="input4" />
+          <SETTING __key="settings" exprType="standard" state="label" value="in" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="input_vtmy5" master="URN:VPI_LIB::TC Modules\Wiring Tools\input.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="71.0" y="134.0" />
+          <SETTING __key="settings" exprType="standard" state="port" value="input5" />
+          <SETTING __key="settings" exprType="standard" state="label" value="in" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="input_vtmy6" master="URN:VPI_LIB::TC Modules\Wiring Tools\input.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" rot="90" x="79.0" y="134.0" />
+          <SETTING __key="settings" exprType="standard" state="port" value="input6" />
+          <SETTING __key="settings" exprType="standard" state="label" value="in" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <LINK __key="links" inst1="Splitter_1_4_vtmg1" inst2="photoAWG_NP_4channels_vtmg1" points="17.0, 25.0, 17.0, 28.0, 26.0, 28.0" port1="output1" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Splitter_1_4_vtmg2" inst2="photoAWG_NP_4channels_vtmg1" points="17.0, 37.0, 22.0, 37.0, 22.0, 30.0, 26.0, 30.0" port1="output1" port2="input2" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="input_vtmy1" inst2="Splitter_1_4_vtmg1" points="3.0, 27.0, 11.0, 27.0" port1="input" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="input_vtmy2" inst2="Splitter_1_4_vtmg2" points="3.0, 39.0, 11.0, 39.0" port1="input" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="output_vtmy1" inst2="photoAWG_NP_4channels_vtmg1" points="95.0, 26.0, 95.0, 29.0, 38.0, 29.0" port1="output" port2="output1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms1" inst2="photoAWG_NP_4channels_vtmg1" points="31.0, 20.0, 31.5, 20.0, 31.5, 24.5, 35.0, 24.5, 35.0, 26.0" port1="output" port2="input5" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms1" inst2="photoAWG_NP_4channels_vtmg1" points="30.0, 20.0, 30.0, 23.0, 33.0, 23.0, 33.0, 26.0" port1="output" port2="input6" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms1" inst2="photoAWG_NP_4channels_vtmg1" points="28.0, 20.0, 28.0, 26.0" port1="output" port2="input3" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms1" inst2="photoAWG_NP_4channels_vtmg1" points="29.0, 20.0, 29.0, 21.5, 29.5, 21.5, 29.5, 25.0, 30.0, 25.0, 30.0, 26.0" port1="output" port2="input4" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms2" inst2="photoAWG_NP_4channels_vtmg1" points="33.0, 20.0, 33.0, 23.0, 36.0, 23.0, 36.0, 26.0" port1="output" port2="input10" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms2" inst2="photoAWG_NP_4channels_vtmg1" points="34.0, 20.0, 34.0, 26.0" port1="output" port2="input9" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms2" inst2="photoAWG_NP_4channels_vtmg1" points="35.0, 20.0, 35.0, 22.5, 31.0, 22.5, 31.0, 26.0" port1="output" port2="input8" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms2" inst2="photoAWG_NP_4channels_vtmg1" points="36.0, 20.0, 36.0, 22.0, 29.0, 22.0, 29.0, 26.0" port1="output" port2="input7" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit_vtms1" inst2="BusSplit1_4_vtms2" points="33.0, 9.0, 34.0, 9.0, 34.0, 19.0" port1="top" port2="input" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="BusSplit_vtms1" inst2="BusSplit1_4_vtms1" points="31.0, 9.0, 29.0, 9.0, 29.0, 19.0" port1="bottom" port2="input" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="output_vtmy2" inst2="photoAWG_NP_4channels_vtmg2" points="92.0, 160.0, 72.0, 160.0" port1="output" port2="output1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms4" inst2="photoAWG_NP_4channels_vtmg2" points="65.0, 156.0, 65.0, 157.0, 69.0, 157.0" port1="output" port2="input5" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms4" inst2="photoAWG_NP_4channels_vtmg2" points="64.0, 156.0, 64.0, 157.0, 67.0, 157.0" port1="output" port2="input6" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms4" inst2="photoAWG_NP_4channels_vtmg2" points="62.0, 156.0, 62.0, 157.0" port1="output" port2="input3" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms4" inst2="photoAWG_NP_4channels_vtmg2" points="63.0, 156.0, 63.0, 157.0, 64.0, 157.0" port1="output" port2="input4" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms3" inst2="photoAWG_NP_4channels_vtmg2" points="67.0, 156.0, 67.0, 157.0, 70.0, 157.0" port1="output" port2="input10" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms3" inst2="photoAWG_NP_4channels_vtmg2" points="68.0, 156.0, 68.0, 157.0" port1="output" port2="input9" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms3" inst2="photoAWG_NP_4channels_vtmg2" points="69.0, 156.0, 69.0, 157.0, 65.0, 157.0" port1="output" port2="input8" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms3" inst2="photoAWG_NP_4channels_vtmg2" points="70.0, 156.0, 70.0, 157.0, 63.0, 157.0" port1="output" port2="input7" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit_vtms2" inst2="BusSplit1_4_vtms3" points="62.0, 141.0, 62.0, 155.0, 68.0, 155.0" port1="top" port2="input" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="BusSplit_vtms2" inst2="BusSplit1_4_vtms4" points="60.0, 141.0, 60.0, 155.0, 63.0, 155.0" port1="bottom" port2="input" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="output_vtmy3" inst2="photoAWG_NP_4channels_vtmg3" points="92.0, 173.0, 72.0, 173.0" port1="output" port2="output1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms6" inst2="photoAWG_NP_4channels_vtmg3" points="65.0, 169.0, 65.0, 170.0, 69.0, 170.0" port1="output" port2="input5" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms6" inst2="photoAWG_NP_4channels_vtmg3" points="64.0, 169.0, 64.0, 170.0, 67.0, 170.0" port1="output" port2="input6" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms6" inst2="photoAWG_NP_4channels_vtmg3" points="62.0, 169.0, 62.0, 170.0" port1="output" port2="input3" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms6" inst2="photoAWG_NP_4channels_vtmg3" points="63.0, 169.0, 63.0, 170.0, 64.0, 170.0" port1="output" port2="input4" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms5" inst2="photoAWG_NP_4channels_vtmg3" points="67.0, 169.0, 67.0, 170.0, 70.0, 170.0" port1="output" port2="input10" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms5" inst2="photoAWG_NP_4channels_vtmg3" points="68.0, 169.0, 68.0, 170.0" port1="output" port2="input9" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms5" inst2="photoAWG_NP_4channels_vtmg3" points="69.0, 169.0, 69.0, 170.0, 65.0, 170.0" port1="output" port2="input8" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms5" inst2="photoAWG_NP_4channels_vtmg3" points="70.0, 169.0, 70.0, 170.0, 63.0, 170.0" port1="output" port2="input7" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit_vtms3" inst2="BusSplit1_4_vtms5" points="72.0, 141.0, 72.0, 168.0, 68.0, 168.0" port1="top" port2="input" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="BusSplit_vtms3" inst2="BusSplit1_4_vtms6" points="70.0, 141.0, 70.0, 168.0, 63.0, 168.0" port1="bottom" port2="input" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="output_vtmy4" inst2="photoAWG_NP_4channels_vtmg4" points="92.0, 184.0, 72.0, 184.0" port1="output" port2="output1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms8" inst2="photoAWG_NP_4channels_vtmg4" points="65.0, 180.0, 65.0, 181.0, 69.0, 181.0" port1="output" port2="input5" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms8" inst2="photoAWG_NP_4channels_vtmg4" points="64.0, 180.0, 64.0, 181.0, 67.0, 181.0" port1="output" port2="input6" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms8" inst2="photoAWG_NP_4channels_vtmg4" points="62.0, 180.0, 62.0, 181.0" port1="output" port2="input3" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms8" inst2="photoAWG_NP_4channels_vtmg4" points="63.0, 180.0, 63.0, 181.0, 64.0, 181.0" port1="output" port2="input4" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms7" inst2="photoAWG_NP_4channels_vtmg4" points="67.0, 180.0, 67.0, 181.0, 70.0, 181.0" port1="output" port2="input10" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms7" inst2="photoAWG_NP_4channels_vtmg4" points="68.0, 180.0, 68.0, 181.0" port1="output" port2="input9" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms7" inst2="photoAWG_NP_4channels_vtmg4" points="69.0, 180.0, 69.0, 181.0, 65.0, 181.0" port1="output" port2="input8" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms7" inst2="photoAWG_NP_4channels_vtmg4" points="70.0, 180.0, 70.0, 181.0, 63.0, 181.0" port1="output" port2="input7" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit_vtms4" inst2="BusSplit1_4_vtms7" points="80.0, 141.0, 80.0, 179.0, 68.0, 179.0" port1="top" port2="input" term1="0" term2="0" width="8" />
+        <LINK __key="links" inst1="BusSplit_vtms4" inst2="BusSplit1_4_vtms8" points="78.0, 141.0, 78.0, 179.0, 63.0, 179.0" port1="bottom" port2="input" term1="0" term2="0" width="4" />
+        <LINK __key="links" inst1="Splitter_1_4_vtmg1" inst2="photoAWG_NP_4channels_vtmg2" points="17.0, 26.0, 20.0, 26.0, 20.0, 159.0, 60.0, 159.0" port1="output2" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Splitter_1_4_vtmg1" inst2="photoAWG_NP_4channels_vtmg3" points="17.0, 28.0, 19.5, 28.0, 19.5, 172.0, 60.0, 172.0" port1="output3" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Splitter_1_4_vtmg1" inst2="photoAWG_NP_4channels_vtmg4" points="17.0, 29.0, 19.0, 29.0, 19.0, 183.0, 60.0, 183.0" port1="output4" port2="input1" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Splitter_1_4_vtmg2" inst2="photoAWG_NP_4channels_vtmg2" points="17.0, 38.0, 18.5, 38.0, 18.5, 161.0, 60.0, 161.0" port1="output2" port2="input2" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Splitter_1_4_vtmg2" inst2="photoAWG_NP_4channels_vtmg3" points="17.0, 40.0, 18.0, 40.0, 18.0, 174.0, 60.0, 174.0" port1="output3" port2="input2" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="Splitter_1_4_vtmg2" inst2="photoAWG_NP_4channels_vtmg4" points="17.0, 41.0, 17.5, 41.0, 17.5, 185.0, 60.0, 185.0" port1="output4" port2="input2" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="input_vtmy3" inst2="BusSplit_vtms1" points="14.0, 3.0, 14.0, 6.0, 32.0, 6.0" port1="input" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="input_vtmy4" inst2="BusSplit_vtms2" points="61.0, 134.0, 61.0, 138.0" port1="input" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="input_vtmy5" inst2="BusSplit_vtms3" points="71.0, 134.0, 71.0, 138.0" port1="input" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="input_vtmy6" inst2="BusSplit_vtms4" points="79.0, 134.0, 79.0, 138.0" port1="input" port2="input" term1="0" term2="0" width="1" />
+        <properties __key="properties" />
+      </TOPOLOGY>
+    </CONTENTS>
+  </ENCRYPTION>
+</MASTER2>

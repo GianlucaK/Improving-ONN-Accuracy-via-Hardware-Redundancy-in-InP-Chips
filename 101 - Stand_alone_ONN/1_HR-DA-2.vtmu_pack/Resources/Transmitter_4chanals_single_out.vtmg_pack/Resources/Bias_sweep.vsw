@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SIMCONTROL description="" label="Untitled-6" mode="sweep" parallelsweeps="false" runs="1" sliderslip="false" sweepmode="active" version="6.0">
+  <CTRLASSIGNMENT __key="assignment" control="Bias" instance="Modulator_1_vtmg1.Bias" />
+  <SLIDERCTRL __key="slider" active="True" datatype="float" depth="0" label="Bias" type="continuous">
+    <CONTINUOUSPARAMS __key="continuous" endvalue="5" lastvalue="5" startvalue="-1" step="10" steptype="number" />
+  </SLIDERCTRL>
+</SIMCONTROL>

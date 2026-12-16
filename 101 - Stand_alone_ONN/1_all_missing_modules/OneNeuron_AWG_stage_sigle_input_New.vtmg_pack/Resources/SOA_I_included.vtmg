@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MASTER2 author="20180309" buildNum="924" created="2019-08-17T10:39:30.4390421Z" description="" domain="Auto" editor="20210154" encryptver="" keywords="" preserveIcon="true" product="VPI_TMM_OPTICALSYSTEMS.pro,VPI_CM_FIBERAMPLIFIER.pro,VPI_CM_ACTIVEPHOTONICS.pro" prodVer="11.5" ptName="SOA_I_included_vtmg" resVersion="" singleEntity="Auto" singleEntThreads="1" ver="3">
+  <ICONDEF __key="icon" bounds="-3.0, -2.0, 3.0, 2.0">
+    <body __key="body">
+      <rect_body __key="gprim" fillcolor="#FFFFFFFF" linecolor="black" lineweight="1" position="-2.0, -2.0" size="4.0, 4.0" />
+    </body>
+    <decoration __key="decoration">
+      <textline __key="gprim" fillcolor="#FF000000" linecolor="#FF000000" lineweight="1" position="-1.45, -0.79" size="2.856666667, 1.8" text="SOA" textheight="1.5" />
+    </decoration>
+    <physical __key="physical">
+      <line __key="gprim" linecolor="black" lineweight="1" points="-3.0, 0.0, -2.0, 0.0" />
+      <line __key="gprim" linecolor="black" lineweight="1" points="3.0, 0.0, 2.0, 0.0" />
+    </physical>
+  </ICONDEF>
+  <INTERFACE __key="interface">
+    <PORTDEF __key="ports" dir="in" label="in" objectId="input1" type="optical|electrical">
+      <TERM __key="terms" look="icon" name="in" objectId="0">
+        <GEOMETRY __key="geom" rot="180" x="-3.0" y="0.0" />
+      </TERM>
+    </PORTDEF>
+    <PORTDEF __key="ports" dir="out" label="out" objectId="output2" type="optical|electrical">
+      <TERM __key="terms" look="icon" name="out" objectId="0">
+        <GEOMETRY __key="geom" x="3.0" y="0.0" />
+      </TERM>
+    </PORTDEF>
+    <STATEDEF __key="states" category="Parameters" label="GCLog" objectId="GCLog" type="float">
+      <SETTING __key="default" exprType="standard" state="GCLog" unit="1/m" value="6.9e4" />
+      <RANGEDEF __key="range" action="ignore" bounds="closed" maximum="inf" minimum="0" />
+      <UNITDEF __key="unit" type="anytype" unit="1/m" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Parameters" label="DeviceLength" objectId="DeviceLength" type="float">
+      <SETTING __key="default" exprType="standard" state="DeviceLength" unit="m" value="1e-3" />
+      <RANGEDEF __key="range" action="ignore" bounds="closed" maximum="inf" minimum="0" />
+      <UNITDEF __key="unit" type="anytype" unit="m" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Parameters" label="SOA_I" objectId="SOA_I" type="float">
+      <SETTING __key="default" exprType="standard" state="SOA_I" unit="mA" value="7e-2" />
+      <RANGEDEF __key="range" action="ignore" bounds="closed" maximum="2e-1" minimum="0" />
+      <UNITDEF __key="unit" type="anytype" unit="mA" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Parameters" label="GCLin" objectId="GCLin" type="float">
+      <SETTING __key="default" exprType="standard" state="GCLin" unit="m^2" value="45e-21" />
+      <UNITDEF __key="unit" type="anytype" unit="m^2" />
+    </STATEDEF>
+  </INTERFACE>
+  <ENCRYPTION __key="encryption" password="">
+    <CONTENTS __key="contents">
+      <TOPOLOGY __key="topology">
+        <GRAPHDEF __key="graphics" />
+        <INSTANCE __key="instances" instanceId="SampleToBlock_vtms2" master="URN:VPI_LIB::TC Modules\Signal Conversion\SampleToBlock.vtms:" resVersion="11.1" showInstanceId="False">
+          <GEOMETRY __key="geom" x="72.0" y="21.0" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BlockToSample_vtms1" master="URN:VPI_LIB::TC Modules\Signal Conversion\BlockToSample.vtms:" resVersion="11.1" showInstanceId="False">
+          <GEOMETRY __key="geom" x="52.0" y="21.0" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="input_vtmy1" master="URN:VPI_LIB::TC Modules\Wiring Tools\input.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="30.0" y="21.0" />
+          <SETTING __key="settings" exprType="standard" state="port" value="input1" />
+          <SETTING __key="settings" exprType="standard" state="label" value="in" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="output_vtmy2" master="URN:VPI_LIB::TC Modules\Wiring Tools\output.vtmy:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="87.0" y="21.0" />
+          <SETTING __key="settings" exprType="standard" state="port" value="output2" />
+          <SETTING __key="settings" exprType="standard" state="label" value="out" />
+          <SETTING __key="settings" exprType="standard" state="Iterations" value="-1" />
+          <SETTING __key="settings" exprType="standard" state="description" value="" />
+          <SETTING __key="settings" exprType="standard" state="subType" value="" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Ground_vtms1" master="URN:VPI_LIB::TC Modules\Wiring Tools\Ground.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="66.0" y="16.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BC_Converter_vtms1" master="URN:VPI_LIB::TC Modules\Signal Conversion\BC_Converter.vtms:" resVersion="8.7" showInstanceId="False">
+          <GEOMETRY __key="geom" x="44.0" y="21.0" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Aperiodic" />
+          <SETTING __key="settings" exprType="standard" state="ModifySignalData" value="No" />
+          <SETTING __key="settings" exprType="standard" state="PolarizationHandling" value="Constant" />
+          <SETTING __key="settings" exprType="standard" state="WindowPaddingWidth" unit="s" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="WindowType" value="Tukey" />
+          <SETTING __key="settings" exprType="standard" state="TukeyParameter" value="0.1" />
+          <SETTING __key="settings" exprType="standard" state="BackgroundLevel" unit="W, V or A" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="BackgroundPhaseDefinition" value="Parameters" />
+          <SETTING __key="settings" exprType="standard" state="BackgroundPhase" unit="deg" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="BackgroundFrequencyOffset" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="StitchingWidth" unit="s" value="(0.1*TimeWindow)" />
+          <SETTING __key="settings" exprType="standard" state="PhaseFittingWidth" unit="s" value="(0.01*TimeWindow)" />
+          <SETTING __key="settings" exprType="standard" state="SignalBlocksToIgnore" value="0" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+          <SETTING __key="settings" exprType="standard" state="Stage" value="Start" />
+          <SETTING __key="settings" exprType="standard" state="DelayCompensation" value="No" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BC_Converter_vtms2" master="URN:VPI_LIB::TC Modules\Signal Conversion\BC_Converter.vtms:" resVersion="8.7" showInstanceId="False">
+          <GEOMETRY __key="geom" x="80.0" y="21.0" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+          <SETTING __key="settings" exprType="standard" state="ModifySignalData" value="No" />
+          <SETTING __key="settings" exprType="standard" state="PolarizationHandling" value="Constant" />
+          <SETTING __key="settings" exprType="standard" state="WindowPaddingWidth" unit="s" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="WindowType" value="Tukey" />
+          <SETTING __key="settings" exprType="standard" state="TukeyParameter" value="0.1" />
+          <SETTING __key="settings" exprType="standard" state="BackgroundLevel" unit="W, V or A" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="BackgroundPhaseDefinition" value="Parameters" />
+          <SETTING __key="settings" exprType="standard" state="BackgroundPhase" unit="deg" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="BackgroundFrequencyOffset" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="StitchingWidth" unit="s" value="(0.1*TimeWindow)" />
+          <SETTING __key="settings" exprType="standard" state="PhaseFittingWidth" unit="s" value="(0.01*TimeWindow)" />
+          <SETTING __key="settings" exprType="standard" state="SignalBlocksToIgnore" value="0" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+          <SETTING __key="settings" exprType="standard" state="Stage" value="Start" />
+          <SETTING __key="settings" exprType="standard" state="DelayCompensation" value="No" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="DC_Source_vtms1" master="URN:VPI_LIB::TC Modules\Electrical Sources\DC_Source.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" mirror="y" rot="180" x="60.0" y="12.0" />
+          <SETTING __key="settings" exprType="standard" state="Amplitude" unit="V or A" value="SOA_I" />
+          <SETTING __key="settings" exprType="standard" state="SampleRate" unit="Hz" value="SampleRateDefault" />
+          <SETTING __key="settings" exprType="standard" state="AddLogicalInfo" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="OutputDataType" value="Samples" />
+          <SETTING __key="settings" exprType="standard" state="BoundaryConditions" value="Periodic" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SOA_TLM_vtmg2" master="URN:VPI_LIB::TC Modules\Laser Sections\SOA_TLM.vtmg:" resVersion="11.2" showInstanceId="False">
+          <GEOMETRY __key="geom" x="61.0" y="21.0" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="left" />
+          <PORT __key="ports" bidirMode="bidir" portDefId="right" />
+          <SETTING __key="settings" exprType="standard" state="DeviceSectionLength" unit="m" value="DeviceLength" />
+          <SETTING __key="settings" exprType="standard" state="ActiveRegionType" value="MQW" />
+          <SETTING __key="settings" exprType="standard" state="ActiveRegionWidth" unit="m" value="2.0e-6" />
+          <SETTING __key="settings" exprType="standard" state="ActiveRegionThickness" unit="m" value="250e-9" />
+          <SETTING __key="settings" exprType="standard" state="ActiveRegionThicknessMQW" unit="m" value="100e-9" />
+          <SETTING __key="settings" exprType="standard" state="ActiveRegionThicknessSCH" unit="m" value="200e-9" />
+          <SETTING __key="settings" exprType="standard" state="CurrentInjectionEfficiency" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="ReferenceFrequency" unit="Hz" value="SampleModeCenterFrequency" />
+          <SETTING __key="settings" exprType="standard" state="EffectiveIndex" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="GroupIndex" value="3.52" />
+          <SETTING __key="settings" exprType="standard" state="Dispersion" unit="s/m^2" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="DispersionSlope" unit="s/m^3" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="PolarizationModel" value="TE" />
+          <SETTING __key="settings" exprType="standard" state="InternalLoss" unit="1/m" value="1800.0" />
+          <SETTING __key="settings" exprType="standard" state="InternalLossCarrierDependence" unit="m^2" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="ConfinementFactor" value="0.3" />
+          <SETTING __key="settings" exprType="standard" state="ConfinementFactorMQW" value="0.06" />
+          <SETTING __key="settings" exprType="standard" state="ConfinementFactorSCH" value="0.56" />
+          <SETTING __key="settings" exprType="standard" state="OpticalCouplingEfficiency" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="InterfaceReflectionCoefficient" value="1.0e-4" />
+          <SETTING __key="settings" exprType="standard" state="InterfaceReflectionPhaseLeft" unit="deg" value="90.0" />
+          <SETTING __key="settings" exprType="standard" state="InterfaceTransmissionPhase" unit="deg" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="DeviceSectionPhaseShift" unit="deg" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="NonlinearIndex" unit="m^2/W" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="TwoPhotonAbsorption" unit="m/W" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="EffectiveModeArea" unit="m^2" value="1e-12" />
+          <SETTING __key="settings" exprType="standard" state="ConfinementFactorNonlinear" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="GainShapeModel" value="Parabolic" />
+          <SETTING __key="settings" exprType="standard" state="GainModel" value="Linear" />
+          <SETTING __key="settings" exprType="standard" state="GainCoefficientLinear" unit="m^2" value="GCLin" />
+          <SETTING __key="settings" exprType="standard" state="GainCoefficientLogarithmic" unit="1/m" value="GCLog" />
+          <SETTING __key="settings" exprType="standard" state="GainPeakFrequency" unit="Hz" value="0" />
+          <SETTING __key="settings" exprType="standard" state="GainBandwidth" unit="Hz" value="2.5e13" />
+          <SETTING __key="settings" exprType="standard" state="CarrierDensityRefGainShape" unit="1/m^3" value="2.0e+24" />
+          <SETTING __key="settings" exprType="standard" state="ParabolicGainShapeFitting" value="FirstOrderIIR" />
+          <SETTING __key="settings" exprType="standard" state="GainDataFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="NonlinearGainCoefficient" unit="m^3" value="1.0e-23" />
+          <SETTING __key="settings" exprType="standard" state="NonlinearGainTimeconstant" unit="s" value="500e-15" />
+          <SETTING __key="settings" exprType="standard" state="CarrierDensityTransparency" unit="1/m^3" value="1.2e+24" />
+          <SETTING __key="settings" exprType="standard" state="LinearRecombination" unit="1/s" value="1.2e8" />
+          <SETTING __key="settings" exprType="standard" state="BimolecularRecombination" unit="m^3/s" value="0.5e-16" />
+          <SETTING __key="settings" exprType="standard" state="AugerRecombination" unit="m^6/s" value="1.3e-41" />
+          <SETTING __key="settings" exprType="standard" state="CarrierCaptureTimeconstant" unit="s" value="30e-12" />
+          <SETTING __key="settings" exprType="standard" state="CarrierEscapeTimeconstant" unit="s" value="100e-12" />
+          <SETTING __key="settings" exprType="standard" state="InitialCarrierDensity" unit="1/m^3" value="0.8e+24" />
+          <SETTING __key="settings" exprType="standard" state="ChirpModel" value="LinewidthFactor" />
+          <SETTING __key="settings" exprType="standard" state="LinewidthFactor" value="3.0" />
+          <SETTING __key="settings" exprType="standard" state="LinewidthFactorMQW" value="3.0" />
+          <SETTING __key="settings" exprType="standard" state="DifferentialIndex" unit="m^3" value="-1.0e-26" />
+          <SETTING __key="settings" exprType="standard" state="DifferentialIndexMQW" unit="m^3" value="-1.0e-26" />
+          <SETTING __key="settings" exprType="standard" state="DifferentialIndexSCH" unit="m^3" value="-1.50e-26" />
+          <SETTING __key="settings" exprType="standard" state="CarrierDensityRefIndex" unit="1/m^3" value="2.0e+24" />
+          <SETTING __key="settings" exprType="standard" state="NoiseModel" value="PopulationInversion" />
+          <SETTING __key="settings" exprType="standard" state="NoiseShapeModel" value="Flat" />
+          <SETTING __key="settings" exprType="standard" state="InversionParameter" value="1.2" />
+          <SETTING __key="settings" exprType="standard" state="NoiseCoupling" value="1.0e-4" />
+          <SETTING __key="settings" exprType="standard" state="NoiseCenterFrequency" unit="Hz" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="NoiseFrequencyCarrierDependence" unit="Hz m^3" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="NoiseBandwidth" unit="Hz" value="25e12" />
+          <SETTING __key="settings" exprType="standard" state="NoiseBandwidthCarrierDependence" unit="Hz m^3" value="0.0" />
+          <SETTING __key="settings" exprType="standard" state="CarrierDensityRefNoise" unit="1/m^3" value="2.0e+24" />
+          <SETTING __key="settings" exprType="standard" state="BuildUpTime" unit="s" value="6.4e-9" />
+          <SETTING __key="settings" exprType="standard" state="RandomNumberSeed" value="0" />
+          <SETTING __key="settings" exprType="standard" state="GainFilterOrder" value="4" />
+          <SETTING __key="settings" exprType="standard" state="FilterCoefficientsCalculation" value="AdaptiveStepInterpolation" />
+          <SETTING __key="settings" exprType="standard" state="MinimumStepScaling" value="1.0" />
+          <SETTING __key="settings" exprType="standard" state="StepAdjustmentFactor" value="0.5" />
+          <SETTING __key="settings" exprType="standard" state="CacheFilterParameters" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="VisualizationMode" value="None" />
+          <SETTING __key="settings" exprType="standard" state="SaveToFile" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="LogFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="PlotInterval" unit="s" value="TimeWindow / 10" />
+          <SETTING __key="settings" exprType="standard" state="PowerForward" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="PowerBackward" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="PowerTotal" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="CarrierDensity" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="CarrierDensityMQW" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="CarrierDensitySCH" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="GainFitting" value="Off" />
+          <SETTING __key="settings" exprType="standard" state="GainFittingCarrierDensities" unit="1/m^3" value="1.5e24 : 0.1e24 : 2.0e24" />
+        </INSTANCE>
+        <LINK __key="links" inst1="BC_Converter_vtms2" inst2="SampleToBlock_vtms2" points="77.0, 21.0, 75.0, 21.0" port1="input" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BC_Converter_vtms2" inst2="output_vtmy2" points="83.0, 21.0, 87.0, 21.0" port1="output" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BC_Converter_vtms1" inst2="BlockToSample_vtms1" points="47.0, 21.0, 49.0, 21.0" port1="output" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="input_vtmy1" inst2="BC_Converter_vtms1" points="30.0, 21.0, 41.0, 21.0" port1="input" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BlockToSample_vtms1" inst2="SOA_TLM_vtmg2" points="55.0, 21.0, 58.0, 21.0" port1="output" port2="left" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_TLM_vtmg2" inst2="SampleToBlock_vtms2" points="64.0, 21.0, 69.0, 21.0" port1="right" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="DC_Source_vtms1" inst2="SOA_TLM_vtmg2" points="60.0, 15.0, 60.0, 18.5" port1="Output" port2="electricalInput" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="SOA_TLM_vtmg2" inst2="Ground_vtms1" points="62.0, 18.5, 62.0, 16.0, 63.0, 16.0" port1="CarrierDensityOutput" port2="input" term1="0" term2="0" width="1" />
+        <properties __key="properties" />
+      </TOPOLOGY>
+    </CONTENTS>
+  </ENCRYPTION>
+</MASTER2>

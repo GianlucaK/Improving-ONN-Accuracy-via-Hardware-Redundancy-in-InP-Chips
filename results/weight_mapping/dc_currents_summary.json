@@ -1,0 +1,23 @@
+{
+  "W1": {
+    "min_mA": NaN,
+    "max_mA": NaN,
+    "mean_mA": NaN,
+    "weight_min": 7.078742592092624e-10,
+    "weight_max": 2.0
+  },
+  "W2": {
+    "min_mA": NaN,
+    "max_mA": NaN,
+    "mean_mA": NaN,
+    "weight_min": 1.7454514500414575e-09,
+    "weight_max": 2.0
+  },
+  "W3": {
+    "min_mA": NaN,
+    "max_mA": NaN,
+    "mean_mA": NaN,
+    "weight_min": 2.938184362477614e-09,
+    "weight_max": 2.0
+  }
+}

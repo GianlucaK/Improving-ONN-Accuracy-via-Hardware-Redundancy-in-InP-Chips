@@ -1,0 +1,105 @@
+import vpi_tc_ptcl as tc
+import os
+
+mode_name_path = "HR-3-DA"
+mode_name_file = "HR-DA-3"
+
+run_id_py = 7
+
+DF_path = "C:\\Users\\20210154\\OneDrive - TU Eindhoven\\VPI_tanh\\input_data\\L1\\"
+#"C:\\Users\\20210154\\OneDrive - TU Eindhoven\\VPI_reduced\\noise_reduction\\data\\"
+file_name = "Iris_L1_input.xls"
+DF = str(DF_path+file_name)
+
+seed = 1997
+RNS = seed + run_id_py
+
+# First layer weights
+W_11 = 0
+W_12 = 0
+W_13 = 85.1903963789819/80
+W_14 = 0
+W_21 = 0
+W_22 = 0
+W_23 = 0
+W_24 = 82.25705372318215/80
+W_31 = 0
+W_32 = 8.529397438588786/80
+W_33 = 0
+W_34 = 85.63589236487962/80
+W_41 = 0
+W_42 = 112.7610350601441/80
+W_43 = 0
+W_44 = 0
+
+abs_path = f"C:\\Users\\20210154\\OneDrive - TU Eindhoven\\VPI_tanh\\output_data\\L1\\{mode_name_path}\\"
+os.makedirs(abs_path, exist_ok=True)
+
+# Generate descriptive output filenames
+D1_1 = abs_path+f"N1_1-{mode_name_file}_run{run_id_py}.csv"
+D2_1 = abs_path+f"N2_1-{mode_name_file}_run{run_id_py}.csv"
+D3_1 = abs_path+f"N3_1-{mode_name_file}_run{run_id_py}.csv"
+D4_1 = abs_path+f"N4_1-{mode_name_file}_run{run_id_py}.csv"
+
+D1_2 = abs_path+f"N1_2-{mode_name_file}_run{run_id_py}.csv"
+D2_2 = abs_path+f"N2_2-{mode_name_file}_run{run_id_py}.csv"
+D3_2 = abs_path+f"N3_2-{mode_name_file}_run{run_id_py}.csv"
+D4_2 = abs_path+f"N4_2-{mode_name_file}_run{run_id_py}.csv"
+
+D1_3 = abs_path+f"N1_3-{mode_name_file}_run{run_id_py}.csv"
+D2_3 = abs_path+f"N2_3-{mode_name_file}_run{run_id_py}.csv"
+D3_3 = abs_path+f"N3_3-{mode_name_file}_run{run_id_py}.csv"
+D4_3 = abs_path+f"N4_3-{mode_name_file}_run{run_id_py}.csv"
+
+tc.warning(f"Data is {file_name}")
+tc.warning(f"Neuron 1 data is written to {D1_1}")
+tc.warning(f"Toplevel RandomNumberSeed is {RNS}")
+
+
+# ########################
+# # Second layer weights #
+# ########################
+
+# W_11 = 0
+# W_12 = 0
+# W_13 = 0
+# W_14 = 112.7610350601441/80
+
+# W_21 = 112.7610350601441/80
+# W_22 = 43.21128047012608/80
+# W_23 = 0
+# W_24 = 0
+
+# W_31 = 0
+# W_32 = 112.7610350601441/80
+# W_33 = 112.7610350601441/80
+# W_34 = 104.73845006370837/80
+
+# W_41 = 112.7610350601441/80
+# W_42 = 43.80504515358654/80
+# W_43 = 0
+# W_44 = 0
+
+# ########################
+# # Third layer weights #
+# ########################
+
+# W_11 = 112.7610350601441/80
+# W_12 = 0
+# W_13 = 64.24225174801123/80
+# W_14 = 0
+
+# W_21 = 0
+# W_22 = 110.25873618971927/80
+# W_23 = 0
+# W_24 = 109.61407228163131/80
+
+# W_31 = 42.702095596783046/80
+# W_32 = 112.7610350601441/80
+# W_33 = 112.7610350601441/80
+# W_34 = 112.7610350601441/80
+# # Only 3 classes
+# W_41 = 74.72568689323066/80
+# W_42 = 93.81978512259032/80
+# W_43 = 50.15407661589732/80
+# W_44 = 71.58173506108092/80

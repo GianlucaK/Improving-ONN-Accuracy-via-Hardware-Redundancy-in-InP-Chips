@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MASTER2 author="20180309" buildNum="924" created="2019-08-16T07:39:05.622685Z" description="" domain="Auto" editor="20210154" encryptver="" keywords="" product="VPI_TMM_OPTICALSYSTEMS.pro,VPI_CM_FIBERAMPLIFIER.pro,VPI_CM_ACTIVEPHOTONICS.pro" prodVer="11.5" ptName="testing_AWG_8ports_vtmu" resVersion="" ver="3">
+  <ICONDEF __key="icon" bounds="-2.0, -2.0, 2.0, 2.0">
+    <body __key="body">
+      <rect_body __key="gprim" fillcolor="#FFFFFFFF" linecolor="black" lineweight="1" position="-2.0, -2.0" size="4.0, 4.0" />
+    </body>
+    <decoration __key="decoration">
+      <polygon __key="gprim" closed="True" fillcolor="blue" lineweight="1" points="-1.0, 0.0, -2.0, 1.0, -1.4, 0.2, -2.0, 0.16, -2.0, -0.16, -1.4, -0.2, -2.0, -1.0" />
+      <polygon __key="gprim" closed="True" fillcolor="blue" lineweight="1" points="2.0, 0.0, 1.0, 1.0, 1.6, 0.2, 1.0, 0.16, 1.0, -0.16, 1.6, -0.2, 1.0, -1.0" />
+      <rect __key="gprim" linecolor="black" lineweight="1" position="-0.5, 1.2" size="1.0, 0.6" />
+      <line __key="gprim" linecolor="black" lineweight="1" points="-1.1, 1.5, -0.5, 1.5" />
+      <line __key="gprim" linecolor="black" lineweight="1" points="0.5, 1.5, 1.1, 1.5" />
+      <line __key="gprim" linecolor="black" lineweight="1" points="-1.2, -0.6, 1.2, -0.6" />
+      <oval __key="gprim" linecolor="black" lineweight="1" position="-1.0, -1.8" size="1.2, 1.2" />
+      <oval __key="gprim" linecolor="black" lineweight="1" position="-0.2, -1.8" size="1.2, 1.2" />
+      <polygon __key="gprim" closed="True" linecolor="black" lineweight="1" points="0.5, 0.3, -0.5, 0.9, -0.5, -0.3" />
+      <line __key="gprim" linecolor="black" lineweight="1" points="-1.0, 0.3, -0.5, 0.3" />
+      <line __key="gprim" linecolor="black" lineweight="1" points="0.5, 0.3, 1.0, 0.3" />
+    </decoration>
+  </ICONDEF>
+  <INTERFACE __key="interface">
+    <STATEDEF __key="states" category="System" desc="This parameter is passed by reference to many transmitter modules with non-binary modulation formats. If the transmitter uses BitRateDefault as bit rate and BitsPerSymbol as number of bits per symbol, SymbolRate=BitRateDefault/BitsPerSymbol." label="SymbolRate" objectId="SymbolRate" type="float">
+      <SETTING __key="default" exprType="standard" state="SymbolRate" unit="Bd" value="10e9" />
+      <RANGEDEF __key="range" action="abort" bounds="open" maximum="inf" minimum="0" />
+      <UNITDEF __key="unit" type="float" unit="Bd" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="System" desc="Sets the number of symbols in one block. Usually it takes the form 2^m with m being an integer." label="NumberOfSymbols" objectId="NumberOfSymbols" type="int">
+      <SETTING __key="default" exprType="standard" state="NumberOfSymbols" value="64" />
+      <RANGEDEF __key="range" action="abort" bounds="open" maximum="inf" minimum="1" />
+      <UNITDEF __key="unit" type="int" unit="" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="System" desc="Sets the number of bits per symbol." label="BitsPerSymbol" objectId="BitsPerSymbol" type="float">
+      <SETTING __key="default" exprType="standard" state="BitsPerSymbol" value="1" />
+      <RANGEDEF __key="range" action="abort" bounds="open" maximum="inf" minimum="1" />
+      <UNITDEF __key="unit" type="float" unit="" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="System" desc="This parameter is passed by reference to many transmitter modules with binary modulation formats." label="BitRateDefault" objectId="BitRateDefault" type="float">
+      <SETTING __key="default" exprType="standard" state="BitRateDefault" unit="bit/s" value="SymbolRate*BitsPerSymbol" />
+      <RANGEDEF __key="range" action="abort" bounds="open" maximum="inf" minimum="0" />
+      <UNITDEF __key="unit" type="float" unit="bit/s" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Simulation Control" desc="This parameter specifies the duration of a single block of data. Usually it is set to NumberOfSymbols/SymbolRate, where NumberOfSymbols is of the form 2^m with m being an integer. The ultimate spectral resolution is equal to 1/TimeWindow." label="TimeWindow" objectId="TimeWindow" type="float">
+      <SETTING __key="default" exprType="standard" state="TimeWindow" unit="s" value="NumberOfSymbols/SymbolRate" />
+      <RANGEDEF __key="range" action="abort" bounds="open" maximum="inf" minimum="0" />
+      <UNITDEF __key="unit" type="float" unit="s" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Simulation Control" desc="Sets the number of samples per symbol. Usually it takes the form 2^n with n being an integer." label="SamplesPerSymbol" objectId="SamplesPerSymbol" type="float">
+      <SETTING __key="default" exprType="standard" state="SamplesPerSymbol" value="16" />
+      <RANGEDEF __key="range" action="abort" bounds="open" maximum="inf" minimum="1" />
+      <UNITDEF __key="unit" type="float" unit="" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Simulation Control" desc="This parameter is passed by reference to many transmitter and other modules. It can be used to set the simulation bandwidth of the signal at the output of these modules." label="SampleRateDefault" objectId="SampleRateDefault" type="float">
+      <SETTING __key="default" exprType="standard" state="SampleRateDefault" unit="Hz" value="SymbolRate*SamplesPerSymbol" />
+      <RANGEDEF __key="range" action="abort" bounds="open" maximum="inf" minimum="0" />
+      <UNITDEF __key="unit" type="float" unit="Hz" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Simulation Control" desc="Allows simulations with the number of the signal samples that have a greatest prime factor (GPF) which does not exceed the specified limit. For example, for 150 samples the GPF is equal to 5 (150 = 2x3x5x5). If the signal is resampled during simulation, the new sample rate may be automatically adjusted (increased) to satisfy the condition. Keeping the GPF limit low is important to ensure a high speed of the fast Fourier transform. The highest speed is achieved with the default setting 2, which is equivalent to the condition that the number of samples is an integer power of two. It is recommended to set the GPF limit not larger than 13. Setting it to -1 will deactivate the GPF limiting, which allows to simulate an arbitrary number of samples in the signal." label="GreatestPrimeFactorLimit" objectId="GreatestPrimeFactorLimit" type="int">
+      <SETTING __key="default" exprType="standard" state="GreatestPrimeFactorLimit" value="2" />
+      <RANGEDEF __key="range" action="abort" bounds="open" maximum="inf" minimum="-1" />
+      <UNITDEF __key="unit" type="int" unit="" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Simulation Control" desc="Periodic boundary conditions should be used in most cases; each block will represent a separate 'experiment' representing all time. Aperiodic boundary conditions are used for Photonic Circuits simulations, as well as for WDM simulations studying transients in EDFAs, semiconductor lasers, and amplifiers, and in some other applications where subsequent blocks represent parts of a continuing waveform. Mixed boundary conditions should be used when it is necessary to combine different types of boundary conditions in one simulation." label="BoundaryConditions" objectId="BoundaryConditions" type="enumeration">
+      <SETTING __key="default" exprType="standard" state="BoundaryConditions" value="Periodic" />
+      <ENUMDEF __key="enumerations" value="Periodic" />
+      <ENUMDEF __key="enumerations" value="Aperiodic" />
+      <ENUMDEF __key="enumerations" value="Mixed" />
+      <UNITDEF __key="unit" type="enumeration" unit="" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Simulation Control" desc="If OFF, noise generated by amplifiers will be added to the sampled bands, where they exist, as random fields (and will be added to noise bins elsewhere in the spectrum). If ON, this noise will be kept as the statistics in noise bins (that is, the noise bins will cover the entire spectrum). Set to ON for deterministic BER estimation." label="InBandNoiseBins" objectId="InBandNoiseBins" type="enumeration">
+      <SETTING __key="default" exprType="standard" state="InBandNoiseBins" value="OFF" />
+      <ENUMDEF __key="enumerations" value="ON" />
+      <ENUMDEF __key="enumerations" value="OFF" />
+      <UNITDEF __key="unit" type="enumeration" unit="" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Simulation Control" desc="Logical information is generated by transmitters and used to reconstruct the transmitted data for BER estimation and clock recovery. If set to ON, logical information is generated and kept in memory for each simulation run. If set to CurrentRun, only the information for the current run is kept (data from previous runs is removed to reduce memory consumption). If set to OFF, logical information is not generated. LogicalInformation = OFF is particularly useful for Photonic Circuits simulations." label="LogicalInformation" objectId="LogicalInformation" type="enumeration">
+      <SETTING __key="default" exprType="standard" state="LogicalInformation" value="ON" />
+      <ENUMDEF __key="enumerations" value="ON" />
+      <ENUMDEF __key="enumerations" value="OFF" />
+      <ENUMDEF __key="enumerations" value="CurrentRun" />
+      <UNITDEF __key="unit" type="enumeration" unit="" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Simulation Control" desc="Sets the simulated bandwidth (the sample rate) of transmitters and modules when producing 'samples' at their outputs (OutputDataType = Samples). This parameter is typically only used in Photonic Circuits simulations (Sample mode). If OutputDataType = Samples, the SampleRate parameter of the transmitter modules is overridden by SampleModeBandwidth." label="SampleModeBandwidth" objectId="SampleModeBandwidth" type="float">
+      <SETTING __key="default" exprType="standard" state="SampleModeBandwidth" unit="Hz" value="SymbolRate*SamplesPerSymbol" />
+      <RANGEDEF __key="range" action="abort" bounds="open" maximum="inf" minimum="0" />
+      <UNITDEF __key="unit" type="float" unit="Hz" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Simulation Control" desc="Sets the center optical frequency of the simulated bandwidth of transmitters and modules when producing 'samples' at their outputs (OutputDataType = Samples). This parameter is typically only used in Photonic Circuits simulations (Sample mode). In other simulations, the simulated bandwidth is centered around the emission frequency." label="SampleModeCenterFrequency" objectId="SampleModeCenterFrequency" type="float">
+      <SETTING __key="default" exprType="standard" state="SampleModeCenterFrequency" unit="Hz" value="193.1e12" />
+      <RANGEDEF __key="range" action="abort" bounds="open" maximum="inf" minimum="0" />
+      <UNITDEF __key="unit" type="float" unit="Hz" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Design Rules" desc="Defines how the tracking of parameterized signal properties is performed. If set to None, no tracking is performed. If set to FinalValues, only final values are saved. If set to Detailed, the tracking information about the parameterized signal properties is saved along the propagation path." label="TrackingMode" objectId="TrackingMode" type="enumeration">
+      <SETTING __key="default" exprType="standard" state="TrackingMode" value="None" />
+      <ENUMDEF __key="enumerations" value="None" />
+      <ENUMDEF __key="enumerations" value="FinalValues" />
+      <ENUMDEF __key="enumerations" value="Detailed" />
+      <UNITDEF __key="unit" type="enumeration" unit="" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Design Rules" desc="Defines the interval over z of saving the signal properties in distributed modules (fibers)." label="TrackingStepSize" objectId="TrackingStepSize" type="float">
+      <CONTEXTDEF __key="context" enumeration="" expression="( $TrackingMode==&quot;Detailed&quot; )" value="" />
+      <SETTING __key="default" exprType="standard" state="TrackingStepSize" unit="m" value="1e4" />
+      <RANGEDEF __key="range" action="abort" bounds="open" maximum="inf" minimum="0" />
+      <UNITDEF __key="unit" type="float" unit="m" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Design Rules" desc="Defines the initial value for effective optical bandwidth used for BER calculation." label="OpticalBandwidth" objectId="OpticalBandwidth" type="float">
+      <CONTEXTDEF __key="context" enumeration="" expression="($TrackingMode != &quot;None&quot;)" value="" />
+      <SETTING __key="default" exprType="standard" state="OpticalBandwidth" unit="Hz" value="4*SymbolRate" />
+      <RANGEDEF __key="range" action="abort" bounds="open" maximum="inf" minimum="0" />
+      <UNITDEF __key="unit" type="float" unit="Hz" />
+    </STATEDEF>
+    <STATEDEF __key="states" category="Design Rules" desc="Defines the initial value for effective electrical bandwidth used for BER calculation." label="ElectricalBandwidth" objectId="ElectricalBandwidth" type="float">
+      <CONTEXTDEF __key="context" enumeration="" expression="($TrackingMode != &quot;None&quot;)" value="" />
+      <SETTING __key="default" exprType="standard" state="ElectricalBandwidth" unit="Hz" value="0.75*SymbolRate" />
+      <RANGEDEF __key="range" action="abort" bounds="open" maximum="inf" minimum="0" />
+      <UNITDEF __key="unit" type="float" unit="Hz" />
+    </STATEDEF>
+  </INTERFACE>
+  <ENCRYPTION __key="encryption" password="">
+    <CONTENTS __key="contents">
+      <TOPOLOGY __key="topology">
+        <GRAPHDEF __key="graphics" />
+        <INSTANCE __key="instances" instanceId="ReadDataFile_vtmg1" master="URN:VPI_LIB::TC Modules\Simulation Tools\ReadDataFile.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="28.0" y="19.0" />
+          <SETTING __key="settings" exprType="standard" state="DataFile" value="Chanals_input.xls" />
+          <SETTING __key="settings" exprType="standard" state="LinesToRead" value="All" />
+          <SETTING __key="settings" exprType="standard" state="LineRange" value="" />
+          <SETTING __key="settings" exprType="standard" state="LineOptions" value="AllLines" />
+          <SETTING __key="settings" exprType="standard" state="ReadingMode" value="Columns" />
+          <SETTING __key="settings" exprType="standard" state="SectionsToRead" value="All" />
+          <SETTING __key="settings" exprType="standard" state="SectionRange" value="" />
+          <SETTING __key="settings" exprType="standard" state="HeaderKeyword" value="All" />
+          <SETTING __key="settings" exprType="standard" state="ColumnsToRead" value="All" />
+          <SETTING __key="settings" exprType="standard" state="ColumnRange" value="" />
+          <SETTING __key="settings" exprType="standard" state="RowsToRead" value="All" />
+          <SETTING __key="settings" exprType="standard" state="RowRange" value="" />
+          <SETTING __key="settings" exprType="standard" state="BlockSize" value="128*2" />
+          <SETTING __key="settings" exprType="standard" state="SectionSeparator" value="EYL" />
+          <SETTING __key="settings" exprType="standard" state="RowSeparator" value="EOL" />
+          <SETTING __key="settings" exprType="standard" state="ColumnSeparator" value="WSP , ;" />
+          <SETTING __key="settings" exprType="standard" state="CommentSymbol" value="DoubleSlash" />
+          <SETTING __key="settings" exprType="standard" state="HeaderSymbol" value="NumberSymbol" />
+          <SETTING __key="settings" exprType="standard" state="DecimalSymbol" value="." />
+          <SETTING __key="settings" exprType="standard" state="Reread" value="Sweeps" />
+          <SETTING __key="settings" exprType="standard" state="RereadSweepDepth" value="0" />
+          <SETTING __key="settings" exprType="standard" state="Continue" value="Iterations" />
+          <SETTING __key="settings" exprType="standard" state="ContinueSweepDepth" value="0" />
+          <SETTING __key="settings" exprType="standard" state="FileEncoding" value="Auto" />
+          <SETTING __key="settings" exprType="standard" state="KeepFileOpen" value="No" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="BusSplit1_4_vtms1" master="URN:VPI_LIB::TC Modules\Wiring Tools\BusSplit1_4.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="34.0" y="19.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="DAC_2port_vtmg2" master="URN:LOCAL::C:\Users\20210154\OneDrive - TU Eindhoven\VPI\noise_reduction\1_all_missing_modules\AWG_8ports(1).vtmg\Resources\DAC_2port.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="43.0" y="12.0" />
+          <SETTING __key="settings" exprType="standard" state="El_delay_perChannal" unit="ns" value="2e-9" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="DAC_2port_vtmg1" master="URN:LOCAL::C:\Users\20210154\OneDrive - TU Eindhoven\VPI\noise_reduction\1_all_missing_modules\AWG_8ports(1).vtmg\Resources\DAC_2port.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="43.0" y="18.0" />
+          <SETTING __key="settings" exprType="standard" state="El_delay_perChannal" unit="ns" value="2e-9" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="DAC_2port_vtmg3" master="URN:LOCAL::C:\Users\20210154\OneDrive - TU Eindhoven\VPI\noise_reduction\1_all_missing_modules\AWG_8ports(1).vtmg\Resources\DAC_2port.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="43.0" y="24.0" />
+          <SETTING __key="settings" exprType="standard" state="El_delay_perChannal" unit="ns" value="2e-9" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="DAC_2port_vtmg4" master="URN:LOCAL::C:\Users\20210154\OneDrive - TU Eindhoven\VPI\noise_reduction\1_all_missing_modules\AWG_8ports(1).vtmg\Resources\DAC_2port.vtmg:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="43.0" y="30.0" />
+          <SETTING __key="settings" exprType="standard" state="El_delay_perChannal" unit="ns" value="2e-9" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Ground_vtms1" master="URN:VPI_LIB::TC Modules\Wiring Tools\Ground.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="58.0" y="28.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Ground_vtms2" master="URN:VPI_LIB::TC Modules\Wiring Tools\Ground.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="59.0" y="31.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Ground_vtms3" master="URN:VPI_LIB::TC Modules\Wiring Tools\Ground.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="59.0" y="21.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Ground_vtms4" master="URN:VPI_LIB::TC Modules\Wiring Tools\Ground.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="57.0" y="25.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Ground_vtms6" master="URN:VPI_LIB::TC Modules\Wiring Tools\Ground.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="57.0" y="17.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Ground_vtms7" master="URN:VPI_LIB::TC Modules\Wiring Tools\Ground.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="57.0" y="12.0" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="SignalAnalyzer_vtms1" master="URN:VPI_LIB::TC Modules\Analyzers\SignalAnalyzer.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="82.0" y="24.0" />
+          <SETTING __key="settings" exprType="standard" state="SettingsSource" value="AnalyzerFile" />
+          <SETTING __key="settings" exprType="standard" state="AnalyzerMode" value="StartAutomatically" />
+          <SETTING __key="settings" exprType="standard" state="InitialAnalysisType" value="Spectrum" />
+          <SETTING __key="settings" exprType="standard" state="Title" value="" />
+          <SETTING __key="settings" exprType="standard" state="Settings" value="" />
+          <SETTING __key="settings" exprType="standard" state="SettingsFile" value="" />
+          <SETTING __key="settings" exprType="standard" state="InternalVisualizersList" value="" />
+          <SETTING __key="settings" exprType="standard" state="Active" value="On" />
+        </INSTANCE>
+        <INSTANCE __key="instances" instanceId="Ground_vtms8" master="URN:VPI_LIB::TC Modules\Wiring Tools\Ground.vtms:" resVersion="" showInstanceId="False">
+          <GEOMETRY __key="geom" x="58.0" y="9.0" />
+        </INSTANCE>
+        <LINK __key="links" inst1="BusSplit1_4_vtms1" inst2="ReadDataFile_vtmg1" points="34.0, 19.0, 31.0, 19.0" port1="input" port2="output" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms1" inst2="DAC_2port_vtmg2" points="35.0, 17.0, 35.0, 12.0, 40.0, 12.0" port1="output" port2="input1" term1="1" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms1" inst2="DAC_2port_vtmg1" points="35.0, 18.0, 40.0, 18.0" port1="output" port2="input1" term1="2" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms1" inst2="DAC_2port_vtmg3" points="35.0, 19.0, 40.0, 19.0, 40.0, 24.0" port1="output" port2="input1" term1="3" term2="0" width="1" />
+        <LINK __key="links" inst1="BusSplit1_4_vtms1" inst2="DAC_2port_vtmg4" points="35.0, 20.0, 35.0, 30.0, 40.0, 30.0" port1="output" port2="input1" term1="4" term2="0" width="1" />
+        <LINK __key="links" inst1="DAC_2port_vtmg4" inst2="Ground_vtms1" points="46.0, 29.0, 46.0, 28.0, 55.0, 28.0" port1="output1" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="DAC_2port_vtmg4" inst2="Ground_vtms2" points="46.0, 31.0, 56.0, 31.0" port1="output2" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="DAC_2port_vtmg3" inst2="Ground_vtms4" points="46.0, 25.0, 54.0, 25.0" port1="output2" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="DAC_2port_vtmg2" inst2="Ground_vtms8" points="46.0, 11.0, 46.0, 9.0, 55.0, 9.0" port1="output1" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="DAC_2port_vtmg2" inst2="Ground_vtms7" points="46.0, 13.0, 46.0, 12.0, 54.0, 12.0" port1="output2" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="DAC_2port_vtmg1" inst2="Ground_vtms6" points="46.0, 17.0, 54.0, 17.0" port1="output1" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="DAC_2port_vtmg3" inst2="SignalAnalyzer_vtms1" points="46.0, 23.0, 46.0, 24.0, 79.0, 24.0" port1="output1" port2="input" term1="0" term2="0" width="1" />
+        <LINK __key="links" inst1="DAC_2port_vtmg1" inst2="Ground_vtms3" points="46.0, 19.0, 56.0, 19.0, 56.0, 21.0" port1="output2" port2="input" term1="0" term2="0" width="1" />
+        <properties __key="properties" />
+      </TOPOLOGY>
+    </CONTENTS>
+  </ENCRYPTION>
+</MASTER2>
